@@ -2,8 +2,8 @@
 
 Uso: python pubblicazione/costruisci.py <cartella di uscita>
 
-La directory accetta da chi non è un'organizzazione verificata solo testo, JSON, YAML e
-immagini, e al massimo 500 KiB di testo nella cartella del plugin. Per questo main ha alla
+La directory accetta da chi non è un'organizzazione verificata solo testo, JSON e YAML,
+niente immagini o font che il plugin non usa, e al massimo 500 KiB di testo nella cartella del plugin. Per questo main ha alla
 radice README, CHANGELOG, licenza e banner, e il plugin in plugin/, senza script, senza
 fonti.md e senza le parti di SKILL.md che chiedono di eseguire controlla.py.
 
@@ -73,7 +73,6 @@ def copia(da, a):
 def costruisci_plugin(src, plugin):
     """Scrive in plugin/ la cartella che la directory analizza."""
     copia(src / ".claude-plugin" / "plugin.json", plugin / ".claude-plugin" / "plugin.json")
-    copia(src / ".claude-plugin" / "icon.png", plugin / ".claude-plugin" / "icon.png")
     for comando in sorted((src / "commands").glob("*.md")):
         copia(comando, plugin / "commands" / comando.name)
     skill_src = src / "skills" / "italian-master"

@@ -2,6 +2,12 @@
 
 Le modifiche rilevanti di questa skill, versione per versione. Il formato segue [Keep a Changelog](https://keepachangelog.com/it/1.1.0/) e i numeri di versione seguono il [versionamento semantico](https://semver.org/lang/it/).
 
+## [1.21.1] - 2026-12-11
+
+### Corretto
+
+- La versione per la directory non contiene più `icon.png`. Nessun file del plugin la usava, e la directory rifiuta le immagini e i font che il plugin non usa. La prova sulla build ora controlla che nella cartella `plugin/` non ci siano immagini.
+
 ## [1.21.0] - 2026-12-11
 
 ### Modificato

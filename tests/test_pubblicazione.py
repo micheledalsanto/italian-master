@@ -41,7 +41,7 @@ class Pubblicazione(unittest.TestCase):
         self.assertIn("lo script `controlla.py` non c'è", skill)
 
     def test_solo_file_ammessi(self):
-        ammesse = {".md", ".json", ".yaml", ".yml", ".png"}
+        ammesse = {".md", ".json", ".yaml", ".yml"}  # niente immagini: la directory rifiuta quelle che il plugin non usa
         estranei = [f.relative_to(self.plugin).as_posix() for f in self.plugin.rglob("*")
                     if f.is_file() and f.suffix.lower() not in ammesse]
         self.assertEqual(estranei, [])
