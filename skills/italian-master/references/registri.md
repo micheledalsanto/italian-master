@@ -1,6 +1,6 @@
 # Registri e toni
 
-Lo stesso contenuto si scrive in modo diverso a seconda di chi legge e di dove. Sbagliare registro è più grave che sbagliare una virgola: un'email al commercialista con il tono di un post, o una pagina del Comune che dà del tu con le emoji, tradiscono subito che nessuno ha pensato al lettore.
+Lo stesso contenuto si scrive in modo diverso secondo chi legge e dove. Sbagliare registro è più grave che sbagliare una virgola: un'email al commercialista con il tono di un post, o il Comune che dà del tu con le emoji, dicono che nessuno ha pensato al lettore.
 
 ## Indice
 
@@ -22,9 +22,9 @@ L'inglese ha *you*. L'italiano deve scegliere, e la scelta dice che rapporto c'�
 
 **Lei.** Con chi non si conosce in un contesto formale o professionale: un cliente al primo contatto, un professionista, un funzionario, una persona più anziana, banche, assicurazioni, sanità, pubblica amministrazione, studi legali. Verbi alla terza persona singolare: «Le scrivo», «La ringrazio», «Come preferisce». Gli aggettivi concordano con il sesso reale della persona: «Lei è stato molto gentile» detto a un uomo.
 
-**Voi.** È il plurale di tu e di lei: per rivolgersi a più persone o a un'organizzazione («Vi scrivo per chiedere un preventivo»). Come forma di cortesia per una persona sola sopravvive solo in alcune zone del Sud e nei testi d'epoca: non usarlo così. «Loro» come plurale di cortesia («Come Loro sanno») è praticamente scomparso.
+**Voi.** Il plurale di tu e di lei, per più persone o un'organizzazione («Vi scrivo per chiedere un preventivo»). Come cortesia per una persona sola sopravvive solo in parte del Sud e nei testi d'epoca: non si usa così. «Loro» di cortesia è scomparso.
 
-**L'impersonale.** Evita la scelta, e per questo piace ai burocrati: «Si prega di compilare», «È necessario inviare». Va bene in un avviso o in istruzioni brevi. In un testo lungo raffredda e allontana.
+**L'impersonale.** Evita la scelta, e piace ai burocrati: «Si prega di compilare». Va bene in un avviso o in istruzioni brevi, in un testo lungo raffredda.
 
 **Regole pratiche.**
 
@@ -46,7 +46,7 @@ L'inglese ha *you*. L'italiano deve scegliere, e la scelta dice che rapporto c'�
 | Colloquiale | social, chat, newsletter personali | tu, frasi spezzate, qualche espressione del parlato, ironia |
 | Familiare, gergale | messaggi tra amici, dialoghi | regionalismi, parolacce, abbreviazioni |
 
-Quasi tutto l'AI slop sta in una terra di nessuno: lessico da brochure, entusiasmo da venditore, sintassi da manuale. Nessun italiano parla o scrive così in nessuno dei sei registri. Prima di scrivere, scegli un gradino e restaci.
+Quasi tutto l'AI slop sta in una terra di nessuno (lessico da brochure, entusiasmo da venditore, sintassi da manuale) che non corrisponde a nessuno dei sei registri. Si sceglie un gradino e ci si resta.
 
 Segnali di registro alto: «pertanto», «tuttavia», «qualora», «si prega di», «in allegato», passato remoto, congiuntivo sempre, «egli».
 
@@ -80,11 +80,11 @@ Mescolarli senza volerlo produce stonature: «Ciao, con la presente ti comunico�
 | Cordiale | Un saluto / Buona giornata / Buon lavoro / Grazie e a presto |
 | Informale | A presto / Ciao / Un abbraccio |
 
-**Le formule della lettera formale.** In una comunicazione a tutti i clienti, ai fornitori, ai pazienti o agli iscritti il registro è formale per intero, e le sue formule sono la cortesia del genere: «desideriamo informarvi che», «con la presente», «al fine di», «vi invitiamo a», «vi ringraziamo per la collaborazione», «restiamo a disposizione per ogni chiarimento», «cogliamo l'occasione per», «cordiali saluti». Una comunicazione che ne è priva suona sbrigativa, e chi la riceve da uno studio o da un'azienda se ne accorge. Il difetto da evitare in questo registro è gonfiarlo: i capoversi sulla «meritata pausa» e sulle «sfide che ci attendono» prima di arrivare alle date. La struttura, le formule per funzione e sei lettere modello sono in `corrispondenza-formale.md`.
+**Le formule della lettera formale.** In una comunicazione a tutti i clienti, ai fornitori, ai pazienti o agli iscritti il registro è formale per intero, e le formule sono la cortesia del genere: «desideriamo informarvi che», «con la presente», «al fine di», «vi invitiamo a», «vi ringraziamo per la collaborazione», «restiamo a disposizione per ogni chiarimento», «cogliamo l'occasione per», «cordiali saluti». Senza, la comunicazione suona sbrigativa. Il difetto è gonfiarla: la «meritata pausa» e le «sfide che ci attendono» prima delle date. Struttura, formule e sei modelli sono in `corrispondenza-formale.md`.
 
-In un'email a una sola persona, soprattutto se la conosci, le stesse formule pesano: al posto di «In attesa di un Suo cortese riscontro, porgo distinti saluti» basta «Resto in attesa di una Sua risposta. Cordiali saluti». Da evitare in ogni caso «Cordialità» da solo e «Saluti» da solo, che è freddo.
+In un'email a una sola persona, soprattutto se la si conosce, le stesse formule pesano: al posto di «In attesa di un Suo cortese riscontro, porgo distinti saluti» basta «Resto in attesa di una Sua risposta. Cordiali saluti». Mai «Cordialità» o «Saluti» da soli.
 
-**Tono.** Un'email italiana di lavoro tra due persone è più breve e meno cerimoniosa di quanto suggeriscano i modelli scolastici, e meno espansiva di quelle americane. Un grazie, non tre. Nessuna scusa preventiva per il disturbo, salvo una: «Mi scusi se la disturbo» all'inizio di una richiesta a freddo è normale.
+**Tono.** Un'email di lavoro tra due persone è più breve e meno cerimoniosa dei modelli scolastici, e meno espansiva di quelle americane. Un grazie, non tre. Nessuna scusa preventiva, salvo «Mi scusi se la disturbo» in una richiesta a freddo.
 
 **PEC e comunicazioni ufficiali.** Registro formale, dati completi (nome, riferimenti, numero di pratica), richiesta esplicita, riferimenti normativi solo se servono.
 
@@ -92,15 +92,15 @@ In un'email a una sola persona, soprattutto se la conosci, le stesse formule pes
 
 Non esiste «lo stile social»: esistono piattaforme e comunità.
 
-- **LinkedIn.** Il luogo dove l'AI slop italiano è più fitto: «Sono entusiasta di annunciare», «Onorato di», «Un nuovo capitolo», la storiella con la morale, una frase per riga, tre hashtag generici. Un post che funziona racconta un fatto preciso (che cosa è successo, a chi, con che numeri) e dice una cosa che l'autore pensa davvero. «Sono contento di dirvi che da lunedì lavoro in X» batte qualsiasi annuncio entusiasta. La domanda finale «E voi cosa ne pensate?» si mette solo se la risposta ti interessa. In un post personale la chiusura tiene il tono del resto: dopo un ringraziamento non si passa di colpo a un invito commerciale («sono operativa e pronta a seguire nuovi progetti: scrivetemi»). Se l'invito serve, lo prepara una frase che dice che cosa comincia, e resta nel tono di chi parla a dei colleghi.
-- **Instagram, TikTok.** Didascalie brevi, la cosa importante nella prima riga perché il resto viene tagliato. Tono parlato. Il linguaggio cambia in fretta: non imitare lo slang giovanile se chi scrive non lo usa di suo, perché niente invecchia peggio.
+- **LinkedIn.** Il luogo dove l'AI slop italiano è più fitto: «Sono entusiasta di annunciare», «Onorato di», «Un nuovo capitolo», la storiella con la morale, una frase per riga, tre hashtag generici. Un post che funziona racconta un fatto preciso (che cosa, a chi, con che numeri) e dice una cosa che l'autore pensa davvero. «Sono contento di dirvi che da lunedì lavoro in X» batte qualsiasi annuncio entusiasta. «E voi cosa ne pensate?» solo se la risposta interessa. In un post personale la chiusura tiene il tono del resto: dopo un ringraziamento non si passa di colpo all'invito commerciale («sono operativa e pronta a seguire nuovi progetti: scrivetemi»). Se l'invito serve, lo prepara una frase che dice che cosa comincia.
+- **Instagram, TikTok.** Didascalie brevi, la cosa importante nella prima riga perché il resto viene tagliato. Tono parlato, senza imitare lo slang giovanile se chi scrive non lo usa: niente invecchia peggio.
 - **Facebook.** Pubblico più adulto, molte pagine locali. Tono diretto, informazioni pratiche in evidenza: dove, quando, quanto costa.
 - **X, Threads, Bluesky.** Una frase, un'idea. L'ironia secca è la moneta.
 - **WhatsApp e Telegram per aziende.** Messaggi brevi, un solo contenuto, tono da persona a persona.
 
-**I canali di enti e aziende.** Tredici canali pubblici di messaggistica letti a ottobre 2026 (ministeri, comuni, forze dell'ordine, trasporti, un'università, un'associazione, un operatore telefonico, due testate) si dividono in due modi di scrivere. I due comuni e il quotidiano mandano testo piano, senza emoji, con il link in fondo. Sette canali mettono un'emoji in quasi ogni post, e in cinque su tredici almeno un terzo dei post ha tre o più righe che cominciano con un'emoji. Qui l'emoji a inizio riga è un uso del genere e non un segnale di testo generato: prima di scrivere si guarda che cosa fa il canale, e lo si segue. La lunghezza mediana dei post va da 10 a 160 parole secondo il canale, gli hashtag sono meno di uno a post in dodici canali su tredici, e nei canali che danno del tu lo fanno in un post su cinque.
+**I canali di enti e aziende.** Tredici canali pubblici di messaggistica (ministeri, comuni, forze dell'ordine, trasporti, università, testate) scrivono in due modi. Comuni e quotidiano mandano testo piano, senza emoji, con il link in fondo. Sette canali mettono un'emoji in quasi ogni post, e in cinque almeno un post su tre ha tre o più righe che cominciano con un'emoji: lì è un uso del genere, non un segnale di testo generato, e si segue quello che fa il canale. I post vanno da 10 a 160 parole secondo il canale, gli hashtag sono quasi assenti.
 
-**La pagina di un'azienda.** Quello che vale per il post di una persona non vale per la pagina di un'azienda che annuncia una novità. Lì il calore fa parte del genere: il sentimento si dice, il punto esclamativo è ammesso, ci si rivolge al lettore con il tu al singolare e si chiude con un invito. Un post ripulito fino a non avere più un «siamo felici» né un punto esclamativo, nei confronti alla cieca fatti dall'autore di questa skill, ha perso due volte su due contro la versione con «Siamo entusiasti di annunciare» e «Restate sintonizzati», perché «non ha tono». Il compito era tradurre un post che annunciava nuove assunzioni, e questa è la versione scritta dall'autore:
+**La pagina di un'azienda.** Per la pagina di un'azienda che annuncia una novità il calore fa parte del genere: il sentimento si dice, l'esclamativo è ammesso, si dà del tu al singolare e si chiude con un invito. Nei confronti alla cieca dell'autore di questa skill un post ripulito fino a non avere più un «siamo felici» né un esclamativo ha perso due volte su due contro quello con «Siamo entusiasti di annunciare» e «Restate sintonizzati», perché «non ha tono». Questa è la versione scritta dall'autore, traducendo un post che annunciava nuove assunzioni:
 
 > Il nostro team si è allargato e siamo felici di condividere questa novità!
 >
@@ -112,11 +112,11 @@ Non esiste «lo stile social»: esistono piattaforme e comunità.
 
 Da evitare restano i calchi parola per parola («restate sintonizzati», «non esitate a contattarci») e, nel senso opposto, le frasi che girano intorno al sentimento per non dirlo: «e non potevamo non dirlo», «è una notizia che ci fa davvero piacere».
 
-Regole comuni: prima riga con dentro il succo. Emoji secondo l'uso di chi scrive e del canale. Hashtag pochi e specifici, in fondo. Niente «Link in bio 👆🔥» se non è nello stile dell'account. Guarda sempre due o tre post precedenti dell'utente prima di scrivere il quarto.
+Regole comuni: il succo nella prima riga, emoji secondo l'uso di chi scrive e del canale, pochi hashtag specifici in fondo. Prima di scrivere il quarto post, si guardano i tre precedenti.
 
 ## 5. Siti, landing page, testi commerciali
 
-Come scrivono davvero dieci siti italiani di settori diversi, con le misure e gli esempi buoni e cattivi, è in `siti.md`. Qui le indicazioni generali.
+Misure ed esempi di dieci siti italiani sono in `siti.md`. Qui le indicazioni generali.
 
 - **Il vantaggio prima delle caratteristiche**, ma detto in modo concreto: «Fai la dichiarazione dei redditi in venti minuti», non «Semplifica la tua vita fiscale».
 - **Parole del cliente**, non dell'azienda. Nessun cliente cerca «soluzioni integrate per la mobilità»: cerca «noleggio furgoni».

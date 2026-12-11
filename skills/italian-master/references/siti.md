@@ -1,10 +1,8 @@
 # Come scrivono i siti italiani
 
-I riferimenti sul periodo e sui connettivi sono costruiti su giornali e libri, cioè su testi che argomentano o raccontano. Un sito aziendale o istituzionale fa un altro mestiere, perché presenta, informa e vende, e chi lo visita scorre più di quanto legga. Per capire come è fatto davvero ho letto dieci siti italiani di settori diversi, e questo file riporta quello che ho trovato: che cosa funziona, che cosa no, e in che cosa la lingua dei siti differisce da quella dei giornali.
+Un sito aziendale o istituzionale presenta, informa e vende, e chi lo visita scorre più di quanto legga. Questo file riporta come scrivono dieci siti italiani di settori diversi: che cosa funziona, che cosa no, e in che cosa la loro lingua differisce da quella dei giornali. I siti delle agenzie digitali sono in `agenzie-digitali.md`.
 
-I siti delle agenzie digitali e di marketing, che hanno una lingua loro, sono descritti a parte in `agenzie-digitali.md`.
-
-I siti non sono nominati e le frasi di esempio non sono citazioni. Sono scritte apposta sul modello di quelle lette, con nomi, date e numeri inventati.
+I siti non sono nominati, e gli esempi sono scritti sul modello di quelli letti, con nomi, date e numeri inventati.
 
 ## Indice
 
@@ -19,9 +17,7 @@ I siti non sono nominati e le frasi di esempio non sono citazioni. Sono scritte 
 
 ## 1. I dieci siti
 
-Ho preparato un elenco di venti settori con tre o quattro siti noti per ciascuno, e ho fatto estrarre a caso dieci settori e un sito per settore. Non è un campione casuale del web italiano, perché l'elenco di partenza l'ho scritto io e contiene solo organizzazioni conosciute, ma la scelta finale non è stata mia. Sono usciti un'azienda alimentare, una cantina, un consorzio della grande distribuzione, un software di fatturazione, una banca online, un grande ospedale universitario, un'azienda di trasporto pubblico, il portale turistico di una regione, un'organizzazione umanitaria e una casa editrice.
-
-Di ogni sito ho scaricato la home e fino a sette pagine interne, preferendo quelle di presentazione (chi siamo, storia, valori, sostenibilità, servizi, contatti), e ho letto il testo corrente lasciando da parte menu e piè di pagina. In tutto sono circa quarantamila parole di testo corrente, lette a ottobre 2026.
+Un'azienda alimentare, una cantina, la grande distribuzione, un software di fatturazione, una banca online, un ospedale universitario, il trasporto pubblico, un portale turistico regionale, un'organizzazione umanitaria e una casa editrice, estratti a caso: la home e fino a sette pagine interne ciascuno, circa quarantamila parole.
 
 ## 2. Le misure
 
@@ -40,37 +36,37 @@ Di ogni sito ho scaricato la home e fino a sette pagine interne, preferendo quel
 | Giornali (per confronto) | 19-31 | 3-15% | 17-43% | 22-26 | circa 70 |
 | Testo generato «asciutto» | 11 | 32% | 2% | | |
 
-Le misure dei siti sono più sporche di quelle dei giornali, perché nel testo estratto restano didascalie, note legali e qualche riga in altre lingue (il valore del software di fatturazione è alzato dalle pagine con le condizioni di contratto). Tre cose però si vedono bene.
+Le misure sono più sporche di quelle dei giornali, perché nel testo restano didascalie e note legali, ma tre cose si vedono bene.
 
-La prima è che anche i siti scrivono frasi di una ventina di parole. Sono più corte di quelle dei giornali, ma lontanissime dalle undici del testo generato «asciutto», e i frammenti sotto le sei parole restano tra il due e il quindici per cento. Nemmeno la pagina di un supermercato è fatta di frasette.
+Anche i siti scrivono frasi di una ventina di parole, lontanissime dalle undici del testo generato «asciutto», e i frammenti sotto le sei parole restano tra il due e il quindici per cento. Nemmeno la pagina di un supermercato è fatta di frasette.
 
-La seconda è che nei siti i connettivi quasi spariscono: da zero a trenta ogni diecimila parole, contro i settanta dei giornali. È normale, dato che un sito presenta delle cose e non sostiene una tesi, e quindi non ha «però», «infatti» o «forse» da spendere. Anche i «che» sono la metà.
+I connettivi quasi spariscono: da zero a trenta ogni diecimila parole, contro i settanta dei giornali, perché un sito presenta delle cose e non sostiene una tesi. Anche i «che» sono la metà.
 
-Ne viene un'avvertenza per l'uso delle misure. I controlli sulle parole di legame e sulle relative descritti in `connettivi.md` e in `impronte.md` valgono per gli articoli, i saggi e le newsletter. Applicati a una pagina commerciale darebbero un falso allarme. Il controllo sulla lunghezza delle frasi, invece, vale anche qui.
+Quindi i controlli sulle parole di legame e sulle relative di `connettivi.md` e `impronte.md` valgono per articoli, saggi e newsletter, e su una pagina commerciale darebbero un falso allarme. Quello sulla lunghezza delle frasi vale anche qui.
 
 ## 3. Che cosa funziona
 
-**Il fatto con la sua data.** La pagina sulla storia del software comincia con un giorno preciso, il nome e l'età del fondatore e il bisogno pratico da cui il prodotto è nato. Lo schema è questo: «12 marzo 2011: Luca Ferri, che allora aveva ventidue anni, scrive la prima versione del programma per tenere in ordine i conti della sua officina.» Basta questo a rendere credibile tutto il resto. L'azienda alimentare racconta il fondatore attraverso un oggetto conservato in sede, con l'iscrizione che porta. La cantina fa lo stesso con un anno e un premio vinto a un'esposizione.
+**Il fatto con la sua data.** La storia del software comincia con un giorno, il nome e l'età del fondatore e il bisogno pratico da cui il prodotto è nato: «12 marzo 2011: Luca Ferri, che allora aveva ventidue anni, scrive la prima versione del programma per tenere in ordine i conti della sua officina.» Basta questo a rendere credibile il resto. L'azienda alimentare racconta il fondatore con un oggetto conservato in sede, la cantina con un anno e un premio.
 
-**Il vantaggio detto con una scena.** Sempre il software, in home, non scrive «semplifica la gestione dei preventivi». Scrive qualcosa come «Prepara il preventivo mentre sei ancora dal cliente e trasformalo in fattura con un clic», cioè una situazione che chi ha una partita IVA conosce.
+**Il vantaggio detto con una scena.** Il software non scrive «semplifica la gestione dei preventivi», ma «Prepara il preventivo mentre sei ancora dal cliente e trasformalo in fattura con un clic», una situazione che chi ha una partita IVA conosce.
 
-**La prima persona di chi fa le cose.** L'organizzazione umanitaria parla con un «noi» che indica persone che si possono immaginare, e usa verbi concreti: curiamo, costruiamo, formiamo. Dopo aver dato un dato sulle vittime civili delle guerre aggiunge che quelle persone le conosce, perché le vede ogni giorno nei propri ospedali. È il passo più forte di tutti e dieci i siti, e non contiene un aggettivo.
+**La prima persona di chi fa le cose.** L'organizzazione umanitaria usa un «noi» di persone che si possono immaginare, con verbi concreti: curiamo, costruiamo, formiamo. Dopo un dato sulle vittime civili delle guerre aggiunge che quelle persone le vede ogni giorno nei propri ospedali. È il passo più forte dei dieci siti, e non contiene un aggettivo.
 
-**Una voce riconoscibile.** L'azienda alimentare si rivolge ai clienti con un «voi» e un tono scherzoso che reggono per tutta una campagna, e si concede perfino un'espressione del gergo giovanile, usata sapendo di usarla. Si può discutere il gusto, ma è una voce, ed è coerente.
+**Una voce riconoscibile.** L'azienda alimentare tiene per tutta una campagna un «voi» e un tono scherzoso, con perfino un'espressione del gergo giovanile usata sapendo di usarla. Il gusto si discute, ma è una voce coerente.
 
-**L'avviso di servizio.** L'azienda di trasporti scrive le notizie così: «Dal 15 settembre è attiva la linea 49», «Da oggi l'abbonamento mensile si ricarica anche in tabaccheria». La data sta all'inizio, poi viene quello che cambia e per chi. È il genere in cui le frasi brevi e nominali sono giuste.
+**L'avviso di servizio.** «Dal 15 settembre è attiva la linea 49», «Da oggi l'abbonamento mensile si ricarica anche in tabaccheria»: prima la data, poi che cosa cambia e per chi. Qui le frasi brevi e nominali sono giuste.
 
-**La quarta di copertina.** La casa editrice presenta ogni libro con una sola frase, densa e spesso senza verbo principale, sul tipo di «Tre fratelli, una casa da vendere e un'estate in cui nessuno dice quello che pensa: un romanzo familiare feroce e tenero.» È una scrittura molto lavorata, con coppie di aggettivi scelti uno per uno e la lineetta spaziata usata all'italiana. Insegna che la brevità riuscita è il risultato di una compressione, e non di frasi semplici messe in fila.
+**La quarta di copertina.** La casa editrice presenta ogni libro con una sola frase densa, spesso senza verbo principale: «Tre fratelli, una casa da vendere e un'estate in cui nessuno dice quello che pensa: un romanzo familiare feroce e tenero.» Gli aggettivi sono scelti uno per uno. La brevità riuscita è una compressione, non frasi semplici messe in fila.
 
-**La notizia di un ospedale.** L'ospedale titola le sue notizie con il fatto e senza enfasi aggiunta: che cosa è stato fatto, dove, e se è la prima volta.
+**La notizia di un ospedale.** Il titolo dice il fatto senza enfasi: che cosa è stato fatto, dove, e se è la prima volta.
 
 ## 4. Lo slop che c'era già
 
-Gran parte di quello che oggi si attribuisce ai modelli stava nei siti aziendali molto prima, scritto da persone, e i modelli l'hanno imparato da lì. Gli esempi che seguono riproducono, con parole diverse, formule trovate nei dieci siti.
+Gran parte di quello che oggi si attribuisce ai modelli stava nei siti aziendali molto prima, scritto da persone. Gli esempi riproducono, con parole diverse, formule trovate nei dieci siti.
 
-**I valori che valgono per chiunque.** «Crediamo nell'innovazione e nella voglia di crescere, con uno sguardo curioso e sempre aperto a nuove opportunità.» Lo scrive la stessa azienda che in un'altra pagina racconta benissimo la propria storia con una data e un nome. Le pagine dei valori sono quasi sempre il punto più debole di un sito, perché elencano qualità che nessuno negherebbe di avere.
+**I valori che valgono per chiunque.** «Crediamo nell'innovazione e nella voglia di crescere, con uno sguardo curioso e sempre aperto a nuove opportunità.» Lo scrive la stessa azienda che altrove racconta benissimo la propria storia con una data e un nome. Le pagine dei valori sono quasi sempre il punto più debole, perché elencano qualità che nessuno negherebbe di avere.
 
-**La sostenibilità in astratto.** «Abbiamo disegnato una strategia ambientale che ci proietta nel domani, un percorso di cui vogliamo rendervi parte.» In una frase così non c'è un solo dato. Poche righe dopo, nella stessa pagina, c'era la frase che serviva: da quanti anni l'azienda lavora con quante famiglie di agricoltori.
+**La sostenibilità in astratto.** «Abbiamo disegnato una strategia ambientale che ci proietta nel domani, un percorso di cui vogliamo rendervi parte.» Non c'è un dato. Poche righe dopo c'era la frase che serviva: da quanti anni l'azienda lavora con quante famiglie di agricoltori.
 
 **L'eccellenza.** «Un'icona di stile che conquista al primo sorso.» «Un percorso all'insegna dell'eccellenza.» Nel lusso e nell'enogastronomia «eccellenza», «icona», «stile», «emozioni», «autentico» si ripetono a ogni riga.
 
@@ -78,15 +74,15 @@ Gran parte di quello che oggi si attribuisce ai modelli stava nei siti aziendali
 
 **L'esperienza unica.** «Tante persone lavorano in sinergia perché la vostra vacanza sia un'esperienza unica e indimenticabile.» «Non resta che scegliere come viverla!»
 
-**Le maiuscole e l'inglese d'ufficio.** «Persone che ogni giorno sposano, con motivazione e impegno, la Mission dell'Ente.» In una pagina istituzionale ho trovato anche tre parole inglesi scritte sbagliate, nel punto in cui si parlava di parità di genere e di trasparenza: l'italiano le aveva tutte.
+**Le maiuscole e l'inglese d'ufficio.** «Persone che ogni giorno sposano, con motivazione e impegno, la Mission dell'Ente.» Una pagina istituzionale usava tre parole inglesi, scritte sbagliate, per cose che l'italiano diceva già.
 
-**Il burocratese societario.** «Gestisce il servizio a seguito di aggiudicazione delle relative procedure ad evidenza pubblica.» È un'informazione vera e utile, ma è scritta per un funzionario.
+**Il burocratese societario.** «Gestisce il servizio a seguito di aggiudicazione delle relative procedure ad evidenza pubblica.» L'informazione è vera, ma è scritta per un funzionario.
 
-**Le anafore del software.** «Zero carta, zero errori, zero tempo perso.» «Niente allegati, niente telefonate, niente "te lo mando dopo".» È lo stampo che in `slop-asciutto.md` compare tra i segnali della prosa generata, e qui si vede che viene dal copywriting dei prodotti digitali. In una home, usato una volta, è una convenzione del genere. Portato in un articolo o in una lettera diventa un tic.
+**Le anafore del software.** «Zero carta, zero errori, zero tempo perso.» «Niente allegati, niente telefonate, niente "te lo mando dopo".» È lo stampo che `slop-asciutto.md` mette tra i segnali della prosa generata, e viene dal copywriting dei prodotti digitali. In una home, una volta, è una convenzione del genere. In un articolo o in una lettera è un tic.
 
-**Il legalese.** Le note obbligatorie di una banca sono scritte in un linguaggio normativo, fatto di definizioni a catena e di rinvii a regolamenti, per ragioni che non dipendono da chi cura il sito. Non vanno prese a modello per nient'altro.
+**Il legalese.** Le note obbligatorie di una banca seguono il linguaggio normativo per ragioni che non dipendono da chi cura il sito. Non sono un modello per nient'altro.
 
-Da tutto questo ricavo che l'AI slop non è un'invenzione dei modelli. È la lingua che le organizzazioni usano quando parlano di sé senza avere niente di preciso da dire, e un modello la riproduce perché ne ha letta moltissima. Chi scrive per un'azienda deve guardarsene comunque, che usi o no un modello.
+L'AI slop, quindi, è la lingua che le organizzazioni usano quando parlano di sé senza niente di preciso da dire, e un modello la riproduce perché ne ha letta moltissima. Chi scrive per un'azienda se ne guarda comunque.
 
 ## 5. Chi parla, e a chi
 
@@ -103,11 +99,11 @@ Da tutto questo ricavo che l'AI slop non è un'invenzione dei modelli. È la lin
 | Organizzazione umanitaria | noi | tu |
 | Casa editrice | nessuno | nessuno |
 
-Il tu al lettore è ormai la norma anche dove non ci si aspetterebbe, come nell'azienda dei trasporti e nella banca. Il lei, nelle pagine lette, quasi non compare. Sopravvive il voi nelle avvertenze legali, probabilmente tradotte, e nel tono volutamente retrò di una campagna.
+Il tu al lettore è la norma anche nei trasporti e in banca. Il lei quasi non compare, il voi sopravvive nelle avvertenze legali e nel tono retrò di una campagna.
 
-Chi parla cambia di più. Le aziende di consumo dicono «noi». I marchi del lusso parlano di sé in terza persona, come di un personaggio che ha una data di nascita e un fondatore. Gli enti e le banche usano il nome o la qualifica, che allontana. L'organizzazione umanitaria è l'unico sito in cui il «noi» coincide con persone che fanno un lavoro, ed è anche quello che si legge meglio.
+Chi parla cambia di più. Le aziende di consumo dicono «noi», i marchi del lusso parlano di sé in terza persona come di un personaggio con una data di nascita, enti e banche usano il nome, che allontana. Solo nell'organizzazione umanitaria il «noi» coincide con persone che fanno un lavoro, ed è il sito che si legge meglio.
 
-Una regola che esce dal confronto: il «noi» funziona quando è seguito da un verbo che descrive un'azione («curiamo», «coltiviamo», «abbiamo inventato»), e suona vuoto quando è seguito da un verbo di atteggiamento («crediamo», «ci impegniamo», «siamo attenti»).
+Il «noi» funziona quando è seguito da un verbo che descrive un'azione («curiamo», «coltiviamo», «abbiamo inventato»), e suona vuoto quando è seguito da un verbo di atteggiamento («crediamo», «ci impegniamo», «siamo attenti»).
 
 ## 6. Pagina per pagina
 
@@ -185,23 +181,23 @@ Ci sono cose che in un articolo sarebbero segnali («senza impegno», «comoda»
 
 ## 7. Claim e hero section
 
-Il titolo in cima a una home, con il suo sottotitolo e il pulsante, e il claim di una locandina o di un banner sono il punto in cui le regole di questo file si rovesciano. Le indicazioni che seguono non vengono dai dieci siti ma da trentadue coppie di testi confrontate alla cieca, ventiquattro dall'autore di questa skill e otto da un secondo lettore esperto, e dalle loro riscritture. Su alcune cose i due lettori sono d'accordo, e quelle sono regole. Su altre la pensano in modo opposto, e quelle sono gusto: decide chi firma il testo.
+Il titolo in cima a una home, con sottotitolo e pulsante, e il claim di una locandina o di un banner sono il punto in cui le regole di questo file si rovesciano. Le indicazioni vengono da trentadue coppie di testi confrontate alla cieca dall'autore di questa skill e da un secondo lettore esperto. Dove i due sono d'accordo ci sono regole, dove la pensano in modo opposto c'è gusto, e decide chi firma.
 
-**Il titolo parla al cliente e dice che cosa trova.** «Sei persone, a Padova, dal 2017» è l'anagrafe dell'agenzia, e a chi arriva sulla pagina non dice perché dovrebbe restare. Il titolo nomina il servizio, come lo cercherebbe il cliente, e quello che il cliente ne ricava. Persone, città e anno vanno nel sottotitolo, a sostegno.
+**Il titolo parla al cliente e dice che cosa trova.** «Sei persone, a Padova, dal 2017» è l'anagrafe dell'agenzia, e non dice a chi arriva perché restare. Il titolo nomina il servizio come lo cercherebbe il cliente, e quello che ne ricava. Persone, città e anno vanno nel sottotitolo.
 
-**Il lettore nel titolo, con misura.** «Per il tuo e-commerce», «per la tua azienda» portano il cliente dentro il titolo, e l'autore li preferisce. Non si usano quando l'argomento è delicato, cioè salute, psicologia, questioni legali, soldi che mancano: «Psicoterapia per la tua ansia» è troppo diretto, e «Psicoterapia per l'ansia e lo stress da lavoro» dice la stessa cosa senza puntare il dito.
+**Il lettore nel titolo, con misura.** «Per il tuo e-commerce» porta il cliente dentro il titolo, e l'autore lo preferisce. Non si usa sugli argomenti delicati (salute, psicologia, questioni legali, soldi che mancano): «Psicoterapia per la tua ansia» punta il dito, «Psicoterapia per l'ansia e lo stress da lavoro» no.
 
-**Le parole calde sono una scelta di chi firma.** «Il partner ideale», «al tuo fianco», «ti accompagniamo nel tuo percorso», «passione», «i segreti del buon pane»: l'autore le usa nei titoli e le preferisce al titolo fatto di soli dati, il secondo lettore le trova generiche e scrive titoli sobri. Sono tutte e due posizioni di chi sa scrivere, quindi la skill non le aggiunge di sua iniziativa e non le toglie a chi le vuole. Si usano quando la configurazione dell'utente o la richiesta chiedono un tono caldo, e in quel caso sotto ci deve essere una riga di fatti che le regga. Senza indicazioni, il titolo nomina il servizio e il luogo, o il vantaggio, con parole piane.
+**Le parole calde sono una scelta di chi firma.** «Il partner ideale», «al tuo fianco», «ti accompagniamo nel tuo percorso», «passione»: l'autore le usa nei titoli, il secondo lettore le trova generiche e scrive titoli sobri. La skill non le aggiunge di sua iniziativa e non le toglie a chi le vuole. Si usano quando la configurazione o la richiesta chiedono un tono caldo, con sotto una riga di fatti che le regga. Senza indicazioni, il titolo nomina il servizio e il luogo, o il vantaggio, con parole piane.
 
-**«Più di», non «circa», quando il dato è approssimato.** Se la richiesta dice «circa 200 partite IVA», «seguiamo più di 150 partite IVA» promette, mentre «circa 200» mette un limite. Vale solo per i dati che sono già una stima, e il numero scelto deve restare vero. Un dato esatto resta esatto: da «600 impianti installati» non si ricava «oltre 600», che è un impianto in più di quelli veri. Un secondo lettore, a cui la skill aveva dato proprio «oltre 600», lo ha segnato come un dato non rispettato.
+**«Più di», non «circa», quando il dato è approssimato.** Da «circa 200 partite IVA», «seguiamo più di 150 partite IVA» promette, «circa 200» mette un limite. Vale solo per i dati che sono già una stima, e il numero deve restare vero. Un dato esatto resta esatto: da «600 impianti installati» non si ricava «oltre 600», e il secondo lettore lo ha segnato come un dato non rispettato.
 
-**Non tutti i fatti forniti vanno nella hero.** Si mette quello che serve a far scegliere. «Da remoto» nel titolo di un designer suona forzato, perché al cliente non cambia niente. Lo stesso vale per i numeri che descrivono l'azienda dall'interno: quanti dipendenti ha un'impresa di pulizie o quante persone ci sono in una classe non interessa a chi legge, a cui interessa il servizio. Contano i numeri che parlano del cliente o del risultato, come i locali che usano già un programma.
+**Non tutti i fatti forniti vanno nella hero.** Si mette quello che fa scegliere. «Da remoto» nel titolo di un designer suona forzato, perché al cliente non cambia niente. Lo stesso per i numeri che descrivono l'azienda dall'interno, come i dipendenti di un'impresa di pulizie. Contano quelli che parlano del cliente o del risultato, come i locali che usano già un programma.
 
-**Nel titolo niente che restringa.** Un orario, un giorno, un limite («di sera», «fino a otto persone») messi nel titolo allontanano chi non ci si riconosce subito. Stanno nella descrizione, dove chi è interessato li cerca.
+**Nel titolo niente che restringa.** Un orario o un limite («di sera», «fino a otto persone») nel titolo allontanano chi non ci si riconosce subito. Stanno nella descrizione.
 
-**Il verbo dice che cosa si fa con la cosa.** Una sala pesi nuova si prova, non si va a vedere: «vieni a provarla». È il controllo sugli accostamenti di `descrivere-e-raccontare.md`, e in una riga sola un verbo sbagliato si nota di più.
+**Il verbo dice che cosa si fa con la cosa.** Una sala pesi nuova si prova, non si va a vedere: «vieni a provarla». In una riga sola un verbo sbagliato si nota di più.
 
-**Il testo non promette più di quello che la richiesta dice.** In una riga è facile attribuire al prodotto una cosa in più. Se la richiesta dice che un programma invia da solo la fattura, «la compila e la invia da solo» gli fa fare anche la compilazione. Se i librai scelgono un libro al mese per tutti gli abbonati, «scelto per te» fa pensare a una scelta su misura. È la regola sui fatti inventati, nella forma che prende nei testi corti.
+**Il testo non promette più di quello che la richiesta dice.** Se un programma invia da solo la fattura, «la compila e la invia da solo» gli fa fare anche la compilazione. Se i librai scelgono un libro al mese per tutti gli abbonati, «scelto per te» fa pensare a una scelta su misura. È la regola sui fatti inventati, nei testi corti.
 
 **L'articolo dice quanti ce ne sono.** «Il nido di Bologna» è l'unico nido della città. «Un nido a Bologna» è uno dei tanti, ed è quello vero.
 
@@ -237,14 +233,14 @@ Quattro riscritture dell'autore, che mostrano il registro caldo. I dati di parte
 >
 > Solo 8 posti disponibili, 120 € per l'intero corso.
 
-Il primo titolo è il più piano dei quattro, e va bene così: quando il servizio e la città sono quello che il cliente cerca, bastano quelli. È anche la forma che preferisce il secondo lettore, le cui riscritture hanno tutte un titolo con il servizio e il luogo («…a Milano, dal 2012», «…su misura a Udine») e un sottotitolo di due frasi con i dati.
+Il primo titolo è il più piano, e va bene così: quando servizio e città sono quello che il cliente cerca, bastano. È la forma del secondo lettore, che scrive sempre il servizio e il luogo («…a Milano, dal 2012») con un sottotitolo di due frasi di dati.
 
 ## 8. In pratica
 
-Quando il testo da scrivere è per un sito, la prima cosa da stabilire è di quale pagina si tratta, perché una home e una pagina «chi siamo» chiedono scritture diverse. La seconda è chi parla e con quale pronome, da tenere uguale in tutto il sito.
+Per un sito si stabilisce prima di quale pagina si tratta, perché una home e un «chi siamo» chiedono scritture diverse, poi chi parla e con quale pronome, uguale in tutto il sito.
 
-Poi, per ogni frase che loda (qualità, cura, passione, eccellenza, innovazione, attenzione al cliente), ci si può chiedere quale fatto la sostiene, e scrivere il fatto al posto della lode. Se il fatto non c'è, va chiesto al cliente, e non inventato. Fanno eccezione il titolo della hero e i claim, dove la frase calda è il genere e il fatto le sta sotto (sezione 7).
+Per ogni frase che loda (qualità, cura, passione, eccellenza, innovazione) si scrive il fatto che la sostiene al posto della lode. Se il fatto non c'è, va chiesto, non inventato. Fanno eccezione la hero e i claim, dove la frase calda è il genere e il fatto le sta sotto (sezione 7).
 
-Le frasi restano sulla ventina di parole anche qui. Le anafore («zero», «niente», «senza») e i frammenti si possono usare in una home o in una pubblicità, dove sono una convenzione, una volta per pagina.
+Le frasi restano sulla ventina di parole. Anafore («zero», «niente», «senza») e frammenti stanno in una home o in una pubblicità, una volta per pagina.
 
 Per il registro delle email, dei social e della comunicazione pubblica, vedi `registri.md`.

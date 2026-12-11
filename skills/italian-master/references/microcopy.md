@@ -1,8 +1,8 @@
 # Microcopy: i testi delle interfacce
 
-Questo file serve quando il testo sta dentro un'applicazione o un sito e accompagna un'azione: un pulsante, l'etichetta di un campo, un messaggio di errore, una conferma, la schermata che compare quando non c'è ancora niente da mostrare. Sono testi di tre o quattro parole, che nessuno legge per intero e che tutti devono capire al primo sguardo, e per loro le regole sul periodo di `periodo.md` non valgono.
+Questo file serve per i testi che accompagnano un'azione dentro un'applicazione o un sito: pulsanti, etichette, errori, conferme, la schermata vuota. Testi di tre o quattro parole da capire al primo sguardo, a cui le regole di `periodo.md` non si applicano.
 
-Le indicazioni vengono dalle stringhe di otto applicazioni a codice aperto, contate una per una, e da due guide di stile pubbliche. Le applicazioni non sono nominate e nessuna stringa è riportata: gli esempi sono scritti apposta, per un servizio inventato di prenotazione di visite mediche.
+Le indicazioni vengono dalle stringhe di otto applicazioni a codice aperto e da due guide di stile pubbliche. Gli esempi sono per un servizio inventato di prenotazione di visite mediche.
 
 ## Indice
 
@@ -21,9 +21,7 @@ Le indicazioni vengono dalle stringhe di otto applicazioni a codice aperto, cont
 
 ## 1. I testi letti
 
-Circa quindicimila stringhe, per poco più di centomila parole, scaricate a ottobre 2026 dai file di lingua italiani di otto applicazioni: tre nate in italiano, tutte di servizi pubblici digitali (un'applicazione sanitaria per il telefono, un servizio di notifiche con valore legale, un'area riservata per gli enti), e cinque tradotte dall'inglese da gruppi di volontari o di professionisti italiani (un browser, un programma di messaggistica, un social network, un servizio di archiviazione, un sistema per costruire siti). Le prime dicono come scrive chi progetta un'interfaccia in italiano, le seconde come si è assestato in vent'anni l'italiano del software.
-
-Le due guide sono quella sul linguaggio dei servizi digitali della pubblica amministrazione e quella di un gruppo di localizzazione di software libero. Sono citate in `fonti.md`.
+Circa quindicimila stringhe dai file di lingua di otto applicazioni: tre servizi pubblici digitali nati in italiano, che dicono come scrive chi progetta un'interfaccia in italiano, e cinque programmi tradotti dall'inglese, che dicono come si è assestato in vent'anni l'italiano del software. Le guide sono quella dei servizi digitali della pubblica amministrazione e quella di un gruppo di localizzazione di software libero.
 
 ## 2. Le misure
 
@@ -37,31 +35,31 @@ Le due guide sono quella sul linguaggio dei servizi digitali della pubblica ammi
 | Stringhe che danno del tu | 93-276 ogni mille | 41-143 ogni mille |
 | Stringhe che danno del lei o del voi | nessuna, salvo due casi | nessuna, salvo tre casi |
 
-Metà dell'interfaccia, quindi, è fatta di etichette di tre parole al massimo, e l'altra metà di frasi intere che spiegano: nelle applicazioni nate in italiano supera le quindici parole dal 13 al 29% delle stringhe, e la percentuale più alta è quella dell'applicazione sanitaria, che ha più cose da spiegare. Il microcopy non è scrivere corto dappertutto. È scrivere corto dove si agisce e per esteso dove si spiega.
+Metà dell'interfaccia è fatta di etichette di tre parole al massimo, l'altra metà di frasi intere che spiegano: nelle applicazioni italiane dal 13 al 29% delle stringhe supera le quindici parole, di più in quella sanitaria, che ha più da spiegare. Si scrive corto dove si agisce e per esteso dove si spiega.
 
 ## 3. A chi si parla, e chi parla
 
-**Tu.** In tutte e otto le applicazioni il lettore riceve il tu, comprese le tre dei servizi pubblici, dove ci si aspetterebbe il lei. La guida al linguaggio della pubblica amministrazione chiede proprio questo: forme dirette in seconda persona, «Registrati sul sito» e non «È possibile registrarsi». Il lei resta nelle lettere e nei documenti che lo stesso ente manda (vedi `corrispondenza-formale.md`), e in un'interfaccia si usa solo se il committente lo chiede.
+**Tu.** In tutte e otto le applicazioni, comprese le tre dei servizi pubblici. La guida della pubblica amministrazione chiede proprio forme dirette in seconda persona: «Registrati sul sito», non «È possibile registrarsi». Il lei resta nelle lettere e nei documenti dell'ente (`corrispondenza-formale.md`), e in un'interfaccia solo se il committente lo chiede.
 
-**Oppure l'impersonale, ma per tutta l'interfaccia.** Una parte del software tradotto segue una convenzione più vecchia, che evita di rivolgersi all'utente: imperativo sui pulsanti («Salva») e infinito o forma impersonale nelle spiegazioni («Per continuare, inserire il codice», «Visitare la pagina di aiuto»). È una scelta legittima e ancora diffusa nei programmi per computer. Mescolare le due nella stessa schermata, con «Inserisci il codice» sopra e «Selezionare un file» sotto, è l'errore.
+**Oppure l'impersonale, ma per tutta l'interfaccia.** Parte del software tradotto segue una convenzione più vecchia: imperativo sui pulsanti («Salva») e infinito nelle spiegazioni («Per continuare, inserire il codice»). È legittima. L'errore è mescolare, con «Inserisci il codice» sopra e «Selezionare un file» sotto.
 
-**Noi, quando qualcosa non va.** Nel servizio di notifiche, che è il più curato dei tre italiani, l'applicazione parla in prima persona plurale soprattutto negli errori: non «Impossibile caricare i dati» ma, nella stessa forma, «Non siamo riusciti a caricare i tuoi appuntamenti». Chi legge capisce che l'errore non è suo.
+**Noi, quando qualcosa non va.** Il servizio italiano più curato parla in prima plurale negli errori: non «Impossibile caricare i dati», ma «Non siamo riusciti a caricare i tuoi appuntamenti». Chi legge capisce che l'errore non è suo.
 
-**Le domande dell'utente in prima persona.** Nelle pagine di aiuto i titoli sono le domande come le farebbe chi usa il servizio: «Cosa devo fare?», «Come funziona la delega?». È lo stesso principio di `tono-accogliente.md`.
+**Le domande dell'utente in prima persona.** Nelle pagine di aiuto i titoli sono le domande di chi usa il servizio: «Cosa devo fare?», «Come funziona la delega?» (`tono-accogliente.md`).
 
 ## 4. Pulsanti e comandi
 
-**Imperativo.** Nelle stringhe brevi delle otto applicazioni i comandi all'imperativo («Salva», «Annulla», «Continua») sono più di mille, e quelli all'infinito («Salvare») meno di quaranta. L'infinito sui pulsanti è un uso che il software italiano ha abbandonato.
+**Imperativo.** Più di mille comandi all'imperativo («Salva», «Annulla», «Continua») contro meno di quaranta all'infinito: l'infinito sui pulsanti il software italiano l'ha abbandonato.
 
-**Verbo e oggetto.** Quando sulla schermata c'è più di un'azione, il pulsante dice anche su che cosa agisce: «Prenota la visita», «Scarica il referto». L'articolo si tiene in poco più della metà dei casi e si toglie quando lo spazio è poco («Aggiungi contatto»): vanno bene tutte e due le forme, purché in tutta l'interfaccia sia la stessa.
+**Verbo e oggetto.** Con più azioni sulla schermata, il pulsante dice su che cosa agisce: «Prenota la visita», «Scarica il referto». L'articolo si tiene in poco più di metà dei casi e si toglie quando manca spazio («Aggiungi contatto»): vanno bene tutte e due, purché uguali in tutta l'interfaccia.
 
-**Il pulsante ripete il verbo della domanda.** Sotto «Vuoi annullare la prenotazione?» stanno «Annulla la prenotazione» e «Torna indietro», non «Sì» e «No», e nemmeno «Conferma» e «Annulla», che in questo caso si contraddicono.
+**Il pulsante ripete il verbo della domanda.** Sotto «Vuoi annullare la prenotazione?» stanno «Annulla la prenotazione» e «Torna indietro», non «Sì» e «No», né «Conferma» e «Annulla», che qui si contraddicono.
 
 **I titoli delle finestre sono nomi.** «Nuova prenotazione», «Dati di fatturazione», «Modifica del profilo».
 
 ## 5. Messaggi di errore
 
-Un messaggio di errore dice che cosa è successo, e poi che cosa può fare chi legge. Quando è breve le due cose stanno in due frasi, ed è uno dei pochi casi in cui la frase di quattro parole è la forma giusta.
+Un errore dice che cosa è successo e che cosa può fare chi legge, in due frasi, uno dei pochi casi in cui la frase di quattro parole è giusta.
 
 Le formule contate nelle otto applicazioni:
 
@@ -75,30 +73,30 @@ Le formule contate nelle otto applicazioni:
 | «Qualcosa è andato storto» | Nove volte in tutto, sei nelle italiane | Regge come titolo, se sotto c'è la spiegazione |
 | «Ops» | Quattro volte su quindicimila stringhe | Non è l'italiano delle interfacce |
 
-Per i campi di un modulo la forma è nominale e senza punto: «Indirizzo email non valido», «Codice fiscale non valido», «Campo obbligatorio». «Non valido» è la formula di gran lunga più comune, e conviene aggiungere il formato atteso quando l'utente non può indovinarlo: «Data non valida. Scrivila così: 12/03/2027».
+Per i campi di un modulo la forma è nominale e senza punto: «Indirizzo email non valido», «Campo obbligatorio». Se l'utente non può indovinare il formato, lo si aggiunge: «Data non valida. Scrivila così: 12/03/2027».
 
-Quando l'errore è dell'utente lo si dice senza rimproverare e senza scusarsi: «Hai inserito un codice sbagliato per tre volte. Chiedine uno nuovo e riprova». Quando è del servizio lo si dice chiaramente, perché chi legge non perda tempo a cercare che cosa ha sbagliato: «Il servizio non è disponibile per un problema tecnico. Riprova più tardi».
+L'errore dell'utente si dice senza rimproverare e senza scusarsi: «Hai inserito un codice sbagliato per tre volte. Chiedine uno nuovo e riprova». Quello del servizio si dice chiaramente, perché chi legge non cerchi che cosa ha sbagliato: «Il servizio non è disponibile per un problema tecnico. Riprova più tardi».
 
 ## 6. Conferme
 
-Si chiede conferma solo per quello che non si può annullare o che ha un costo. Le forme contate sono tre: «Vuoi davvero…?» (33 volte), «Confermi di voler…?» (22, la preferita dalle applicazioni italiane) e «Sei sicuro di voler…?» (20, calco di *Are you sure you want to*, che una delle due guide sconsiglia). La prima e la seconda sono preferibili, e la terza obbliga a scegliere tra «sicuro» e «sicura».
+Si chiede conferma solo per quello che non si annulla o ha un costo. Le forme sono «Vuoi davvero…?» (33 volte), «Confermi di voler…?» (22, la preferita dalle applicazioni italiane) e «Sei sicuro di voler…?» (20, calco di *Are you sure you want to*, sconsigliato da una delle guide e che obbliga a scegliere tra «sicuro» e «sicura»).
 
 Sotto la domanda va la conseguenza, in una frase: «Vuoi annullare la visita del 12 marzo? Il posto tornerà disponibile per altri pazienti».
 
 ## 7. Stati vuoti, attese, operazioni riuscite
 
-**Niente da mostrare.** Le due forme sono «Nessun…» (169 stringhe, in tutte le applicazioni) e «Non hai ancora…» (143). La prima sta bene per i risultati di una ricerca («Nessun risultato per questa ricerca»), la seconda per le cose che l'utente potrebbe aggiungere, e allora dice anche come: «Non hai ancora prenotato nessuna visita. Per farlo, cerca un medico o una prestazione».
+**Niente da mostrare.** «Nessun…» (169 stringhe) per i risultati di una ricerca («Nessun risultato per questa ricerca»), «Non hai ancora…» (143) per le cose che l'utente potrebbe aggiungere, e allora dice come: «Non hai ancora prenotato nessuna visita. Per farlo, cerca un medico o una prestazione».
 
-**Attesa.** Un nome, con «in corso» o con i puntini: «Caricamento in corso», «Invio…». I puntini di attesa sono un uso dei programmi per computer, e le applicazioni italiane per il web quasi non li hanno.
+**Attesa.** Un nome con «in corso» o con i puntini: «Caricamento in corso», «Invio…». I puntini sono dei programmi per computer, quasi assenti nelle applicazioni italiane per il web.
 
-**Operazione riuscita.** Participio e avverbio, senza soggetto e senza festa: «Prenotazione annullata», «Indirizzo email aggiunto correttamente». «Correttamente» si trova in tutte e otto le applicazioni, «con successo», che ricalca *successfully*, in tre.
+**Operazione riuscita.** Participio e avverbio, senza soggetto e senza festa: «Prenotazione annullata», «Indirizzo email aggiunto correttamente». «Correttamente» è in tutte e otto, «con successo», calco di *successfully*, in tre.
 
 ## 8. Punteggiatura e maiuscole
 
 - Pulsanti, etichette, voci di menu, titoli e messaggi di un campo non hanno il punto finale.
-- Le frasi intere lo hanno in sei o sette casi su dieci. La regola pratica è che una frase sola, in un avviso breve, può farne a meno, e che due frasi di seguito lo vogliono tutte e due. Quello che conta è decidere una volta.
-- Il punto esclamativo compare in una stringa su cento o meno. Per un'operazione riuscita non serve.
-- La maiuscola va solo alla prima parola e ai nomi propri: «Salva le modifiche», non «Salva Le Modifiche». Le maiuscole a ogni parola sono la traccia più visibile di un'interfaccia tradotta male.
+- Le frasi intere lo hanno in sei o sette casi su dieci: una frase sola in un avviso breve può farne a meno, due di seguito lo vogliono tutte e due. Si decide una volta.
+- L'esclamativo compare in una stringa su cento o meno. Per un'operazione riuscita non serve.
+- Maiuscola solo alla prima parola e ai nomi propri: «Salva le modifiche», non «Salva Le Modifiche», la traccia più visibile di un'interfaccia tradotta male.
 - I nomi dei pulsanti citati in una frase stanno tra virgolette: «Per riprovare premi “Annulla”».
 
 ## 9. Le parole
@@ -125,7 +123,7 @@ I plurali inglesi restano invariati (i file, i link, gli account), e un termine 
 
 ## 10. I calchi che nelle interfacce vere non ci sono
 
-Un'interfaccia generata in italiano si riconosce da formule che traducono l'inglese parola per parola e che nelle quindicimila stringhe lette mancano del tutto o quasi.
+Un'interfaccia generata si riconosce da formule tradotte parola per parola che nelle quindicimila stringhe mancano o quasi.
 
 | Calco | Quante volte nel campione | In italiano |
 | --- | --- | --- |
@@ -136,9 +134,9 @@ Un'interfaccia generata in italiano si riconosce da formule che traducono l'ingl
 | Benvenuto a bordo!, Sei tutto pronto! | «Benvenuto» in testa 2 volte | La prima cosa da fare |
 | Non esitare a contattarci | Mai | «Hai bisogno di aiuto?», con il recapito |
 
-Una correzione a quello che dice `calchi.md`: «Assicurati di» nelle istruzioni di un'interfaccia non è un segnale. Si trova in sei applicazioni su otto, comprese le italiane, nei casi in cui c'è davvero una condizione da verificare prima di procedere («Assicurati che il telefono sia collegato a Internet»). Resta un calco in un articolo o in una pagina di presentazione.
+Una correzione a `calchi.md`: «Assicurati di» nelle istruzioni di un'interfaccia non è un segnale. È in sei applicazioni su otto, italiane comprese, quando c'è davvero una condizione da verificare («Assicurati che il telefono sia collegato a Internet»). Resta un calco in un articolo o in una pagina di presentazione.
 
-L'italiano occupa circa un quinto di spazio in più dell'inglese. Quando una stringa non entra si cerca la parola più corta («Invia» e non «Procedi all'invio»), e gli articoli non si tolgono dalle frasi per farle entrare.
+L'italiano occupa circa un quinto in più dell'inglese. Se una stringa non entra si cerca la parola più corta («Invia», non «Procedi all'invio»), senza togliere gli articoli.
 
 ## 11. Un esempio
 
@@ -164,7 +162,7 @@ Versione scritta in italiano:
 >
 > Non siamo riusciti ad annullare la visita. La prenotazione è ancora valida: riprova tra qualche minuto, oppure chiama il centro.
 
-Nella prima versione «annullare» ha due significati nella stessa schermata, i pulsanti non dicono che cosa fanno e l'errore non dice se la visita è stata annullata oppure no, che è la sola cosa che al paziente interessa. Nella seconda ogni stringa risponde a una domanda che chi legge ha in quel momento.
+Nella prima «annullare» ha due significati nella stessa schermata, i pulsanti non dicono che cosa fanno e l'errore non dice se la visita è stata annullata, la sola cosa che interessa al paziente. Nella seconda ogni stringa risponde a una domanda che chi legge ha in quel momento.
 
 ## 12. In pratica
 

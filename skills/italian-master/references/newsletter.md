@@ -19,9 +19,7 @@ Le misure vengono da tredici newsletter italiane d'autore e di redazione, lette 
 
 ## 1. I testi letti, e quelli che mancano
 
-Centotrentasei numeri di tredici newsletter, circa trecentomila parole, usciti tra il 2025 e l'ottobre 2026 e letti dai rispettivi archivi pubblici: tecnologia, informazione e media, politica estera, marketing, cultura e società. In maggioranza sono firmate da una persona, le altre da una redazione o da un collettivo.
-
-Mancano le newsletter di negozi, studi e piccole aziende, che non hanno archivi pubblici da leggere in serie. Per quelle la sezione 8 applica le forme osservate qui e le indicazioni di `siti.md` e di `tono-e-pubblico.md`, e va presa come un'indicazione di metodo e non come una misura.
+Centotrentasei numeri di tredici newsletter (tecnologia, media, politica estera, marketing, cultura), circa trecentomila parole, in maggioranza firmate da una persona. Mancano quelle di negozi, studi e piccole aziende, senza archivi pubblici: la sezione 8 è un'indicazione di metodo, non una misura.
 
 ## 2. Le misure
 
@@ -39,13 +37,13 @@ Mancano le newsletter di negozi, studi e piccole aziende, che non hanno archivi 
 | Punti esclamativi nel testo | da 0,1 a 3 ogni mille parole |
 | Numeri che cominciano con un saluto | 19%, quasi tutti di tre newsletter |
 
-Il passo delle frasi è quello dei giornali misurato in `periodo.md`. Una newsletter d'autore è un articolo che arriva per posta, e chi la scrive non accorcia le frasi perché il lettore è al telefono. Cambiano i capoversi, più brevi di quelli di un saggio, e i titoletti, che spezzano il numero in parti da tre o quattrocento parole.
+Il passo delle frasi è quello dei giornali (`periodo.md`): una newsletter d'autore è un articolo che arriva per posta, e non si accorciano le frasi perché il lettore è al telefono. Cambiano i capoversi, più brevi di un saggio, e i titoletti, ogni tre o quattrocento parole.
 
 ## 3. Il titolo e il sottotitolo
 
-**Il titolo è quello di un articolo.** Cinque parole in mediana, senza punto, senza maiuscole a ogni parola (una volta su 136) e senza esclamativi. Dice il tema del numero con un'affermazione, un nome o una domanda vera: una su otto comincia con «come», «perché», «che cosa», «quando». Quattordici titoli su 136 portano in testa il numero dell'uscita («#147»), e solo una newsletter su tredici si intitola con il proprio nome e il mese.
+**Il titolo è quello di un articolo.** Cinque parole in mediana, senza punto, senza maiuscole a ogni parola e senza esclamativi. Dice il tema con un'affermazione, un nome o una domanda vera. Quattordici titoli su 136 portano in testa il numero dell'uscita («#147»), e una sola newsletter si intitola con il proprio nome e il mese.
 
-**Il sottotitolo c'è sempre, ed è lungo.** Tutti i 136 numeri ne hanno uno, di quattordici parole in mediana, e fa il lavoro che in `titoli.md` è descritto per l'anteprima: dice che cosa c'è dentro. Dove il titolo è breve o allusivo, il sottotitolo è piano e completo, e spesso elenca i due o tre argomenti del numero.
+**Il sottotitolo c'è sempre, ed è lungo.** Quattordici parole in mediana, e dice che cosa c'è dentro, come l'anteprima di `titoli.md`. Dove il titolo è breve o allusivo, il sottotitolo è piano e completo, e spesso elenca i due o tre argomenti.
 
 > Titolo: Il Comune paga la cargo bike
 >
@@ -53,22 +51,22 @@ Il passo delle frasi è quello dei giornali misurato in `periodo.md`. Una newsle
 
 ## 4. Come comincia un numero
 
-Le aperture lette sono di quattro tipi, e ogni newsletter tiene quasi sempre lo stesso.
+Le aperture sono di quattro tipi, e ogni newsletter tiene quasi sempre lo stesso.
 
-- **Dal fatto, come un articolo.** È il tipo più diffuso, in cinque o sei newsletter su tredici: una data, un nome, la cosa accaduta. Niente saluto e niente presentazione.
-- **Dal saluto, con una formula fissa.** «Ciao!» oppure «Benvenute e benvenuti alla puntata numero…», seguiti in una riga da quello di cui si parla. Lo fanno tre newsletter su tredici, sempre con le stesse parole, e la ripetizione è voluta: è il modo in cui il lettore le riconosce.
-- **Dalla prima persona.** Chi scrive racconta che cosa ha fatto, visto o letto in settimana, e da lì arriva al tema. Un'apertura su quattro ha nella prima riga un «ho», un «mi» o un «abbiamo».
-- **Dal filo con il numero precedente.** «L'ultima volta avevamo parlato di», in una riga, e poi il tema nuovo. Lo fa una delle newsletter personali.
+- **Dal fatto, come un articolo**, il tipo più diffuso: una data, un nome, la cosa accaduta, senza saluto né presentazione.
+- **Dal saluto, con una formula fissa.** «Ciao!» o «Benvenute e benvenuti alla puntata numero…», e in una riga il tema. La ripetizione è voluta: è il modo in cui il lettore riconosce la newsletter.
+- **Dalla prima persona.** Che cosa chi scrive ha fatto, visto o letto in settimana, e da lì il tema. Un'apertura su quattro ha nella prima riga un «ho», un «mi» o un «abbiamo».
+- **Dal filo con il numero precedente.** «L'ultima volta avevamo parlato di», e poi il tema nuovo.
 
-Le aperture che partono dall'epoca o dalla stagione sono poche, una quindicina su 136 anche contandole con larghezza, e quelle che annunciano il contenuto («in questo numero», «oggi parliamo di») sono cinque.
+Le aperture dall'epoca o dalla stagione sono una quindicina su 136, quelle che annunciano il contenuto («in questo numero») cinque.
 
 ## 5. A chi si parla, e chi parla
 
-**Al lettore si dà del tu, al singolare.** Nelle tredici newsletter le forme del tu sono seicento e quelle del voi centocinquanta, e in nove su tredici il tu prevale. La newsletter arriva in una casella di posta personale e si rivolge a una persona: «la trovi a questo link», «se ti è piaciuta». Il voi compare soprattutto nei saluti («Benvenute e benvenuti») e nelle newsletter di redazione. Tre newsletter su tredici, tutte di informazione, al lettore non si rivolgono quasi mai.
+**Al lettore si dà del tu, al singolare**: seicento forme contro centocinquanta del voi, e il tu prevale in nove newsletter su tredici. La newsletter arriva in una casella personale e parla a una persona: «la trovi a questo link», «se ti è piaciuta». Il voi sta soprattutto nei saluti («Benvenute e benvenuti») e nelle newsletter di redazione.
 
-**Chi scrive dice «io» se è una persona e «noi» se è una redazione**, e lo tiene per tutto il numero. Per una newsletter aziendale decide la configurazione dell'utente, e in mancanza il noi.
+**Chi scrive dice «io» se è una persona e «noi» se è una redazione**, per tutto il numero. Per una newsletter aziendale decide la configurazione, e in mancanza il noi.
 
-Tu e voi nello stesso numero si trovano, ma solo nella forma «saluto al plurale, discorso al singolare». Passare dall'uno all'altro nel corpo del testo resta un errore.
+Tu e voi convivono solo come «saluto al plurale, discorso al singolare». Passare dall'uno all'altro nel corpo è un errore.
 
 ## 6. Com'è fatto il corpo
 
@@ -88,11 +86,11 @@ Il testo finisce quando ha finito, come in `attacchi-e-chiusure.md`. Sotto c'è 
 | Un grazie | 38 |
 | Un saluto («A presto», «Alla prossima») | 21 |
 
-L'invito a rispondere è il più frequente perché in una newsletter è vero: la risposta arriva nella casella di chi scrive. Si mette quando qualcuno le risposte le legge. Di questi quattro elementi ne bastano uno o due, e una chiusura che ringrazia, saluta, invita a condividere e chiede un parere fa la fine dei tre ringraziamenti della lettera gonfia.
+L'invito a rispondere è il più frequente perché qui è vero: la risposta arriva a chi scrive. Si mette se qualcuno le legge. Bastano uno o due di questi elementi: una chiusura che ringrazia, saluta, invita a condividere e chiede un parere è la lettera gonfia dei tre ringraziamenti.
 
 ## 8. La newsletter di un'attività
 
-Un negozio, uno studio o un'associazione scrivono numeri più corti, e li scrivono perché hanno da comunicare qualcosa: un orario che cambia, un corso che comincia, un prodotto arrivato. Le forme viste sopra si applicano così.
+Un negozio, uno studio o un'associazione scrivono numeri più corti, quando hanno da comunicare qualcosa: un orario che cambia, un corso, un prodotto arrivato.
 
 - **Oggetto e sottotitolo dicono la notizia**, con la data se c'è. «La newsletter di ottobre» non lo apre nessuno, e «Dal 18 ottobre apriamo anche la domenica» sì.
 - **La prima frase è la notizia**, non il saluto alla stagione e non il bilancio del mese passato.

@@ -1,8 +1,6 @@
 # Attacchi e chiusure: come cominciano e come finiscono i testi veri
 
-Le prime due frasi e le ultime due sono i punti in cui un testo generato si tradisce più facilmente, perché sono quelli in cui il modello segue uno schema: apre preparando il terreno e chiude tirando una morale. Questo file descrive come cominciano e come finiscono gli articoli veri, sulla base di ottantasei pezzi usciti tra settembre e ottobre 2026 su otto testate italiane online, tra quotidiani e riviste.
-
-Gli esempi non sono citazioni. Sono frasi scritte apposta sul modello di quelle lette, con fatti, nomi e numeri inventati, e servono a mostrare la forma.
+Le prime due frasi e le ultime due sono i punti in cui un testo generato si tradisce più facilmente, perché il modello segue uno schema: apre preparando il terreno e chiude con una morale. Questo file descrive come cominciano e finiscono ottantasei articoli di otto testate italiane online. Gli esempi sono scritti sul loro modello, con fatti, nomi e numeri inventati.
 
 ## Indice
 
@@ -16,7 +14,7 @@ Gli esempi non sono citazioni. Sono frasi scritte apposta sul modello di quelle 
 
 ## 1. Come comincia una notizia
 
-Nei quotidiani online che curano la lingua, quasi tutte le notizie cominciano allo stesso modo: una sola frase lunga che dice quando, chi, che cosa e dove, con dentro le spiegazioni indispensabili sotto forma di apposizioni e relative.
+Nei quotidiani online che curano la lingua quasi tutte le notizie cominciano con una sola frase lunga che dice quando, chi, che cosa e dove, con le spiegazioni indispensabili in apposizioni e relative.
 
 > Martedì la giunta regionale ha approvato il piano che sposta al 2028 la chiusura dell'inceneritore di Borgo San Pietro, il più vecchio dei tre ancora attivi in regione.
 
@@ -24,9 +22,9 @@ Nei quotidiani online che curano la lingua, quasi tutte le notizie cominciano al
 
 > Almeno quaranta persone sono state evacuate nella notte da un condominio di via Marsala, a Pavia, dopo che un incendio partito dai garage aveva riempito di fumo le scale.
 
-Si notano alcune costanti. Il tempo verbale è il passato prossimo, e la frase è spesso al passivo, perché in una notizia conta chi ha subito il fatto più di chi ne dà conto. Il luogo viene spiegato a chi non lo conosce («una cittadina di ventimila abitanti a sud di Torino»). I numeri hanno accanto la parola che li misura («almeno», «quasi», «oltre», «più di»). E la frase comincia molto spesso con un complemento di tempo o di luogo («Martedì», «Il 27 settembre», «In Brasile», «Nell'ultima settimana»): tra le frasi dei giornali letti una su sei comincia con una preposizione, nei testi generati una su dieci.
+Le costanti: passato prossimo, spesso passivo, perché conta chi ha subito il fatto più di chi ne dà conto; il luogo spiegato a chi non lo conosce («una cittadina di ventimila abitanti a sud di Torino»); i numeri con la parola che li misura («almeno», «quasi», «oltre»); e spesso un complemento di tempo o di luogo in testa («Martedì», «In Brasile»), una frase su sei nei giornali, una su dieci nei testi generati.
 
-La seconda frase, di solito, dà la causa o il contesto immediato, e lo fa agganciandosi alla prima con un «infatti», un «per questo», un «secondo»:
+La seconda frase dà di solito la causa o il contesto, agganciandosi alla prima con un «infatti», un «per questo», un «secondo»:
 
 > La decisione è arrivata dopo che a giugno l'azienda sanitaria aveva segnalato un aumento delle polveri nei quartieri vicini all'impianto.
 
@@ -56,29 +54,29 @@ Quando non c'è una notizia del giorno, i modi di cominciare sono più vari, ma 
 
 **Da una citazione**, usata con parsimonia e solo se è forte, e sempre di parole dette davvero.
 
-In tutti questi casi nella prima frase c'è già qualcosa di preciso: una data, un nome proprio, una cifra, un luogo. È la differenza più evidente rispetto agli attacchi generati, che cominciano con un soggetto generico introdotto dall'articolo indeterminativo («Un assistente AI può…», «Una fotografia della Luna può…», «Un responsabile commerciale vuole…»). Nei testi generati esaminati una frase su otto comincia con «Un» o «Una», nei giornali una su quaranta.
+In tutti questi casi la prima frase ha già qualcosa di preciso: una data, un nome, una cifra, un luogo. Gli attacchi generati cominciano invece con un soggetto generico e l'indeterminativo («Un assistente AI può…», «Un responsabile commerciale vuole…»): una frase su otto, contro una su quaranta nei giornali.
 
 ## 3. Come comincia un commento
 
-I pezzi di opinione hanno un attacco più libero, spesso con un avverbio che dichiara subito il tono o con una frase che prende posizione.
+L'attacco è più libero, spesso con un avverbio che dichiara il tono o una frase che prende posizione.
 
 > Ovviamente il sindaco non ha mai pensato, nemmeno per un momento, di rinunciare alla candidatura.
 
 > La città rischia di perdere il suo unico cinema. Non perché manchino gli spettatori, che anzi negli ultimi due anni sono aumentati, ma perché il proprietario dell'edificio ha altri progetti.
 
-Nel secondo esempio c'è un «non perché… ma perché» che è l'uso onesto della negazione: scarta una spiegazione che il lettore potrebbe davvero dare e la sostituisce con quella giusta.
+Il «non perché… ma perché» è l'uso onesto della negazione: scarta una spiegazione che il lettore potrebbe davvero dare e mette quella giusta.
 
-Un altro attacco frequente nei commenti riprende una frase celebre e la piega verso l'argomento. Funziona quando il lettore riconosce il riferimento e quando la variazione porta dritto al punto.
+Un altro attacco frequente riprende una frase celebre e la piega verso l'argomento. Funziona se il lettore riconosce il riferimento e la variazione porta dritto al punto.
 
 ## 4. Quello che negli attacchi veri non c'è
 
-Tra la sessantina di attacchi che ho letto uno per uno, nessuno comincia con una considerazione sull'epoca, sul mondo o sull'importanza dell'argomento, e nessuno con una domanda retorica rivolta al lettore. Nessuno annuncia quello che sta per fare («In questo articolo vedremo»), e nessuno parte da una definizione.
+Nessuno della sessantina di attacchi letti uno per uno comincia dall'epoca, dal mondo o dall'importanza dell'argomento, con una domanda retorica al lettore, con l'annuncio di quello che farà («In questo articolo vedremo») o con una definizione.
 
-Mancano anche gli attacchi a scenario, quelli in cui si immagina una situazione tipo («Quando un incendio nasce in una zona isolata, possono passare minuti preziosi…») prima di arrivare al fatto. Sono corretti e perfino eleganti, ma un giornalista li usa una volta su venti, e solo quando la scena è accaduta davvero e ha un nome e una data.
+Mancano anche gli attacchi a scenario, che immaginano una situazione tipo («Quando un incendio nasce in una zona isolata, possono passare minuti preziosi…») prima del fatto: corretti e perfino eleganti, ma un giornalista li usa una volta su venti, e solo per una scena accaduta, con un nome e una data.
 
 ## 5. Come finisce un articolo
 
-Qui la differenza con i testi generati è ancora più netta. Gli articoli informativi finiscono quando finiscono le informazioni, e l'ultima frase è di solito la meno importante del pezzo: un dato in più, un precedente, una data futura, una riga di biografia.
+Qui la differenza è più netta. Gli articoli informativi finiscono quando finiscono le informazioni, e l'ultima frase è di solito la meno importante: un dato in più, un precedente, una data futura, una riga di biografia.
 
 > Secondo la prefettura, nelle due settimane di sciopero sono stati cancellati 312 treni regionali. I rimborsi si possono chiedere fino al 30 novembre.
 
@@ -92,15 +90,15 @@ Altre volte chiude una citazione, lasciata senza commento, oppure la riserva di 
 
 > Gli autori avvertono però che il campione era piccolo e che serviranno altri studi per capire se l'effetto dura nel tempo.
 
-Ogni tanto, più o meno in un articolo su dieci, l'ultima frase è una battuta breve e asciutta. Funziona proprio perché è rara e perché non spiega niente:
+In un articolo su dieci circa l'ultima frase è una battuta breve e asciutta, che funziona perché è rara e non spiega niente:
 
 > Resta il problema dei costi: ogni chilometro di galleria, secondo le stime del ministero, vale quanto un piccolo ospedale. Scavare sotto il lago non sarà economico.
 
-Nessuno dei trentadue articoli del quotidiano letto più a fondo si chiude con un riassunto, con una morale, con uno sguardo al futuro in generale o con una domanda rivolta al lettore. Non c'è nessun «In conclusione», e non c'è nessun paragrafo che ripeta il titolo con altre parole.
+Nessuno dei trentadue articoli del quotidiano letto più a fondo chiude con un riassunto, una morale, uno sguardo generico al futuro o una domanda al lettore. Nessun «In conclusione», nessun paragrafo che ripete il titolo.
 
 ## 6. Come finisce un commento
 
-Un pezzo di opinione ha il diritto di chiudere con un giudizio, e lo fa. Ma anche qui la chiusura porta qualcosa di nuovo, che sia una conseguenza, una richiesta o un dubbio, e non ripete la tesi.
+Un pezzo di opinione chiude con un giudizio, ma porta qualcosa di nuovo (una conseguenza, una richiesta, un dubbio) e non ripete la tesi.
 
 > Prima di chiedere altri fondi, l'assessore dovrebbe dire ai cittadini come sono stati spesi quelli dell'anno scorso.
 
@@ -110,12 +108,12 @@ Uno dei saggi letti, dopo tremila parole di argomenti, comincia l'ultimo capover
 
 ## 7. In pratica
 
-Per l'attacco di un testo informativo, la prima frase dovrebbe contenere il fatto e almeno due tra una data, un nome proprio, un luogo e un numero, e stare in piedi da sola. Se la prima frase si può togliere senza che il lettore perda un'informazione, era un preambolo.
+In un testo informativo la prima frase contiene il fatto e almeno due tra data, nome, luogo e numero, e sta in piedi da sola. Se si può togliere senza perdere un'informazione, era un preambolo.
 
-Per l'attacco di un testo che spiega, conviene partire da una cosa precisa che il lettore conosce o da una scena accaduta, e arrivare al punto entro la terza frase.
+In un testo che spiega si parte da una cosa precisa che il lettore conosce o da una scena accaduta, e si arriva al punto entro la terza frase.
 
-Per la chiusura, la domanda da farsi è se l'ultima frase aggiunge un'informazione. Se riassume, giudica o guarda al futuro in termini generali, il testo finisce una frase prima, o un capoverso prima. In un testo informativo va benissimo che l'ultima riga sia un dettaglio minore.
+In chiusura ci si chiede se l'ultima frase aggiunge un'informazione. Se riassume, giudica o guarda genericamente al futuro, il testo finisce una frase o un capoverso prima. In un testo informativo l'ultima riga può benissimo essere un dettaglio minore.
 
-Un'avvertenza che vale per chi scrive con questa skill: gli esempi di questa pagina hanno fatti inventati perché sono esempi. In un testo vero, date, nomi e numeri devono venire dall'utente o da una fonte.
+Gli esempi di questa pagina hanno fatti inventati perché sono esempi. In un testo vero date, nomi e numeri vengono dall'utente o da una fonte.
 
 Il titolo ha regole sue, che sono in `titoli.md`.

@@ -20,9 +20,7 @@ Le misure vengono da venti romanzi e raccolte di novelle italiani usciti tra il 
 
 ## 1. I testi letti, e quelli che mancano
 
-Venti libri di dodici autori, da Wikisource: Verga, Pirandello, Svevo, Deledda, Tozzi, Fogazzaro, De Roberto, De Marchi, Capuana, D'Annunzio, Collodi e Salgari. Sono un milione e seicentosessantamila parole, 417 capitoli e quasi ventitremila battute di dialogo. L'elenco è in `fonti.md`. Uno dei venti libri impagina il dialogo dentro i capoversi in un modo che il conteggio non riconosce, e per le misure sul dialogo i libri sono diciannove.
-
-Manca la narrativa realistica di oggi, che è sotto diritti e non si può leggere in serie. Le sole misure contemporanee di questa skill sono quelle dei ventisei racconti di `narrativa-fantastica.md`, che hanno frasi di quindici parole e un quinto del testo in dialogo. Dai romanzi letti qui si prende quindi quello che non è cambiato: quanto parlano i personaggi, quanto è lunga una battuta, come si dice chi parla, come si apre e si chiude un capitolo. Il passo delle frasi narrate va preso dai contemporanei: una quindicina di parole, contro le venti di questi libri.
+Venti romanzi e raccolte di dodici autori, da Verga a Salgari: un milione e seicentosessantamila parole, 417 capitoli, quasi ventitremila battute. Manca la narrativa realistica di oggi, sotto diritti. Da questi libri si prende quello che non è cambiato (quanto parlano i personaggi, quanto è lunga una battuta, come si dice chi parla, come si apre e si chiude un capitolo). Il passo delle frasi narrate va preso dai contemporanei di `narrativa-fantastica.md`: una quindicina di parole, contro le venti di questi libri.
 
 ## 2. Le misure
 
@@ -64,65 +62,64 @@ Sei verbi coprono sette attribuzioni su dieci, e «dire» da solo una su tre.
 
 ## 3. Scena e riassunto
 
-Un racconto alterna due modi. La **scena** mostra un momento mentre accade: un luogo, un'ora, dei gesti, delle battute, e il tempo del racconto va piano quanto quello dei fatti. Il **riassunto** copre in poche righe giorni o anni, e serve a portare il lettore da una scena all'altra.
+Un racconto alterna due modi. La **scena** mostra un momento mentre accade (un luogo, un'ora, gesti, battute), e il racconto va piano quanto i fatti. Il **riassunto** copre in poche righe giorni o anni, e porta da una scena all'altra.
 
-- **Quello che conta si mostra in scena.** L'incontro, il litigio, la scoperta, la decisione: se è il punto in cui la storia cambia, il lettore deve esserci. Un racconto che dice «discussero a lungo e alla fine lei se ne andò» ha riassunto la sua scena migliore.
-- **Quello che collega si riassume.** Il viaggio, le settimane di attesa, l'abitudine di ogni mattina. Nei libri letti un capoverso che comincia con un salto di tempo arriva ogni cinquemila parole circa: in un romanzo il riassunto è raro e breve, e quasi tutto è scena o sfondo.
-- **Un racconto generato è quasi sempre un riassunto**, anche quando ha le frasi corte: racconta dall'alto una vicenda intera, con i sentimenti dichiarati e nessuna battuta. Un racconto di due pagine regge una scena, due al massimo. Conviene sceglierne una e starci dentro.
-- **La scena comincia tardi e finisce presto.** Si entra quando la cosa sta già succedendo, senza il risveglio, la colazione e il tragitto, e si esce appena è successa.
-- **I sentimenti si vedono da quello che il personaggio fa.** «Era nervoso» è un riassunto. Un uomo che piega una bolletta in quattro e la mette nel taschino è una scena, e il lettore capisce da solo.
+- **Quello che conta si mostra in scena.** L'incontro, il litigio, la scoperta, la decisione: dove la storia cambia, il lettore deve esserci. «Discussero a lungo e alla fine lei se ne andò» ha riassunto la scena migliore.
+- **Quello che collega si riassume.** Il viaggio, le settimane di attesa, l'abitudine di ogni mattina. Un capoverso che apre con un salto di tempo arriva ogni cinquemila parole circa: il riassunto è raro e breve.
+- **Un racconto generato è quasi sempre un riassunto**, anche a frasi corte: una vicenda intera vista dall'alto, sentimenti dichiarati, nessuna battuta. Due pagine reggono una scena, due al massimo. Se ne sceglie una e ci si sta dentro.
+- **La scena comincia tardi e finisce presto.** Si entra quando la cosa sta già succedendo, senza risveglio, colazione e tragitto, e si esce appena è successa.
+- **I sentimenti si vedono da quello che il personaggio fa.** «Era nervoso» è un riassunto. Un uomo che piega una bolletta in quattro e la mette nel taschino è una scena.
 
 ## 4. Il dialogo
 
-**Quanto.** Nei libri letti il dialogo occupa in mediana poco più di un quarto del testo, e in nessuno meno di un decimo. Un racconto senza una battuta è possibile, ma è una scelta, e va fatta sapendolo.
+**Quanto.** In mediana poco più di un quarto del testo, in nessun libro meno di un decimo. Un racconto senza battute è una scelta, da fare sapendolo.
 
-**Le battute sono brevi.** Otto parole in mediana, e una su tre non supera le cinque: «Ho perso l'autobus.», «E allora?», «Lascia stare.». Una battuta su dieci supera le quaranta parole, ed è quella in cui un personaggio racconta o si sfoga. Tre battute lunghe di fila sono tre monologhi.
+**Le battute sono brevi.** Otto parole in mediana, una su tre fino a cinque: «Ho perso l'autobus.», «E allora?», «Lascia stare.». Una su dieci supera le quaranta, quando un personaggio racconta o si sfoga. Tre battute lunghe di fila sono tre monologhi.
 
-**Metà dei dialoghi è una battuta sola**, messa in mezzo alla narrazione: una frase detta, e il racconto prosegue. Gli scambi lunghi, di dieci battute o più, sono quattro su cento. Il dialogo sta dentro la scena, tra i gesti e le cose, e raramente va avanti da solo per una pagina.
+**Metà dei dialoghi è una battuta sola** in mezzo alla narrazione. Gli scambi di dieci battute o più sono quattro su cento: il dialogo sta dentro la scena, tra gesti e cose.
 
-**Una battuta fa succedere qualcosa.** Chiede, rifiuta, nasconde, minaccia, cambia discorso. I saluti, le presentazioni e i convenevoli si saltano, a meno che il modo di salutare dica qualcosa.
+**Una battuta fa succedere qualcosa.** Chiede, rifiuta, nasconde, minaccia, cambia discorso. Saluti e convenevoli si saltano, a meno che il modo di salutare dica qualcosa.
 
-**I personaggi non si dicono quello che sanno già**, e non rispondono sempre alla domanda. Chi viene accusato di arrivare tardi non spiega perché: risponde «Ho perso l'autobus», e l'altro dice «Lo perdi tre volte alla settimana». Quello che pensano davvero sta sotto le battute.
+**I personaggi non si dicono quello che sanno già**, e non rispondono sempre alla domanda. Chi viene accusato di arrivare tardi risponde «Ho perso l'autobus», e l'altro: «Lo perdi tre volte alla settimana». Quello che pensano sta sotto le battute.
 
-**Ognuno parla a modo suo.** Un vecchio e una ragazza non usano le stesse parole né frasi della stessa lunghezza. La lingua delle battute è quella parlata, con le sue dislocazioni e le frasi lasciate a metà, e per i fatti recenti vuole il passato prossimo (vedi `registri.md` e `tempi-verbali.md`).
+**Ognuno parla a modo suo.** Un vecchio e una ragazza non usano le stesse parole né frasi della stessa lunghezza. Le battute sono lingua parlata, con dislocazioni e frasi lasciate a metà, e il passato prossimo per i fatti recenti (`registri.md`, `tempi-verbali.md`).
 
-**I segni.** La lineetta con lo spazio, e l'inciso del narratore tra due lineette: «– Hai visto l'ora? – disse lui.» In alternativa le virgolette basse. Un solo sistema per tutto il testo, e ogni battuta a capo.
+**I segni.** La lineetta con lo spazio, e l'inciso del narratore tra due lineette: «– Hai visto l'ora? – disse lui.» Oppure le virgolette basse. Un solo sistema, e ogni battuta a capo.
 
 ## 5. Chi parla: l'attribuzione
 
-**«Disse» non si nota.** È un'attribuzione su tre, e con «rispose», «chiese» e «domandò» si arriva a più della metà. Cambiare verbo a ogni battuta per non ripetersi è la maniera opposta a quella dei romanzi: lì i verbi coloriti ci sono («borbottò», «balbettò», «proruppe»), ma ciascuno copre uno o due casi su cento, e sta dove il modo di parlare conta.
+**«Disse» non si nota.** È un'attribuzione su tre, e con «rispose», «chiese» e «domandò» si supera la metà. Cambiare verbo a ogni battuta è l'opposto dei romanzi, dove i verbi coloriti («borbottò», «balbettò», «proruppe») coprono uno o due casi su cento ciascuno, dove il modo di parlare conta.
 
-**Non ogni battuta ha il suo verbo.** Metà delle battute lette ha un verbo del dire, quasi quattro su dieci sono nude e una su dieci è accompagnata solo da un gesto. Quando parlano in due e si capisce chi parla, l'attribuzione si mette alla prima battuta e poi ogni tanto. Attribuirle tutte appesantisce, e non attribuirne nessuna per una pagina costringe il lettore a contare.
+**Non ogni battuta ha il suo verbo.** Metà ce l'ha, quasi quattro su dieci sono nude, una su dieci ha solo un gesto. Quando parlano in due e si capisce chi parla, si attribuisce la prima battuta e poi ogni tanto. Attribuirle tutte appesantisce, non attribuirne nessuna per una pagina costringe a contare.
 
-**Il gesto al posto del verbo.** «– Nessuno. – Il padre piegò la bolletta in quattro.» Dice chi parla e fa vedere qualcosa. È la forma meno usata nei libri letti e la più utile in un racconto breve, purché il gesto non sia un riempitivo: annuire, sospirare, alzare un sopracciglio e passarsi una mano tra i capelli non mostrano niente.
+**Il gesto al posto del verbo.** «– Nessuno. – Il padre piegò la bolletta in quattro.» Dice chi parla e fa vedere qualcosa. È la forma più utile in un racconto breve, purché il gesto non sia un riempitivo: annuire, sospirare, alzare un sopracciglio non mostrano niente.
 
-**Il modo, una volta su quattro.** Un quarto delle attribuzioni dice anche come: un gerundio, un avverbio, «con voce bassa». Va bene quando la battuta da sola non lo fa capire. «– Vattene! – gridò con rabbia» dice tre volte la stessa cosa.
+**Il modo, una volta su quattro.** Un gerundio, un avverbio, «con voce bassa», quando la battuta da sola non lo fa capire. «– Vattene! – gridò con rabbia» dice tre volte la stessa cosa.
 
-**Dove si mette.** Dopo la battuta, o in mezzo come inciso dopo le prime parole: «– Senti, – disse, – io domani non vengo.» Prima della battuta, con i due punti, quando chi parla ha appena fatto qualcosa: «Carolina lo aiutò a sistemare le carte e gli disse sottovoce:».
+**Dove si mette.** Dopo la battuta, o come inciso dopo le prime parole: «– Senti, – disse, – io domani non vengo.» Prima, con i due punti, quando chi parla ha appena fatto qualcosa: «Carolina lo aiutò a sistemare le carte e gli disse sottovoce:».
 
-**Il discorso indiretto è raro**, uno ogni trenta o quaranta diretti. Serve a riassumere una conversazione che non merita la scena («gli disse che la casa era venduta»), e chi lo usa per tutte le battute sta scrivendo un riassunto.
+**Il discorso indiretto è raro**, uno ogni trenta o quaranta diretti. Riassume una conversazione che non merita la scena («gli disse che la casa era venduta»). Usato per tutte le battute, è un riassunto.
 
 ## 6. Punto di vista e pensieri
 
-**Si sceglie da dove si guarda, e ci si resta.** In terza persona il racconto di solito sta accanto a un personaggio: vede quello che vede lui, sa quello che sa lui, e degli altri conosce solo quello che fanno e dicono. Dentro una scena non si salta nella testa di un altro. Se serve un altro sguardo, si cambia scena.
+**Si sceglie da dove si guarda, e ci si resta.** In terza persona il racconto sta di solito accanto a un personaggio: vede e sa quello che vede e sa lui, e degli altri conosce solo quello che fanno e dicono. Dentro una scena non si salta nella testa di un altro: per un altro sguardo si cambia scena.
 
-**La prima persona** è la scelta di tre libri su venti. Dà una voce, e toglie tutto quello che chi racconta non può sapere. Chi dice «io» racconta con le sue parole e i suoi limiti, e non descrive sé stesso dall'esterno.
+**La prima persona**, in tre libri su venti, dà una voce e toglie tutto quello che chi racconta non può sapere. Chi dice «io» non si descrive dall'esterno.
 
-**Il narratore che sa tutto** entra in tutte le teste e commenta. È il narratore dei romanzi dell'Ottocento, e oggi si usa poco: in un racconto breve conviene il punto di vista di uno solo.
+**Il narratore che sa tutto** entra in tutte le teste e commenta. È quello dell'Ottocento, e oggi si usa poco: in un racconto breve conviene il punto di vista di uno solo.
 
 **I pensieri** si rendono in tre modi.
 
 - Con il verbo: «Pensò che non l'avrebbe più rivista.»
 - In forma diretta, come una battuta detta a sé stessi, che oggi si scrive senza virgolette o in corsivo.
-- Con l'**indiretto libero**, che è il modo di Verga e di molti dei romanzieri letti, e in un racconto è il più naturale: il pensiero del personaggio entra nella voce del narratore, alla terza persona e all'imperfetto, senza «pensò che». «Irene guardò la bolletta. Tre mesi di arretrati, e lui non le aveva detto niente. Che cosa aspettava, che staccassero la luce?» Le domande e le esclamazioni dentro la narrazione sono il segno che si è entrati nella testa di qualcuno.
+- Con l'**indiretto libero**, il modo di Verga e il più naturale in un racconto: il pensiero entra nella voce del narratore, in terza persona e all'imperfetto, senza «pensò che». «Irene guardò la bolletta. Tre mesi di arretrati, e lui non le aveva detto niente. Che cosa aspettava, che staccassero la luce?» Le domande e le esclamazioni dentro la narrazione sono il segno che si è entrati nella testa di qualcuno.
 
 Il futuro visto dal passato va al condizionale passato («pensò che non l'avrebbe più rivista»), e l'antefatto al trapassato, come è detto in `tempi-verbali.md`.
 
 ## 7. I personaggi
 
-- **Un personaggio entra facendo qualcosa.** La scheda con l'età, la statura, il colore dei capelli e il carattere, messa in fila alla prima apparizione, è un modulo. Basta un tratto che si vede e che dice qualcosa: gli occhiali sulla fronte, le unghie tagliate corte, la giacca di una taglia in più.
-- **Il resto arriva quando serve**, a pezzi, dentro l'azione.
-- **Il nome si dà subito**, e si usa. Un nome italiano comune, adatto all'età e al luogo: una donna di settant'anni in Veneto non si chiama Sofia. Di solito a un personaggio basta il nome o il cognome, usato sempre uguale, senza girarci intorno con «la ragazza», «la giovane», «la figlia del barista».
+- **Un personaggio entra facendo qualcosa.** Età, statura, capelli e carattere in fila alla prima apparizione sono un modulo. Basta un tratto che si vede e dice qualcosa: gli occhiali sulla fronte, le unghie corte, la giacca di una taglia in più. Il resto arriva a pezzi, dentro l'azione.
+- **Il nome si dà subito**, e si usa sempre uguale, senza girarci intorno con «la ragazza», «la giovane». Un nome italiano comune, adatto all'età e al luogo: una donna di settant'anni in Veneto non si chiama Sofia.
 - **Un personaggio vuole qualcosa**, anche in una scena di dieci righe, e qualcosa glielo impedisce. Senza questo c'è una descrizione.
 - **Il carattere non si dichiara.** «Era un uomo generoso» non fa vedere niente. L'uomo che offre il caffè allo stesso cliente da vent'anni sì.
 
@@ -139,11 +136,11 @@ Su 417 capitoli:
 | Ultima frase fino a otto parole | 40% |
 | Ultima frase da venticinque parole in su | 29% |
 
-**Si comincia con una frase intera**, che mette un personaggio in un luogo a fare qualcosa. Venti parole in mediana. L'apertura con una battuta, che i manuali consigliano per fare effetto, nei romanzi è rara: chi legge non sa ancora chi parla né dove.
+**Si comincia con una frase intera**, di una ventina di parole, che mette un personaggio in un luogo a fare qualcosa. L'apertura con una battuta, consigliata dai manuali, nei romanzi è rara: chi legge non sa ancora chi parla né dove.
 
-**Si finisce in molti modi.** Tre capitoli su dieci finiscono con una battuta, e l'ultima frase è breve in quattro casi su dieci e lunga in tre. La chiusura breve qui è legittima, perché è un gesto o una battuta. Il difetto è la sentenza che spiega il senso di quello che si è letto («E capì che niente sarebbe stato più come prima»).
+**Si finisce in molti modi.** Tre capitoli su dieci con una battuta, l'ultima frase breve in quattro casi su dieci e lunga in tre. La chiusura breve qui è legittima, perché è un gesto o una battuta. Il difetto è la sentenza che spiega il senso («E capì che niente sarebbe stato più come prima»).
 
-**Il finale di un racconto** è un'immagine, un gesto o una battuta che lascia qualcosa aperto. Non riassume e non dà la morale. Quando l'ultima riga è un commento del narratore, di solito il racconto finiva una riga prima. Vale anche per il commento travestito da similitudine: «contava i cucchiai in silenzio, come se contare fosse l'unica cosa che sapevano ancora fare insieme» dice al lettore che cosa significa il gesto, e la scena finiva a «in silenzio».
+**Il finale di un racconto** è un'immagine, un gesto o una battuta che lascia qualcosa aperto, senza riassunto né morale. Se l'ultima riga è un commento del narratore, il racconto finiva una riga prima. Anche il commento travestito da similitudine: «contava i cucchiai in silenzio, come se contare fosse l'unica cosa che sapevano ancora fare insieme» dice al lettore che cosa significa il gesto, e la scena finiva a «in silenzio».
 
 ## 9. I difetti dei racconti generati
 
@@ -180,7 +177,7 @@ La richiesta: una scena tra un padre e una figlia che lavorano nello stesso bar,
 >
 > Guidi arrivò alle sette in punto, come ogni mattina da vent'anni, e ordinò il caffè che ordinava sempre. Quella mattina il padre glielo fece pagare.
 
-È una scena sola, in un luogo e in un quarto d'ora. Le battute sono cinque e la più lunga ha nove parole. Due hanno il verbo, una è accompagnata da un gesto, due sono nude. Il punto di vista è quello di Irene, che vede la bolletta ma non la legge. Dei soldi non parla nessuno: ci sono la bolletta piegata, il forno spento e un caffè che per la prima volta si paga.
+Una scena sola, un luogo, un quarto d'ora. Cinque battute, la più lunga di nove parole: due con il verbo, una con un gesto, due nude. Il punto di vista è di Irene, che vede la bolletta ma non la legge. Dei soldi non parla nessuno: ci sono la bolletta piegata, il forno spento e un caffè che per la prima volta si paga.
 
 Lo stesso episodio, come esce di solito:
 

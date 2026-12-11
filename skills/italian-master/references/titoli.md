@@ -55,13 +55,13 @@ Due famiglie, che i manuali chiamano enunciativi e connotativi.
 
 > Bologna, da gennaio il biglietto dell'autobus costa 2,30 euro
 
-**Titoli evocativi.** Suggeriscono, giocano, prendono posizione. Tipici di prime pagine, settimanali, cultura, sport, commenti. Hanno bisogno dell'occhiello e del sommario per farsi capire, e sul web, dove il titolo viaggia da solo, spesso non funzionano.
+**Titoli evocativi.** Suggeriscono, giocano, prendono posizione: prime pagine, settimanali, cultura, sport, commenti. Hanno bisogno di occhiello e sommario, e sul web, dove il titolo viaggia da solo, spesso non funzionano.
 
-Il principio è che titolare vuol dire mettere insieme gli elementi chiave di una vicenda, restando aderenti ai fatti e senza piegarli a una tesi.
+Titolare vuol dire mettere insieme gli elementi chiave di una vicenda, aderenti ai fatti e senza piegarli a una tesi.
 
 ## 4. Titoli per il web
 
-Sul web il titolo viaggia senza la pagina intorno: nei risultati di ricerca, in un'anteprima, in una notifica. Deve reggersi da solo.
+Sul web il titolo viaggia senza la pagina (nei risultati di ricerca, in un'anteprima, in una notifica), e deve reggersi da solo.
 
 - **Completo.** Chi legge solo il titolo deve capire di che si parla. «La decisione che cambia tutto» non dice niente a nessuno.
 - **Le parole che il lettore cerca**, e presto. Se si parla dell'assegno unico, nel titolo c'è «assegno unico», non «il sostegno alle famiglie».
@@ -69,11 +69,11 @@ Sul web il titolo viaggia senza la pagina intorno: nei risultati di ricerca, in 
 - **Titolo della pagina e titolo per la ricerca** possono essere diversi: più descrittivo quello per i motori, più libero quello in pagina.
 - **Niente data nel titolo** se il pezzo deve durare, a meno che sia l'informazione («Scadenze fiscali di novembre 2026»).
 
-Il modello italiano del titolo esplicativo, diffuso da alcuni giornali online, è fatto di titoli piani, completi, che dicono che cosa troverai e si fidano del fatto che la cosa sia interessante di suo. Si riconoscono dalle formule: «Cosa sappiamo di», «Perché si parla di», «Com'è andata», «Che cos'è», «Chi è», «C'è un nuovo», «La storia di», «Le cose da sapere su», più il dettaglio preciso che incuriosisce. Funzionano perché trattano il lettore da adulto.
+Il titolo esplicativo di alcuni giornali online è piano e completo, dice che cosa si troverà e si fida che la cosa sia interessante di suo: «Cosa sappiamo di», «Perché si parla di», «Com'è andata», «Che cos'è», «Chi è», «C'è un nuovo», «La storia di», più il dettaglio preciso che incuriosisce. Tratta il lettore da adulto.
 
 ## 5. Che cosa fa girare un titolo
 
-Niente di misterioso. Un titolo viene aperto e condiviso quando ha almeno una di queste cose, e sono tutte proprietà del contenuto prima che del titolo.
+Un titolo viene aperto e condiviso quando ha almeno una di queste cose, che sono proprietà del contenuto prima che del titolo.
 
 - **Un dettaglio preciso.** Un numero, un nome, un luogo, un prezzo. «Un paese di 300 abitanti ha comprato il suo unico bar» batte «La rinascita dei piccoli borghi».
 - **Uno scarto rispetto a quello che ci si aspetta.** Qualcosa che contraddice il senso comune, o due cose che non dovrebbero stare insieme.
@@ -83,11 +83,11 @@ Niente di misterioso. Un titolo viene aperto e condiviso quando ha almeno una di
 - **Un'emozione vera**: stupore, indignazione, tenerezza, divertimento. Dichiararla («commovente», «incredibile») la spegne. Va provocata con il fatto.
 - **Tempismo.** Lo stesso titolo vale dieci volte tanto il giorno in cui tutti parlano di quella cosa.
 
-La curiosità funziona quando il titolo apre una domanda e il testo la chiude. Il titolo che nasconde l'informazione principale («Ecco cosa è successo dopo») apre la domanda con un trucco, e il lettore italiano ha imparato a riconoscerlo e a non cliccare.
+La curiosità funziona quando il titolo apre una domanda e il testo la chiude. Il titolo che nasconde l'informazione principale («Ecco cosa è successo dopo») la apre con un trucco, che il lettore ha imparato a riconoscere.
 
-Prova pratica: il titolo regge se, dopo averlo letto, uno può dire a un altro «hai visto che…?» e finire la frase.
+La prova: il titolo regge se, dopo averlo letto, uno può dire a un altro «hai visto che…?» e finire la frase.
 
-Gli esperimenti fatti su decine di migliaia di titoli alternativi per gli stessi articoli, descritti nella sezione 10 di `mente-del-lettore.md`, confermano il peso del dettaglio concreto, dei numeri e della persona con un nome, e non confermano che il titolo debba essere breve, positivo o rivolto al lettore con il «tu».
+Gli esperimenti su decine di migliaia di titoli alternativi (sezione 10 di `mente-del-lettore.md`) confermano il peso del dettaglio concreto, dei numeri e della persona con un nome, e non che il titolo debba essere breve, positivo o rivolto al lettore con il «tu».
 
 ## 6. Modelli che funzionano in italiano
 
@@ -121,14 +121,14 @@ Per la stessa notizia, varianti a confronto (inventate):
 
 ## 7. Il gioco di parole
 
-La titolazione italiana ha una tradizione di calembour che in altri paesi si trova solo nei tabloid. L'ha resa celebre un quotidiano con le sue prime pagine, poi l'hanno adottata i giornali sportivi e molti altri. I titoli riusciti prendono un modo di dire, un titolo di film, un proverbio, una canzone, e cambiano una parola in modo che il nuovo senso sia la notizia.
+La titolazione italiana ha una tradizione di calembour che altrove sta solo nei tabloid, resa celebre dalle prime pagine di un quotidiano e adottata dai giornali sportivi. Il titolo riuscito prende un modo di dire, un film, un proverbio, una canzone, e cambia una parola perché il nuovo senso sia la notizia.
 
-Un esempio costruito: per un articolo sulla chiusura delle edicole, «Ultime notizie». Le due parole sono una formula che tutti conoscono, e lette accanto alla fotografia di un chiosco con la saracinesca abbassata dicono la notizia.
+Per esempio, sulla chiusura delle edicole, «Ultime notizie»: una formula che tutti conoscono, che accanto alla fotografia di un chiosco con la saracinesca abbassata dice la notizia.
 
 Le condizioni perché funzioni:
 
 - **Il riferimento deve essere riconosciuto da tutti i lettori**, non solo da chi ha la tua età o i tuoi gusti.
-- **Il senso nuovo deve dire la notizia**, non solo suonare bene. Un buon criterio, che viene dai manuali di redazione, è che sia una sorpresa che fa sorridere e lusinga l'intelligenza del lettore.
+- **Il senso nuovo deve dire la notizia**, non solo suonare bene: una sorpresa che fa sorridere e lusinga l'intelligenza del lettore.
 - **Deve funzionare sia per il suono sia per il significato.**
 - **Con parsimonia.** Come abitudine quotidiana diventa una maniera.
 - **Mai sulla cronaca nera, sui lutti, sulle tragedie.**
@@ -136,7 +136,7 @@ Le condizioni perché funzioni:
 
 Se il gioco non viene in dieci minuti, non viene: fai un titolo informativo.
 
-Questa sezione riguarda il titolo di un articolo, che gioca sul doppio senso di una formula nota. Per il claim di un prodotto, dove il gioco è quasi sempre una parola storpiata perché ne faccia sentire un'altra, vedi `giochi-di-parole.md`.
+Questo vale per il titolo di un articolo, che gioca sul doppio senso di una formula nota. Per il claim di un prodotto, dove il gioco è quasi sempre una parola storpiata, vedi `giochi-di-parole.md`.
 
 ## 8. Oggetti di email e newsletter
 
@@ -212,9 +212,9 @@ Per ogni titolo che proponi:
 
 ## 13. Le forme dei titoli veri
 
-Queste sono le forme più frequenti nei titoli di due giornali online letti tra settembre e ottobre 2026. Gli esempi sono costruiti su quel modello, con fatti inventati, e mostrano alcune abitudini che le regole dicono solo in parte.
+Le forme più frequenti nei titoli di due giornali online, con esempi costruiti su quel modello e fatti inventati.
 
-**La frase completa, con il verbo al passato prossimo.** È la forma più comune, e non ha paura di essere lunga.
+**La frase completa, con il verbo al passato prossimo.** È la forma più comune, e non ha paura di essere lunga. Il presente della sezione 2 vale per il titolo di notizia breve.
 
 - Una concorrente ha provato a barare in una gara di cucina, ma è stata scoperta
 - Il Comune ha fatto togliere le panchine dalla piazza dopo le proteste dei residenti
@@ -225,7 +225,7 @@ Queste sono le forme più frequenti nei titoli di due giornali online letti tra 
 - C'è un'indagine che riguarda tre ospedali e molti fornitori
 - In Sardegna c'è un paese che ha rimesso in funzione il suo cinema
 
-**L'attenuazione.** Dire meno di quello che si potrebbe è una risorsa tipicamente italiana, e nei titoli funziona meglio dell'enfasi.
+**L'attenuazione.** Dire meno di quello che si potrebbe è una risorsa italiana, e funziona meglio dell'enfasi.
 
 - I tifosi sono un po' delusi
 - Il ministro ha fatto più o meno capire perché si è dimesso
@@ -247,4 +247,4 @@ Queste sono le forme più frequenti nei titoli di due giornali online letti tra 
 - La riforma è quasi fatta, e la maggioranza già litiga sulla data
 - Prima era colpa degli elettori, adesso anche dei candidati
 
-In nessuno dei titoli letti c'erano i due punti a effetto, un numero in testa («7 cose che…»), un imperativo rivolto al lettore o un aggettivo che dichiara l'emozione. Molti erano lunghi, tra le dieci e le quindici parole, perché erano frasi complete. Nessuno finiva con il punto.
+Nessun titolo letto aveva i due punti a effetto, un numero in testa («7 cose che…»), un imperativo al lettore o un aggettivo che dichiara l'emozione. Molti avevano dieci-quindici parole, perché erano frasi complete. Nessuno finiva con il punto.

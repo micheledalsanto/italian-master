@@ -15,13 +15,11 @@ Come si costruiscono frasi e capoversi che un italiano legge senza inciampare. L
 
 ## 1. L'antilingua
 
-Nel 1965 Calvino descrisse un brigadiere che trascrive la deposizione di un uomo. L'uomo racconta, con le parole di tutti i giorni, di essere sceso in cantina ad accendere la stufa e di averci trovato dei fiaschi di vino. Nel verbale ogni parola viene sostituita da una più lunga e più vaga: la cantina diventa i locali dello scantinato, accendere la stufa diventa l'avviamento dell'impianto termico, i fiaschi diventano prodotti vinicoli, e trovare diventa incorrere nel rinvenimento.
+Nel 1965 Calvino descrisse un brigadiere che verbalizza la deposizione di un uomo sceso in cantina ad accendere la stufa, che ci ha trovato dei fiaschi di vino. Nel verbale la cantina diventa i locali dello scantinato, accendere la stufa l'avviamento dell'impianto termico, i fiaschi prodotti vinicoli, trovare incorrere nel rinvenimento.
 
-Calvino chiamò questa lingua «antilingua» e la sua causa «terrore semantico»: la fuga davanti a ogni parola che significhi qualcosa di preciso. Chi scrive così crede di alzare il registro. In realtà allontana il lettore e nasconde il fatto.
+Calvino chiamò questa lingua «antilingua» e la sua causa «terrore semantico»: la fuga davanti a ogni parola che significhi qualcosa di preciso. Chi scrive così crede di alzare il registro, e allontana il lettore e nasconde il fatto.
 
-L'antilingua di oggi ha tre dialetti. Si riconoscono e si traducono allo stesso modo.
-
-La tabella vale per gli articoli, le pagine di un sito, le istruzioni e i messaggi tra persone che si conoscono. In una comunicazione formale a clienti, fornitori o utenti alcune forme della prima colonna («al fine di», «qualora», «in merito a», «provvedere a») sono il registro atteso e non vanno tradotte: vedi `registri.md`.
+L'antilingua di oggi ha tre dialetti, che si traducono allo stesso modo. La tabella vale per articoli, pagine di un sito, istruzioni e messaggi tra persone che si conoscono. In una comunicazione formale a clienti, fornitori o utenti alcune forme della prima colonna («al fine di», «qualora», «in merito a», «provvedere a») sono il registro atteso e restano: vedi `registri.md`.
 
 | Burocratese | Aziendalese | Italiano |
 | --- | --- | --- |
@@ -44,11 +42,11 @@ La tabella vale per gli articoli, le pagine di un sito, le istruzioni e i messag
 | utilizzare | | usare |
 | attenzionare, efficientare, scadenzare | | segnalare, rendere più efficiente, fissare le scadenze |
 
-Il criterio non è abbassare il registro. È scegliere la parola più precisa tra quelle che il lettore conosce. «Andare» non è meno elegante di «recarsi»: è solo più onesto.
+Il criterio non è abbassare il registro, ma scegliere la parola più precisa tra quelle che il lettore conosce. «Andare» non è meno elegante di «recarsi»: è più onesto.
 
 ## 2. Verbi al posto dei nomi
 
-L'italiano burocratico e quello generato amano trasformare le azioni in sostantivi e poi appenderle a un verbo vuoto. È la nominalizzazione. Appesantisce, nasconde chi fa che cosa e moltiplica le preposizioni.
+L'italiano burocratico e quello generato trasformano le azioni in sostantivi appesi a un verbo vuoto. La nominalizzazione appesantisce, nasconde chi fa che cosa e moltiplica le preposizioni.
 
 | Pesante | Sciolto |
 | --- | --- |
@@ -64,39 +62,39 @@ L'italiano burocratico e quello generato amano trasformare le azioni in sostanti
 | a seguito dell'avvenuta ricezione della documentazione | quando riceviamo i documenti |
 | l'ottimizzazione della gestione dei processi di vendita | vendere meglio (e di' come) |
 
-Un indizio: catene di «di» e «della». «La definizione delle modalità di attuazione del piano di riorganizzazione del servizio» contiene quattro sostantivi astratti in fila. Cerca il verbo nascosto e chi lo compie: «Decidiamo come riorganizzare il servizio.»
+L'indizio sono le catene di «di» e «della»: «La definizione delle modalità di attuazione del piano di riorganizzazione del servizio» ha quattro sostantivi astratti in fila. Si cerca il verbo nascosto e chi lo compie: «Decidiamo come riorganizzare il servizio.»
 
-Stessa cosa per la forma impersonale e passiva usata per non dire chi agisce. «Si è provveduto a inviare» è «abbiamo inviato». «Verrà effettuato un controllo» è «controlleremo».
+Lo stesso per l'impersonale e il passivo usati per non dire chi agisce: «Si è provveduto a inviare» è «abbiamo inviato», «Verrà effettuato un controllo» è «controlleremo».
 
 ## 3. La frase
 
-Come si costruisce un periodo che regga venti o trenta parole senza perdere il lettore è spiegato, con esempi presi da giornali e libri, in `periodo.md`. Qui ci sono le avvertenze che valgono per la frase in generale, e che non vanno lette come un invito a scrivere corto: la frase normale di un testo italiano da leggere è lunga, e quella breve è l'eccezione.
+Come si costruisce un periodo di venti o trenta parole è in `periodo.md`. Qui le avvertenze per la frase in generale, che non invitano a scrivere corto: in un testo italiano da leggere la frase normale è lunga, e quella breve è l'eccezione.
 
-**Soggetto, verbo, complemento, vicini.** Il lettore regge in memoria il soggetto finché non arriva il verbo. Se in mezzo ci sono tre incisi, lo perde. «Il direttore, che era stato informato la sera prima dal responsabile del personale, il quale a sua volta aveva ricevuto la segnalazione da un dipendente, ha deciso di intervenire» va spezzata.
+**Soggetto, verbo, complemento, vicini.** Il lettore regge il soggetto finché arriva il verbo, e con tre incisi in mezzo lo perde. «Il direttore, che era stato informato la sera prima dal responsabile del personale, il quale a sua volta aveva ricevuto la segnalazione da un dipendente, ha deciso di intervenire» va rifatta.
 
-**Una frase, un'idea.** Non è una regola di lunghezza. Una frase di quaranta parole che sviluppa un'idea sola si legge bene. Una di quindici che ne contiene tre no.
+**Una frase, un'idea.** Non è una regola di lunghezza: quaranta parole su un'idea sola si leggono bene, quindici che ne contengono tre no.
 
-**La subordinazione è una risorsa.** L'italiano è una lingua che subordina volentieri, e una frase con un «perché» o un «anche se» dice più di due frasette accostate, perché esplicita il rapporto tra le idee. Chi scrive solo frasi brevi coordinate per punti scrive un telegramma. Il limite pratico è il secondo livello: una subordinata che dipende da una subordinata che dipende da una subordinata va sciolta.
+**La subordinazione è una risorsa.** Un «perché» o un «anche se» dicono più di due frasette accostate, perché esplicitano il rapporto tra le idee. Solo frasi brevi coordinate fanno un telegramma. Il limite pratico è il secondo livello: una subordinata di una subordinata di una subordinata va sciolta.
 
-**Il ritmo si sente.** Un testo riletto ad alta voce rivela subito se le frasi hanno tutte lo stesso passo. Una frase breve fa effetto quando arriva dopo due periodi lunghi, mentre tre frasi brevi di fila, o una in fondo a ogni capoverso, sono il segno più comune della prosa generata che vuole sembrare asciutta (vedi `slop-asciutto.md`).
+**Il ritmo si sente.** Ad alta voce si sente se le frasi hanno tutte lo stesso passo. Una frase breve fa effetto dopo due periodi lunghi. Tre di fila, o una in fondo a ogni capoverso, sono il segno più comune della prosa generata che vuole sembrare asciutta (`slop-asciutto.md`).
 
-**L'informazione nuova va in fondo.** In italiano la fine della frase è la posizione di rilievo. «Il contratto lo firmiamo martedì» mette l'accento su martedì. «Martedì firmiamo il contratto» lo mette sul contratto. Sfrutta l'ordine delle parole, che in italiano è molto più libero che in inglese.
+**L'informazione nuova va in fondo**, nella posizione di rilievo. «Il contratto lo firmiamo martedì» mette l'accento su martedì, «Martedì firmiamo il contratto» sul contratto.
 
-**Le dislocazioni sono italiano.** «Il caffè lo prendo amaro», «Di questo ne parliamo domani», «È lui che ha telefonato». Sono costruzioni del parlato che la scrittura di tono medio accoglie da decenni. Danno naturalezza. In un testo formale usale meno.
+**Le dislocazioni sono italiano.** «Il caffè lo prendo amaro», «Di questo ne parliamo domani», «È lui che ha telefonato»: il parlato che la scrittura di tono medio accoglie da decenni. In un testo formale si usano meno.
 
 **Forme positive.** «Non è infrequente che non si riesca» costringe a un calcolo. «Capita spesso di non riuscire.»
 
-**Parentesi e incisi.** Dell'abuso delle parentesi si è sempre riso, e a ragione. Ma un testo senza nemmeno un inciso o una parentesi è altrettanto sospetto, perché è così che in italiano si precisa, si attenua e si spiega una parola al volo.
+**Parentesi e incisi.** Dell'abuso delle parentesi si è sempre riso, ma un testo senza un inciso o una parentesi è altrettanto sospetto: è così che in italiano si precisa, si attenua, si spiega una parola al volo.
 
 ## 4. Il capoverso e la logica
 
-**Ogni capoverso ha un compito.** Deve essere possibile dire in mezza riga a che cosa serve. Se non ci riesci, è un capoverso di passaggio e forse non serve.
+**Ogni capoverso ha un compito**, da dire in mezza riga. Se non si riesce, forse non serve.
 
-**L'ordine conta più dei connettivi.** Quando le idee sono nell'ordine giusto, il lettore le collega da solo. I connettivi servono a segnalare i rapporti che non sono ovvi: una causa, una concessione, un'eccezione.
+**L'ordine conta più dei connettivi.** Con le idee nell'ordine giusto il lettore le collega da solo, e i connettivi segnalano i rapporti non ovvi: una causa, una concessione, un'eccezione.
 
-**Usa i connettivi che dicono qualcosa.** «Perché», «quindi», «però», «anche se», «invece», «eppure», «infatti», «cioè». Ognuno impegna a un rapporto logico preciso. «Infatti» promette una prova di quello che hai appena detto. «Quindi» promette una conseguenza. «Tuttavia» promette un'obiezione. Se la promessa non è mantenuta, il lettore se ne accorge. I connettivi che non impegnano a niente («inoltre», «peraltro», «in aggiunta») sono colla.
+**I connettivi dicono qualcosa.** «Perché», «quindi», «però», «anche se», «invece», «eppure», «infatti», «cioè» impegnano a un rapporto preciso: «infatti» promette una prova, «quindi» una conseguenza, «tuttavia» un'obiezione, e il lettore si accorge se la promessa manca. Quelli che non impegnano a niente («inoltre», «peraltro», «in aggiunta») sono colla.
 
-**«E» e «Ma» a inizio frase vanno benissimo.** Lo fanno i migliori scrittori italiani. Non è un errore, è un modo di legare. Nei saggisti letti per `modelli.md` comincia così una frase su undici, e in Croce più di una su quattro.
+**«E» e «Ma» a inizio frase vanno benissimo.** Nei saggisti di `modelli.md` comincia così una frase su undici, in Croce più di una su quattro.
 
 **Controlla la tenuta.** Tre verifiche prima di consegnare un testo argomentativo:
 
@@ -104,19 +102,17 @@ Come si costruisce un periodo che regga venti o trenta parole senza perdere il l
 2. Causa ed effetto sono nell'ordine giusto?
 3. Ho generalizzato da un caso? «Gli italiani leggono poco» è una statistica o un'impressione?
 
-**Dal noto al nuovo.** Ogni frase parte da qualcosa che il lettore sa già (di solito dalla frase prima) e aggiunge qualcosa. Un testo in cui ogni frase ricomincia da zero è un elenco travestito.
+**Dal noto al nuovo.** Ogni frase parte da qualcosa che il lettore sa già, di solito dalla frase prima, e aggiunge qualcosa. Se ogni frase ricomincia da zero, è un elenco travestito.
 
-**Prima la cosa importante.** In un testo pratico (email, avviso, istruzioni, notizia) la prima riga contiene quello che il lettore deve sapere se legge solo quella. Il contesto viene dopo.
+**Prima la cosa importante.** In un testo pratico (email, avviso, istruzioni, notizia) la prima riga dice quello che il lettore deve sapere se legge solo quella.
 
 ## 5. Ripetizioni e sinonimi
 
-La scuola italiana ha insegnato a generazioni di studenti che ripetere una parola è un peccato. Ne è nata la «variatio» ansiosa: il sindaco diventa «il primo cittadino», Roma «la capitale» e poi «la città eterna», la neve «la bianca coltre».
+La scuola ha insegnato che ripetere una parola è un peccato, e ne è nata la «variatio» ansiosa: il sindaco diventa «il primo cittadino», Roma «la capitale» e poi «la città eterna», la neve «la bianca coltre».
 
-Regole pratiche:
-
-- Se parli di una cosa, chiamala sempre con lo stesso nome. In un testo tecnico o giuridico cambiare parola fa pensare che sia cambiata la cosa.
-- La ripetizione a distanza ravvicinata si evita più spesso con un pronome, con il soggetto sottinteso o ristrutturando la frase che con un sinonimo.
-- Un sinonimo cercato per variare deve essere una parola che in quel contesto si usa davvero. «Una comunicazione gridata» per non ripetere «rumorosa» non è italiano, e la ripetizione sarebbe stata meglio.
+- Una cosa si chiama sempre con lo stesso nome. In un testo tecnico o giuridico cambiare parola fa pensare che sia cambiata la cosa.
+- La ripetizione ravvicinata si evita più spesso con un pronome, il soggetto sottinteso o una frase rifatta che con un sinonimo.
+- Il sinonimo deve essere una parola che in quel contesto si usa davvero. «Una comunicazione gridata» per non ripetere «rumorosa» non è italiano.
 - Le perifrasi giornalistiche («il nosocomio», «l'estremo saluto», «il prezioso liquido», «i centauri», «le forze dell'ordine» quando sono i carabinieri) sono antilingua.
 
 ## 6. Metafore e immagini
@@ -131,7 +127,7 @@ Una metafora serve quando fa vedere una cosa che in astratto non si vedrebbe. No
 
 ## 7. L'italiano che si parla
 
-Tra la lingua dei manuali e quella del bar c'è l'italiano dell'uso medio descritto da Francesco Sabatini: quello che le persone istruite usano davvero quando scrivono senza irrigidirsi. Per la maggior parte dei testi di oggi (web, newsletter, email non ufficiali, social) è il registro giusto. Alcuni suoi tratti:
+Tra i manuali e il bar c'è l'italiano dell'uso medio descritto da Sabatini, quello delle persone istruite che scrivono senza irrigidirsi, ed è il registro giusto per web, newsletter, email non ufficiali e social. Alcuni tratti:
 
 - «lui», «lei», «loro» come soggetti (non «egli», «ella», «essi»)
 - «gli» per «a loro» («gli ho detto di venire», riferito a più persone)
@@ -158,6 +154,4 @@ Il primo giro di revisione è quasi sempre un taglio. In ordine:
 6. Gli aggettivi che non distinguono: un'analisi è sempre «attenta», un impegno sempre «costante», una gamma sempre «vasta».
 7. Le coppie che dicono una cosa sola: «chiaro e comprensibile», «semplice e intuitivo», «usi e costumi».
 
-Tagliare non vuol dire spezzare. Dopo aver tolto il superfluo, le frasi rimaste vanno di nuovo legate tra loro, altrimenti il risultato è una fila di affermazioni secche.
-
-Poi fermati. Un testo scarnificato fino a perdere i passaggi logici è difficile quanto uno gonfio.
+Tagliare non vuol dire spezzare: tolto il superfluo, le frasi rimaste vanno legate di nuovo, o resta una fila di affermazioni secche. E ci si ferma: un testo scarnificato fino a perdere i passaggi logici è difficile quanto uno gonfio.

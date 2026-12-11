@@ -1,6 +1,6 @@
 # Tesi, saggi e articoli accademici
 
-Un testo accademico si rivolge a chi conosce la materia e vuole controllare ogni passaggio: da dove viene un dato, chi l'ha detto prima, che cosa aggiunge chi scrive. Per questo ha frasi più lunghe di quelle di un giornale, molte parentesi e note, e una serie di convenzioni grafiche che cambiano da una sede all'altra. Questo file dice come sono fatti gli articoli che si pubblicano oggi in Italia nelle discipline umanistiche e giuridiche, quali norme editoriali valgono quasi ovunque, e dove il testo generato si tradisce.
+Un testo accademico si rivolge a chi conosce la materia e vuole controllare ogni passaggio: da dove viene un dato, chi l'ha detto prima, che cosa aggiunge chi scrive. Per questo ha frasi più lunghe di un giornale, molte parentesi e note, e convenzioni grafiche che cambiano da sede a sede. Questo file dice come sono fatti gli articoli umanistici e giuridici italiani di oggi, quali norme valgono quasi ovunque e dove il testo generato si tradisce.
 
 ## Indice
 
@@ -18,9 +18,7 @@ Un testo accademico si rivolge a chi conosce la materia e vuole controllare ogni
 
 ## 1. I testi letti
 
-Quarantacinque articoli usciti tra il 2025 e il 2026 in nove riviste universitarie ad accesso aperto, estratti a caso: letteratura e culture moderne, teoria letteraria, linguistica e didattica dell'italiano, estetica e filosofia, filosofia medievale, musicologia, diritto ecclesiastico, archeologia, storia e filosofia della scienza. In tutto circa trecentomila parole. Le riviste non sono nominate e nessuna frase è riportata.
-
-Il testo è stato ricavato dai PDF, e quindi comprende le note a piè di pagina e qualche intestazione: le misure sono approssimate, e servono a vedere l'ordine di grandezza. Le scienze sperimentali, che in Italia pubblicano quasi solo in inglese, restano fuori.
+Quarantacinque articoli recenti di nove riviste universitarie umanistiche e giuridiche ad accesso aperto, circa trecentomila parole, note comprese: le misure danno l'ordine di grandezza. Le scienze sperimentali, che in Italia pubblicano quasi solo in inglese, restano fuori.
 
 ## 2. Le misure
 
@@ -42,51 +40,51 @@ Mediana dei quarantacinque articoli, e tra parentesi l'intervallo delle mediane 
 | «inoltre» | 0,2 |
 | «sembra», «pare», «forse», «probabilmente» | 0,6 |
 
-Un articolo accademico ha dunque frasi di una trentina di parole, quasi una su tre oltre le quaranta, e usa il punto e virgola e la parentesi molto più di qualunque altro genere descritto in questa skill. I connettivi più frequenti sono quelli che tirano una conseguenza, mentre «inoltre» e «tuttavia», che il testo generato mette in testa a un capoverso su due, sono tra i più rari.
+Frasi di una trentina di parole, quasi una su tre oltre le quaranta, e punto e virgola e parentesi molto più che in ogni altro genere di questa skill. I connettivi più frequenti tirano una conseguenza, mentre «inoltre» e «tuttavia», che il testo generato mette in testa a un capoverso su due, sono tra i più rari.
 
-Le differenze tra discipline sono larghe. Gli articoli di estetica hanno frasi di ventiquattro parole e poche parentesi, quelli di teoria letteraria arrivano a trentanove parole con venti parentesi ogni mille. Prima di scrivere conviene guardare due o tre articoli della sede a cui il testo è destinato.
+Le discipline differiscono molto: estetica ventiquattro parole per frase e poche parentesi, teoria letteraria trentanove con venti parentesi ogni mille. Prima di scrivere si guardano due o tre articoli della sede.
 
 ## 3. Chi parla
 
-In ventotto articoli su quarantacinque compare il «noi» («vedremo», «abbiamo scelto», «il nostro corpus»), in quattordici l'«io», e in dieci l'«io» prevale. L'impersonale con il «si» («si è scelto di», «si vedrà») c'è in quarantuno, accanto all'una o all'altra persona. La formula «il presente contributo», «il presente lavoro» è rara: in diciotto articoli non compare mai, e negli altri una volta ogni diecimila parole.
+Il «noi» («vedremo», «abbiamo scelto») compare in ventotto articoli su quarantacinque, l'«io» in quattordici, e prevale in dieci. L'impersonale con il «si» c'è in quarantuno, accanto all'una o all'altra persona. «Il presente contributo» è raro: in diciotto articoli manca, negli altri compare una volta ogni diecimila parole.
 
-Ne vengono tre modi accettati, e uno solo va tenuto per tutto il testo:
+Tre modi accettati, e uno solo per tutto il testo:
 
 - il «noi» dell'autore, che è il più comune e include il lettore nel ragionamento («come abbiamo visto»);
 - l'«io», normale nelle discipline letterarie e filosofiche quando si prende posizione («ritengo», «a mio parere»);
 - l'impersonale, che nelle tesi è spesso richiesto dal relatore.
 
-Non va bene alternare «il presente elaborato si propone» e «ho deciso di», e nemmeno nascondere dietro il passivo chi ha fatto una scelta di metodo. Chi ha selezionato il corpus, scartato una fonte o preferito un'interpretazione lo dice.
+Non si alterna «il presente elaborato si propone» e «ho deciso di», e non si nasconde dietro il passivo chi ha fatto una scelta di metodo: chi ha selezionato il corpus, scartato una fonte o preferito un'interpretazione lo dice.
 
 ## 4. L'introduzione
 
-Negli articoli letti l'introduzione fa di solito quattro cose, più o meno in quest'ordine: presenta l'oggetto con una data, un nome o un testo preciso; dice che cosa ne è stato scritto e che cosa manca; dichiara che cosa l'articolo sostiene o cerca; annuncia come è diviso. La dichiarazione dello scopo sta in una frase con un verbo pieno («l'articolo ricostruisce», «intendo mostrare che», «ci chiediamo se»), e l'annuncio della struttura in due o tre righe.
+L'introduzione fa di solito quattro cose: presenta l'oggetto con una data, un nome o un testo preciso; dice che cosa ne è stato scritto e che cosa manca; dichiara che cosa l'articolo sostiene o cerca; annuncia come è diviso. Lo scopo sta in una frase con un verbo pieno («l'articolo ricostruisce», «intendo mostrare che», «ci chiediamo se»), la struttura in due o tre righe.
 
-L'attacco che parte dall'importanza del tema («Negli ultimi anni il dibattito su X ha assunto un ruolo sempre più centrale») è il più debole, perché vale per qualunque argomento. Gli articoli letti partono dall'opera, dal documento, dal caso, dalla sentenza.
+L'attacco dall'importanza del tema («Negli ultimi anni il dibattito su X ha assunto un ruolo sempre più centrale») è il più debole, perché vale per qualunque argomento. Si parte dall'opera, dal documento, dal caso, dalla sentenza.
 
-Ventiquattro articoli su quarantacinque hanno un riassunto e le parole chiave, spesso anche in inglese. Il riassunto dice in cento o duecento parole l'oggetto, il metodo e il risultato, al presente, e non rimanda al testo («come si vedrà»).
+Metà degli articoli ha un riassunto con parole chiave, spesso anche in inglese: in cento o duecento parole oggetto, metodo e risultato, al presente, senza rimandi al testo («come si vedrà»).
 
 ## 5. Il corpo del testo
 
-**Un'idea per capoverso, e capoversi lunghi.** Il capoverso accademico sviluppa un punto con le sue prove, ed è più lungo di quello di un articolo di giornale. Gli elenchi puntati servono per i dati e per i criteri di una classificazione, non per il ragionamento.
+**Un'idea per capoverso, e capoversi lunghi.** Il capoverso sviluppa un punto con le sue prove. Gli elenchi puntati servono per i dati e i criteri di una classificazione, non per il ragionamento.
 
-**I tempi.** Di un'opera, di una teoria e di quello che l'articolo sostiene si parla al presente («Calvino distingue», «la norma prevede», «sosteniamo che»). I fatti storici e la vita degli autori vanno al passato remoto o prossimo, e la ricerca svolta al passato prossimo («abbiamo raccolto», «sono state intervistate dodici persone»). Vedi `tempi-verbali.md`.
+**I tempi.** Opere, teorie e quello che l'articolo sostiene vanno al presente («Calvino distingue», «la norma prevede», «sosteniamo che»), i fatti storici e la vita degli autori al passato remoto o prossimo, la ricerca svolta al passato prossimo («sono state intervistate dodici persone»). Vedi `tempi-verbali.md`.
 
-**La cautela ha un nome.** «Sembra», «pare», «è probabile che» compaiono meno di una volta ogni mille parole, cioè due o tre volte per pagina, e stanno dove chi scrive non può dimostrare. Un'affermazione attenuata in ogni frase non è prudenza: toglie al lettore la possibilità di distinguere quello che è provato da quello che è un'ipotesi.
+**La cautela ha un nome.** «Sembra», «pare», «è probabile che» compaiono due o tre volte per pagina, dove chi scrive non può dimostrare. Attenuare ogni frase non è prudenza: toglie al lettore la possibilità di distinguere il provato dall'ipotesi.
 
-**I termini tecnici si fissano.** Scelta una parola per un concetto, la si tiene. In un testo accademico il sinonimo fa pensare a un concetto diverso.
+**I termini tecnici si fissano.** Scelta una parola per un concetto, la si tiene: qui il sinonimo fa pensare a un concetto diverso.
 
-**Le parole straniere.** I termini della disciplina restano nella lingua in cui si usano, in corsivo alla prima occorrenza se non sono entrati nell'italiano. Le citazioni in lingua si danno nell'originale, con la traduzione in nota o tra parentesi secondo le norme della sede.
+**Le parole straniere.** I termini della disciplina restano nella loro lingua, in corsivo alla prima occorrenza se non sono entrati nell'italiano. Le citazioni in lingua si danno nell'originale, con la traduzione in nota o tra parentesi secondo la sede.
 
 ## 6. Le conclusioni
 
-Le conclusioni dicono che cosa risulta, entro quali limiti, e che cosa resta da fare. Non ripetono l'introduzione al passato e non introducono argomenti nuovi. Una frase sui limiti (il corpus è piccolo, il periodo è breve, manca un confronto) vale più di una sull'importanza del tema.
+Dicono che cosa risulta, entro quali limiti e che cosa resta da fare, senza ripetere l'introduzione al passato né aprire argomenti nuovi. Una frase sui limiti (il corpus è piccolo, manca un confronto) vale più di una sull'importanza del tema.
 
 ## 7. Citare
 
-**Niente fonti inventate.** È la prima regola della skill applicata al genere in cui pesa di più. Un riferimento bibliografico, un numero di pagina, una citazione tra virgolette, il nome di uno studioso entrano nel testo solo se l'utente li ha forniti o se sono stati letti alla fonte. Quando serve un rimando che manca, al suo posto va un segnaposto tra parentesi quadre («[riferimento da inserire]»), segnalato sotto il testo. «Numerosi studi dimostrano» senza gli studi non si scrive.
+**Niente fonti inventate.** È la prima regola della skill nel genere in cui pesa di più. Un riferimento, un numero di pagina, una citazione, il nome di uno studioso entrano solo se l'utente li ha forniti o sono stati letti alla fonte. Dove serve un rimando che manca va un segnaposto tra parentesi quadre («[riferimento da inserire]»), segnalato sotto il testo. «Numerosi studi dimostrano» senza gli studi non si scrive.
 
-**Due sistemi, e si usa quello della sede.** Nei quarantacinque articoli ventitré citano in nota, con «cfr.» e «ivi», e dieci con il sistema autore-data nel testo; gli altri li mescolano o hanno pochi rimandi. Le riviste di lettere, storia, filosofia e diritto preferiscono le note, quelle di linguistica e di scienze sociali l'autore-data.
+**Due sistemi, e si usa quello della sede.** Ventitré articoli citano in nota, con «cfr.» e «ivi», dieci con l'autore-data nel testo. Lettere, storia, filosofia e diritto preferiscono le note, linguistica e scienze sociali l'autore-data.
 
 - In nota: Nome Cognome, *Titolo*, Città, Editore, anno, p. 12. Dalla seconda volta: Cognome, *Titolo abbreviato*, cit., p. 15. «Ivi» rimanda all'opera della nota precedente a un'altra pagina, «ibidem» alla stessa pagina.
 - Autore-data: (Cognome 2019: 45) oppure (Cognome, 2019, p. 45), con la bibliografia finale ordinata per cognome e anno.
@@ -109,9 +107,9 @@ Ogni rivista, collana e dipartimento ha le sue, e vanno chieste prima di cominci
 
 ## 9. La tesi di laurea
 
-Una tesi segue le stesse regole, con tre differenze. È più lunga, e ogni capitolo ha una breve apertura che dice che cosa contiene e una chiusura che ne tira le somme. Deve mostrare che lo studente conosce la letteratura sul tema, e quindi il capitolo sullo stato degli studi è più ampio che in un articolo. E quasi sempre il relatore o il dipartimento hanno norme redazionali proprie, che prevalgono su quelle di questo file.
+Una tesi segue le stesse regole, con tre differenze: è più lunga, e ogni capitolo ha una breve apertura e una chiusura che tira le somme; il capitolo sullo stato degli studi è più ampio, perché deve mostrare che lo studente conosce la letteratura; e relatore o dipartimento hanno quasi sempre norme proprie, che prevalgono.
 
-Chi aiuta a scrivere una tesi lavora sui materiali dello studente: appunti, schede, dati raccolti, bozze. Non produce capitoli su fonti che nessuno ha letto.
+Chi aiuta a scrivere una tesi lavora sui materiali dello studente (appunti, schede, dati, bozze), e non produce capitoli su fonti che nessuno ha letto.
 
 ## 10. Dove il testo generato si riconosce
 

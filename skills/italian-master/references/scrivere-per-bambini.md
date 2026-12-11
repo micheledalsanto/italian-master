@@ -1,8 +1,8 @@
 # Scrivere per i bambini
 
-Quasi tutto il resto di questa skill spinge verso periodi di venti o trenta parole, legati da subordinate. Per un bambino che legge da solo vale il contrario: una frase, un'idea. Questo file dice come si scrive per chi ha tra i sei e gli undici anni, e in che cosa cambiano le regole degli altri riferimenti.
+Il resto di questa skill spinge verso periodi di venti o trenta parole. Per un bambino che legge da solo vale il contrario: una frase, un'idea. Questo file dice come si scrive per chi ha tra i sei e gli undici anni.
 
-Le indicazioni vengono da tre lezioni scritte per un bambino di otto anni e corrette da un lettore madrelingua, che ha giudicato troppo complessa la prima stesura, e dalla lettura di una decina di articoli di una rivista di scienza per ragazzi. È un campione piccolo: le misure qui sotto orientano, non fissano soglie.
+Le indicazioni vengono da tre lezioni per un bambino di otto anni, corrette da un lettore madrelingua che ha giudicato troppo complessa la prima stesura, e da una decina di articoli di una rivista di scienza per ragazzi. Il campione è piccolo: le misure orientano, non fissano soglie.
 
 ## Indice
 
@@ -34,9 +34,9 @@ Restano valide tutte le altre regole: la grammatica, il termine tecnico dopo la 
 | Indice Gulpease | 89-98 | | |
 | Domande ogni mille parole | circa 20 | 4 | |
 
-La prima colonna viene dalle tre lezioni approvate. La seconda mostra che i testi per ragazzi che si trovano in rete sono scritti per chi ha undici o dodici anni, oppure per essere letti insieme a un adulto, e non vanno presi a modello per i più piccoli.
+La prima colonna viene dalle tre lezioni approvate. La seconda mostra che i testi per ragazzi in rete sono scritti per chi ha undici o dodici anni, o per essere letti con un adulto, e non fanno da modello per i più piccoli.
 
-L'indice Gulpease è la misura di leggibilità costruita per l'italiano. Si calcola con il numero di lettere, di parole e di frasi, e va da zero a cento: sopra 80 un testo è facile per chi ha finito la scuola elementare, sopra 60 per chi ha finito le medie, sopra 40 per chi ha finito le superiori. Lo script `controlla.py` lo calcola e lo stampa. Misura solo la lunghezza delle parole e delle frasi, quindi un numero alto non garantisce che il testo si capisca. Un numero basso, però, in un testo per bambini dice con certezza che c'è da riscrivere.
+L'indice Gulpease è la misura di leggibilità costruita per l'italiano, da lettere, parole e frasi, e va da zero a cento: sopra 80 un testo è facile per chi ha finito le elementari, sopra 60 per chi ha finito le medie, sopra 40 per chi ha finito le superiori. Lo script `controlla.py` lo calcola. Misura solo la lunghezza di parole e frasi, quindi un numero alto non garantisce che il testo si capisca, ma un numero basso in un testo per bambini dice con certezza che c'è da riscrivere.
 
 Come orientamento per le età:
 
@@ -76,11 +76,11 @@ Le frasi brevi non devono diventare tutte uguali. Tre frasi di quattro parole e 
 - **Si dice anche che cosa la cosa non è.** I bambini hanno già un'idea presa dai cartoni, e conviene nominarla: dentro il telefono non c'è nessuno, il computer non è stupido.
 - **Alla fine c'è qualcosa da fare**, con le mani o con un amico, che rifà in piccolo quello che la lezione ha spiegato.
 
-Semplificare non vuol dire dire una cosa falsa. Se un concetto non si lascia ridurre senza diventare sbagliato, si spiega solo la parte che regge e si lascia il resto a quando il bambino sarà più grande.
+Semplificare non vuol dire dire il falso. Se un concetto ridotto diventa sbagliato, si spiega la parte che regge e il resto si lascia a quando il bambino sarà più grande.
 
 ## 6. La voce
 
-Il tu, sempre, e un «noi» quando si fa una cosa insieme («Facciamo un gioco»). Il tono è quello di un grande che spiega volentieri, senza vocine e senza diminutivi a pioggia: «un pochino» una volta va bene, «computerino» e «paroline» no. I bambini si accorgono subito di chi li tratta da piccoli.
+Il tu, sempre, e un «noi» quando si fa una cosa insieme («Facciamo un gioco»). Il tono di un grande che spiega volentieri, senza vocine e diminutivi a pioggia: «un pochino» una volta va bene, «computerino» e «paroline» no. I bambini si accorgono subito di chi li tratta da piccoli.
 
 Niente morali in fondo e niente «Hai visto che bello imparare?». La lezione finisce con la cosa da fare.
 

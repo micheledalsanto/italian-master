@@ -1,8 +1,8 @@
 # Il periodo: come sono fatte le frasi italiane
 
-Il consiglio di scrivere frasi brevi viene dai manuali di scrittura in inglese, e in inglese funziona perché quella lingua ha poca morfologia e deve affidare all'ordine delle parole quasi tutto il lavoro. L'italiano ha le desinenze, il soggetto sottinteso, i pronomi che si attaccano al verbo e una gamma larga di subordinate, e la sua prosa espositiva, quella dei giornali ben fatti e dei saggi che si leggono volentieri, è fatta di periodi di venti o trenta parole in cui una principale regge una o due subordinate e qualche inciso. Un testo italiano composto solo di frasi da dieci parole non suona chiaro. Suona tradotto, oppure dettato da qualcuno che ha fretta.
+Il consiglio di scrivere frasi brevi viene dai manuali in inglese, una lingua con poca morfologia che affida all'ordine delle parole quasi tutto il lavoro. L'italiano ha le desinenze, il soggetto sottinteso, i pronomi attaccati al verbo e molte subordinate, e la sua prosa espositiva migliore è fatta di periodi di venti o trenta parole, con una principale, una o due subordinate e qualche inciso. Un testo italiano di sole frasi da dieci parole non suona chiaro: suona tradotto, o dettato da qualcuno che ha fretta.
 
-Questo file descrive come sono costruiti quei periodi, a partire da testi veri: ottantasei articoli usciti tra settembre e ottobre 2026 su otto testate, le lettere dal carcere di Gramsci e una ventina di opere di pubblico dominio lette su Wikisource e su Liber Liber. L'elenco completo è in `fonti.md`.
+Questo file descrive come sono costruiti quei periodi, a partire da ottantasei articoli di otto testate uscite nel 2026, dalle lettere di Gramsci e da una ventina di opere di pubblico dominio.
 
 ## Indice
 
@@ -15,7 +15,7 @@ Questo file descrive come sono costruiti quei periodi, a partire da testi veri: 
 
 ## 1. Le misure
 
-Sono conteggi grezzi su un campione piccolo, e servono a orientarsi più che a fissare delle soglie. L'ultima riga è un testo che avevo scritto seguendo la prima versione di questa skill, quella che raccomandava una prosa «asciutta».
+Conteggi grezzi su un campione piccolo, per orientarsi più che per fissare soglie. L'ultima riga è un testo scritto con la prima versione di questa skill, che raccomandava una prosa «asciutta».
 
 | Testo | Parole per frase | Frasi fino a 6 parole | Frasi da 30 parole in su | Virgole per frase | Due punti ogni mille parole |
 | --- | --- | --- | --- | --- | --- |
@@ -43,53 +43,53 @@ Sono conteggi grezzi su un campione piccolo, e servono a orientarsi più che a f
 | Sito di divulgazione generato | 15 | 5% | 3% | 0,6 | 7 |
 | Testo generato «asciutto» | 11 | 32% | 2% | 1,2 | 27 |
 
-La prosa giornalistica e saggistica di oggi sta tra le venti e le trenta parole per frase, e in tutte le testate lette almeno una frase su sei supera le trenta parole (nel quotidiano e nelle riviste di approfondimento una su tre o più). Le frasi sotto le sei parole sono poche nei giornali d'informazione e un po' di più nei pezzi d'autore e di opinione, dove chi scrive si concede la battuta. Perfino le ricette, che sono istruzioni, hanno frasi di diciannove parole in media.
+La prosa giornalistica e saggistica di oggi sta tra le venti e le trenta parole per frase, e in tutte le testate almeno una frase su sei supera le trenta (una su tre o più nel quotidiano e nelle riviste di approfondimento). Le frasi sotto le sei parole sono poche nell'informazione e un po' di più nei pezzi d'autore e d'opinione, dove si concede la battuta. Perfino le ricette hanno frasi di diciannove parole.
 
-La narrativa ha medie più basse perché contiene dialoghi e battute, e lì il confronto sulla media dice poco: Pavese e Collodi hanno frasi corte quanto quelle del testo generato. La differenza sta nel fatto che in loro le frasi corte convivono con periodi di cinquanta o sessanta parole, e nei testi d'autore di tipo espositivo (le lettere di Gramsci, il reportage di Serao) una frase su quattro o su tre è lunga.
+La narrativa ha medie più basse per via dei dialoghi: Pavese e Collodi hanno frasi corte quanto il testo generato, ma accanto a periodi di cinquanta o sessanta parole. Nei testi d'autore espositivi (Gramsci, Serao) una frase su quattro o su tre è lunga.
 
-I saggisti letti su Liber Liber, che scrivevano tra il 1895 e il 1946, confermano la misura dei giornali di oggi. Tolto Croce, i loro libri hanno in media ventidue parole per frase e una frase su quattro supera le trenta, cioè gli stessi numeri del quotidiano online e delle riviste. In mezzo secolo sono cambiati il lessico e la grafia, e il passo della prosa che ragiona è rimasto quello. Croce, con le sue sessanta parole per frase, mostra dove sta il limite, e di lui si parla in `modelli.md`. L'altra differenza con i giornali è il punto e virgola, che nei libri di Croce, Mantegazza e Panzini compare dieci volte ogni mille parole e in quelli di Gobetti, Savinio e Brancati tre o quattro, mentre nei giornali di oggi è raro.
+I saggisti tra il 1895 e il 1946, tolto Croce, hanno ventidue parole per frase e una frase su quattro oltre le trenta, gli stessi numeri dei giornali di oggi: sono cambiati lessico e grafia, non il passo della prosa che ragiona. Croce, a sessanta, mostra il limite (`modelli.md`). La differenza è il punto e virgola, dieci volte ogni mille parole in Croce, Mantegazza e Panzini, tre o quattro in Gobetti, Savinio e Brancati, raro nei giornali di oggi.
 
-I due testi generati sbagliano in modi diversi. Quello «asciutto» ha la media più bassa di tutti, un terzo di frasi brevissime e il triplo dei due punti. Il sito di divulgazione non ha frasi brevi, ma non ne ha nemmeno di lunghe (tre su cento), e con 0,6 virgole per frase è il testo meno articolato di tutta la tabella: frasi tutte di quindici parole, una dopo l'altra. In entrambi i casi quello che manca è il periodo, e un lettore italiano lo avverte subito anche senza saperlo nominare.
+I due testi generati sbagliano in modi diversi. Quello «asciutto» ha la media più bassa, un terzo di frasi brevissime e il triplo dei due punti. Il sito di divulgazione non ha frasi brevi né lunghe (tre su cento), e con 0,6 virgole per frase è il meno articolato: frasi tutte di quindici parole. In entrambi manca il periodo, e un lettore italiano lo avverte subito.
 
 ## 2. Con che cosa si costruisce un periodo
 
-Un periodo lungo non è una frase breve a cui si aggiungono parole. È una frase che tiene insieme più informazioni e dice in che rapporto stanno, usando strumenti che l'italiano possiede in abbondanza e che la scrittura a frasette lascia inutilizzati. Gli esempi che seguono sono costruiti sul modello di frasi lette nei giornali, con fatti inventati, tranne quelli d'autore, che sono indicati.
+Un periodo lungo non è una frase breve con più parole, ma una frase che tiene insieme più informazioni e dice in che rapporto stanno, con strumenti che la scrittura a frasette lascia inutilizzati. Gli esempi sono costruiti sul modello dei giornali, con fatti inventati, tranne quelli d'autore indicati.
 
-**La relativa che aggiunge un'informazione.** È il modo più comune di far entrare in una frase quello che altrimenti richiederebbe una frase a parte: «La segnalazione è arrivata da un'associazione di pendolari che da anni raccoglie i ritardi dei treni sulla linea e li pubblica ogni mese.» Scritta a frasette sarebbe stata: «La segnalazione è arrivata da un'associazione di pendolari. L'associazione raccoglie i ritardi dei treni.»
+**La relativa che aggiunge un'informazione.** Fa entrare nella frase quello che altrimenti chiederebbe una frase a parte: «La segnalazione è arrivata da un'associazione di pendolari che da anni raccoglie i ritardi dei treni sulla linea e li pubblica ogni mese.» Scritta a frasette sarebbe stata: «La segnalazione è arrivata da un'associazione di pendolari. L'associazione raccoglie i ritardi dei treni.»
 
-**L'apposizione.** Chi è una persona, che cos'è una cosa, detto tra due virgole subito dopo il nome: «Paola Neri, assessora ai trasporti dal 2022, ha firmato l'ordinanza»; «Trevi, il più piccolo dei tre comuni coinvolti». Il lettore riceve l'informazione nel momento in cui gli serve.
+**L'apposizione.** Chi è una persona, che cos'è una cosa, detto tra due virgole subito dopo il nome: «Paola Neri, assessora ai trasporti dal 2022, ha firmato l'ordinanza»; «Trevi, il più piccolo dei tre comuni coinvolti». L'informazione arriva quando serve.
 
-**La glossa tra parentesi.** Per spiegare una parola senza interrompere il discorso: «una delle community (i gruppi di appassionati che si ritrovano online) più attive del paese»; «un accordo di coalizione (cioè un patto tra partiti che restano distinti)». Le parentesi nella prosa vera ci sono, da tre a cinque ogni mille parole.
+**La glossa tra parentesi.** Spiega una parola senza interrompere: «una delle community (i gruppi di appassionati che si ritrovano online) più attive del paese». Nella prosa vera le parentesi sono da tre a cinque ogni mille parole.
 
-**Il connettivo dopo il primo elemento.** In italiano «però», «invece», «infatti», «dunque», «poi», «del resto» stanno molto più spesso dentro la frase che in testa, isolati da due virgole: «Raramente, però, il tribunale accoglie ricorsi di questo tipo»; «In provincia, invece, i prezzi sono rimasti fermi»; «Con il 40 per cento, dunque, la lista avrebbe la maggioranza dei seggi»; «Il problema, però, è arrivare al 40 per cento.» Messo in testa a ogni frase («Tuttavia,», «Inoltre,», «Infatti,») il connettivo è uno dei segni più riconoscibili della scrittura meccanica.
+**Il connettivo dopo il primo elemento.** «Però», «invece», «infatti», «dunque», «poi», «del resto» stanno più spesso dentro la frase che in testa, tra due virgole: «Raramente, però, il tribunale accoglie ricorsi di questo tipo»; «In provincia, invece, i prezzi sono rimasti fermi»; «Con il 40 per cento, dunque, la lista avrebbe la maggioranza dei seggi»; «Il problema, però, è arrivare al 40 per cento.» In testa a ogni frase («Tuttavia,», «Inoltre,», «Infatti,») è uno dei segni più riconoscibili della scrittura meccanica.
 
-**La frase scissa.** Serve a mettere in rilievo un elemento, ed è frequentissima nel parlato e nello scritto medio: «Una cosa che si dice spesso dei tifosi di questa squadra è che, quando arriva un allenatore nuovo, lo accolgono con diffidenza. Quello che è sempre successo negli ultimi vent'anni, però, è che dopo poche partite la diffidenza passava.» Sono due periodi di venticinque parole che si leggono senza alcuna fatica.
+**La frase scissa.** Mette in rilievo un elemento, ed è frequentissima nel parlato e nello scritto medio: «Una cosa che si dice spesso dei tifosi di questa squadra è che, quando arriva un allenatore nuovo, lo accolgono con diffidenza. Quello che è sempre successo negli ultimi vent'anni, però, è che dopo poche partite la diffidenza passava.» Due periodi di venticinque parole che si leggono senza fatica.
 
-**Il gerundio e il participio legati al soggetto.** Usati bene accorciano una subordinata: «Vincendo anche la prossima partita, la squadra sarebbe promossa»; «Tornato in città dopo vent'anni, trovò la bottega chiusa»; «Scritto in forma di lettera a un amico, il libro è diviso in tre parti». Il gerundio da evitare è l'altro, quello appeso in coda alla frase per aggiungere un effetto mai dimostrato («…, garantendo qualità e contribuendo alla crescita»).
+**Il gerundio e il participio legati al soggetto.** Accorciano una subordinata: «Vincendo anche la prossima partita, la squadra sarebbe promossa»; «Tornato in città dopo vent'anni, trovò la bottega chiusa»; «Scritto in forma di lettera a un amico, il libro è diviso in tre parti». Da evitare è il gerundio appeso in coda per aggiungere un effetto mai dimostrato («…, garantendo qualità e contribuendo alla crescita»).
 
-**La coordinazione che fa avanzare.** Una virgola e una «e», oppure un «ma», quando la seconda frase continua la prima: «Guidava qualcun altro, e lui di certo non stava correndo: per questo è stato squalificato, dopo che aveva tagliato il traguardo con dieci minuti di vantaggio.» Qui i due punti ci sono e hanno una funzione logica precisa, perché introducono la conseguenza.
+**La coordinazione che fa avanzare.** Una virgola e una «e», o un «ma», quando la seconda frase continua la prima: «Guidava qualcun altro, e lui di certo non stava correndo: per questo è stato squalificato, dopo che aveva tagliato il traguardo con dieci minuti di vantaggio.» Qui i due punti introducono la conseguenza.
 
-**Il punto e virgola nelle serie.** Quando gli elementi di una serie sono lunghi e contengono virgole, oppure per accostare frasi che potrebbero stare da sole e che insieme fanno un ragionamento. Artusi, nella prefazione al suo ricettario: «Diffidate dei libri che trattano di quest'arte; sono la maggior parte fallaci o incomprensibili, specialmente quelli italiani; meno peggio i francesi.»
+**Il punto e virgola nelle serie.** Per elementi lunghi che contengono virgole, o per accostare frasi che insieme fanno un ragionamento. Artusi: «Diffidate dei libri che trattano di quest'arte; sono la maggior parte fallaci o incomprensibili, specialmente quelli italiani; meno peggio i francesi.»
 
-**Le parole che misurano.** La prosa vera è piena di piccole parole che dicono quanto chi scrive è sicuro e quanto pesa una cosa: «praticamente», «quanto meno», «in realtà», «piuttosto», «di certo», «o addirittura», «un po' meno di», «probabilmente», «proprio», «ormai», «magari». Nei testi letti ne compaiono una ventina ogni mille parole, nel testo generato tredici. Non sono riempitivi: «praticamente dimenticato, quanto meno dalle istituzioni» dice una cosa diversa, e più esatta, di «dimenticato».
+**Le parole che misurano.** La prosa vera è piena di piccole parole che dicono quanto chi scrive è sicuro e quanto pesa una cosa: «praticamente», «quanto meno», «in realtà», «piuttosto», «di certo», «o addirittura», «un po' meno di», «probabilmente», «proprio», «ormai», «magari». Sono una ventina ogni mille parole, tredici nel testo generato. «Praticamente dimenticato, quanto meno dalle istituzioni» dice una cosa più esatta di «dimenticato».
 
-**La dislocazione.** L'oggetto in testa e ripreso da un pronome, come nel parlato: «il contratto lo firmiamo martedì», e in Artusi «l'arte la conoscete». Vedi anche `sintassi-stile.md`.
+**La dislocazione.** L'oggetto in testa, ripreso da un pronome: «il contratto lo firmiamo martedì», e in Artusi «l'arte la conoscete». Vedi `sintassi-stile.md`.
 
 ## 3. La frase breve si guadagna
 
-La frase breve esiste e ha molta forza, a condizione che sia rara e che arrivi dopo qualcosa di lungo. In uno degli articoli letti chi scrive descrive in due lunghi periodi il giro di un postino per le vie di un paese, strada dopo strada, e poi rivela in quattro parole che quel postino era lui. Svevo racconta in tre periodi come gli capitava di avere meno sigarette del fratello e chiude con «Così avvenne che rubai». Pirandello, dopo aver detto che l'unica cosa che sapeva di certo era di chiamarsi Mattia Pascal, aggiunge: «E me ne approfittavo.»
+La frase breve ha molta forza se è rara e arriva dopo qualcosa di lungo. Un articolo descrive in due lunghi periodi il giro di un postino per le vie di un paese, e poi rivela in quattro parole che il postino era chi scrive. Svevo racconta in tre periodi come aveva meno sigarette del fratello e chiude con «Così avvenne che rubai». Pirandello, dopo aver detto che sapeva di certo solo di chiamarsi Mattia Pascal, aggiunge: «E me ne approfittavo.»
 
-In tutti e tre i casi la frase breve porta il fatto che le frasi lunghe hanno preparato, e nella pagina ce n'è una sola. Tre frasi brevi di fila, o una in fondo a ogni capoverso, non hanno più niente da cui staccarsi, e quello che doveva essere un colpo diventa un singhiozzo.
+La frase breve porta il fatto che le lunghe hanno preparato, e nella pagina ce n'è una sola. Tre di fila, o una in fondo a ogni capoverso, non hanno più niente da cui staccarsi, e il colpo diventa un singhiozzo.
 
 ## 4. Come resta leggibile un periodo lungo
 
-La paura della frase lunga nasce dal periodo burocratico, che è lungo e anche oscuro. Ma l'oscurità non dipende dalla lunghezza. Dipende da dove sta il verbo e da quante cose restano in sospeso mentre si legge.
+La paura della frase lunga nasce dal periodo burocratico, lungo e oscuro. Ma l'oscurità dipende da dove sta il verbo e da quante cose restano in sospeso, non dalla lunghezza.
 
-- **La principale arriva presto.** Il lettore deve sapere di che cosa si parla e che cosa se ne dice prima che comincino le aggiunte. Nei giornali letti i periodi lunghi hanno quasi sempre soggetto e verbo nelle prime dieci parole, e allungano in coda.
-- **Le aggiunte vanno a destra.** Una relativa o una causale dopo la principale si legge in discesa, perché precisa quello che si sa già. La stessa subordinata infilata tra soggetto e verbo obbliga a tenere il soggetto in memoria.
-- **Un livello per volta.** Una subordinata che dipende dalla principale, ed eventualmente una che dipende da quella. Al terzo livello conviene chiudere il periodo e aprirne un altro.
-- **L'ordine segue il tempo o la logica.** Prima quello che è successo prima, prima la causa e poi l'effetto, a meno che ci sia una ragione per rovesciarli.
-- **Ogni inciso si chiude.** Due virgole, due lineette o due parentesi, e quello che sta in mezzo deve potersi togliere senza che la frase crolli.
+- **La principale arriva presto.** Nei giornali i periodi lunghi hanno quasi sempre soggetto e verbo nelle prime dieci parole, e allungano in coda.
+- **Le aggiunte vanno a destra.** Una relativa o una causale dopo la principale si legge in discesa. La stessa subordinata tra soggetto e verbo obbliga a tenere il soggetto in memoria.
+- **Un livello per volta.** Una subordinata della principale, ed eventualmente una di quella. Al terzo livello si chiude il periodo.
+- **L'ordine segue il tempo o la logica.** Prima quello che è successo prima, prima la causa e poi l'effetto, salvo una ragione per rovesciarli.
+- **Ogni inciso si chiude.** Due virgole, due lineette o due parentesi, e quello che sta in mezzo si deve poter togliere senza che la frase crolli.
 - **La prova della voce.** Un periodo ben costruito si legge ad alta voce respirando alle virgole. Se bisogna tornare indietro per capire a che cosa si riferisce un «che», va rifatto.
 
 ## 5. Da frasette a periodo: un esempio
@@ -104,10 +104,10 @@ A periodi:
 
 > Un'azienda di software ha annunciato un programma di formazione rivolto agli ingegneri delle aziende sue clienti, per il quale dichiara un impegno di 20 milioni di euro e con cui conta di formare 5.000 persone entro la fine del 2028. Chi partecipa, su indicazione della propria azienda e non per iscrizione individuale, segue una fase in presenza e una valutazione pratica, e poi lavora per dodici settimane a un progetto all'interno dell'organizzazione da cui proviene. Sono, per il momento, obiettivi dichiarati da chi il programma lo organizza, e quindi il numero degli ingegneri da formare non va confuso con quello degli ingegneri formati.
 
-La prima versione ha cinque frasi di tredici parole in media, due coppie di due punti e una sentenza finale. La seconda ha tre periodi di trentacinque parole, tiene insieme l'annuncio e i suoi numeri, sposta la condizione di accesso in un inciso e fa dell'avvertenza una frase con la sua ragione. Non contiene una parola difficile in più.
+La prima versione ha cinque frasi di tredici parole e una sentenza finale. La seconda ha tre periodi di trentacinque, tiene insieme l'annuncio e i numeri, mette la condizione di accesso in un inciso e fa dell'avvertenza una frase con la sua ragione, senza una parola difficile in più.
 
 ## 6. Quando le frasi brevi sono giuste
 
-Non tutto è prosa espositiva. Le frasi brevi sono la forma naturale delle istruzioni («Inserisci la password. Premi Invio.»), dei messaggi di interfaccia, degli avvisi, delle email di servizio, delle didascalie, dei titoli, dei dialoghi e di molte pagine commerciali in cui il lettore scorre invece di leggere. In questi generi allungare sarebbe l'errore.
+Le frasi brevi sono la forma naturale delle istruzioni («Inserisci la password. Premi Invio.»), dei messaggi di interfaccia, degli avvisi, delle email di servizio, delle didascalie, dei titoli, dei dialoghi e delle pagine commerciali in cui il lettore scorre. Lì allungare è l'errore.
 
-La distinzione da fare prima di scrivere è quindi tra un testo che si consulta e un testo che si legge. Chi consulta vuole trovare, e gli servono frasi brevi, elenchi, grassetti. Chi legge un articolo, una newsletter, una pagina «chi siamo», un saggio o un racconto vuole essere accompagnato da qualcuno che ragiona, e il ragionamento in italiano prende la forma del periodo.
+Prima di scrivere si distingue quindi il testo che si consulta da quello che si legge. Chi consulta vuole trovare: frasi brevi, elenchi, grassetti. Chi legge un articolo, una newsletter, un «chi siamo», un saggio o un racconto vuole essere accompagnato da qualcuno che ragiona, e in italiano il ragionamento prende la forma del periodo.

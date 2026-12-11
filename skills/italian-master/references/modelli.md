@@ -2,7 +2,7 @@
 
 Le regole dicono che cosa evitare, ma l'orecchio si forma leggendo. Qui ci sono alcuni passi di prosa italiana di pubblico dominio, ciascuno con una nota su quello che se ne può imparare. Vanno letti prima di scrivere un testo lungo, per accordarsi sul passo, e non per imitarne le parole.
 
-I passi riportati sono di opere uscite prima del 1930 e ormai libere ovunque, e vengono da Wikisource e da Liber Liber. Di Pavese e di Gramsci, che sono liberi in Italia ma non ancora dappertutto, c'è solo la descrizione. La grafia è ammodernata dove quella originale distrarrebbe (accenti, apostrofi). Gli autori scrivevano tra il 1883 e il 1950, quindi alcune forme sono invecchiate e non vanno riprese: «ch'io», «de' miei», «donde», «giovine», «bastevole», l'uso largo del passato remoto. Quello che non è invecchiato è la costruzione delle frasi.
+I passi sono di opere uscite prima del 1930. Di Pavese e di Gramsci, non ancora liberi dappertutto, c'è solo la descrizione. Alcune forme sono invecchiate e non vanno riprese («ch'io», «de' miei», «donde», «giovine», «bastevole», l'uso largo del passato remoto). La costruzione delle frasi no.
 
 ## Indice
 
@@ -22,9 +22,9 @@ I passi riportati sono di opere uscite prima del 1930 e ormai libere ovunque, e 
 
 ## 1. Pavese: il parlato che diventa pagina
 
-L'inizio della *Luna e i falò* (1950) è una delle pagine più belle del Novecento, ed è fatta solo di parole comuni. Qui non è riportata, perché l'opera non è ancora libera in tutti i paesi, ma vale la pena di andarla a leggere e di guardare come è costruita.
+L'inizio della *Luna e i falò* (1950) è una delle pagine più belle del Novecento, fatta solo di parole comuni.
 
-Il narratore dice che c'è una ragione se è tornato in quel paese e non in un altro, e subito ammette di non sapere dove è nato. Le frasi sono di lunghezza molto diversa, e una domanda di otto parole sta tra due periodi che ne hanno una cinquantina ciascuno. La seconda frase accosta tre affermazioni con il punto e virgola, senza spiegare che cosa le lega, e il legame si sente lo stesso. Ci sono un «magari» ripetuto due volte e un «perché no» che sono parlato puro, e una dislocazione, con l'oggetto davanti e il pronome che lo riprende, come si fa a voce. In poche righe compaiono sei nomi di paesi delle Langhe, e nessuno è lì per fare colore: sono i posti tra cui il narratore sta davvero scegliendo.
+Il narratore dice che c'è una ragione se è tornato in quel paese, e subito ammette di non sapere dove è nato. Una domanda di otto parole sta tra due periodi di una cinquantina. La seconda frase accosta tre affermazioni con il punto e virgola senza dire che cosa le lega, e il legame si sente. Un «magari» ripetuto e un «perché no» sono parlato puro, come la dislocazione con l'oggetto davanti e il pronome che lo riprende. I sei nomi di paesi delle Langhe non fanno colore: sono i posti tra cui il narratore sta scegliendo.
 
 Da tenere: la varietà del passo, il coraggio di ripetere una parola quando è quella giusta, le congiunzioni semplici («ma», «perché», «oppure») che reggono periodi lunghi.
 
@@ -34,7 +34,7 @@ Da tenere: la varietà del passo, il coraggio di ripetere una parola quando è q
 
 > Una delle figure, dalla voce un po' roca, era Giuseppe, un giovinetto della stessa mia età, e l'altra, mio fratello, di un anno di me più giovine e morto tanti anni or sono. Pare che Giuseppe ricevesse molto denaro dal padre suo e ci regalasse di quelle sigarette. Ma sono certo che ne offriva di più a mio fratello che a me. Donde la necessità in cui mi trovai di procurarmene da me delle altre. Così avvenne che rubai. D'estate mio padre abbandonava su una sedia nel tinello il suo panciotto nel cui taschino si trovavano sempre degli spiccioli: mi procuravo i dieci soldi occorrenti per acquistare la preziosa scatoletta e fumavo una dopo l'altra le dieci sigarette che conteneva, per non conservare a lungo il compromettente frutto del furto.
 
-Zeno distingue di continuo quello che sa da quello che crede: «Pare che», «Ma sono certo che». È il contrario della sicurezza uniforme della prosa generata, e rende il narratore credibile proprio mentre confessa un furto. Le frasi si agganciano l'una all'altra con parole piccole («Ma», «Donde», «Così»), ognuna delle quali dice un rapporto preciso. La frase breve è una sola e porta la notizia. I due punti dell'ultimo periodo introducono la spiegazione di come avveniva il furto, e la frase che reggono è lunga.
+Zeno distingue di continuo quello che sa da quello che crede: «Pare che», «Ma sono certo che». È il contrario della sicurezza uniforme della prosa generata, e lo rende credibile mentre confessa un furto. Le frasi si agganciano con parole piccole («Ma», «Donde», «Così») che dicono ciascuna un rapporto preciso. La frase breve è una sola e porta la notizia.
 
 Da tenere: i gradi di certezza, la frase breve usata una volta, l'ironia che viene dall'accostare parole solenni a una faccenda da ragazzi («il compromettente frutto del furto»).
 
@@ -52,7 +52,7 @@ Da tenere: i gradi di certezza, la frase breve usata una volta, l'ironia che vie
 >
 > Non pareva molto, per dir la verità, neanche a me.
 
-Chi parla si corregge mentre parla («Una delle poche cose, anzi forse la sola»), commenta sé stesso («per dir la verità») e più avanti si rivolge al lettore con un «Ebbene, si accomodi». Sono mosse della conversazione, e fanno sì che dietro la pagina si senta qualcuno. Il dialogo è di frasi minime, com'è giusto, e subito dopo riprende il periodo lungo.
+Chi parla si corregge («Una delle poche cose, anzi forse la sola»), si commenta («per dir la verità») e più avanti si rivolge al lettore («Ebbene, si accomodi»). Sono mosse della conversazione, e dietro la pagina si sente qualcuno. Il dialogo è di frasi minime, e subito dopo riprende il periodo lungo.
 
 Da tenere: «anzi», «per dir la verità», «cioè», «insomma» usati per aggiustare il tiro, e l'alternanza tra battute e racconto.
 
@@ -64,7 +64,7 @@ Da tenere: «anzi», «per dir la verità», «cioè», «insomma» usati per ag
 >
 > Non so come andasse, ma il fatto gli è che un bel giorno questo pezzo di legno capitò nella bottega di un vecchio falegname, il quale aveva nome mastr'Antonio, se non che tutti lo chiamavano maestro Ciliegia, per via della punta del suo naso, che era sempre lustra e paonazza, come una ciliegia matura.
 
-Qui c'è un «non era X, ma Y» legittimo, perché il lettore si aspettava davvero un legno di lusso (poche righe prima si aspettava addirittura un re). E c'è un periodo di oltre cinquanta parole destinato a dei bambini, che si legge d'un fiato perché ogni pezzo si attacca a quello prima: il falegname, il suo nome, il soprannome, la ragione del soprannome, il naso, la ciliegia. È la costruzione che in `periodo.md` si chiama allungare a destra.
+Il «non era X, ma Y» è legittimo, perché il lettore si aspettava davvero un legno di lusso (poche righe prima, addirittura un re). E un periodo di oltre cinquanta parole per bambini si legge d'un fiato perché ogni pezzo si attacca al precedente: il falegname, il nome, il soprannome, la ragione, il naso, la ciliegia. È l'allungare a destra di `periodo.md`.
 
 Da tenere: la frase che avanza per aggiunte successive, e la definizione fatta con un esempio di uso («di quelli che d'inverno si mettono nelle stufe») anziché con un aggettivo.
 
@@ -78,17 +78,17 @@ Da tenere: la frase che avanza per aggiunte successive, e la definizione fatta c
 
 > Potete fare nella maniera che sto per dire ogni sorta di carne; ma quella che più si presta, a parer mio, è la vitella di latte. Prendetene un bel pezzo nella lombata che abbia unita anche la pietra. Arrocchiatelo con uno spago perché stia più raccolto e mettetelo al fuoco in una cazzaruola con olio fine e burro, ambedue in poca quantità. Rosolatelo da tutte le parti, salatelo a mezza cottura e finite di cuocerlo col brodo in guisa che vi resti poco o punto sugo.
 
-È il libro di istruzioni più letto della storia italiana, e non somiglia a un manuale. Artusi dà del voi a chi legge, ha opinioni («a parer mio», «meno peggio i francesi») e le dice con allegria. Quando passa alla ricetta le frasi si accorciano, come devono fare le istruzioni, ma ogni passaggio porta con sé la sua ragione («perché stia più raccolto») e non diventa mai un elenco di ordini.
+È il libro di istruzioni più letto della storia italiana, e non somiglia a un manuale. Artusi dà del voi, ha opinioni («a parer mio», «meno peggio i francesi») e le dice con allegria. Nella ricetta le frasi si accorciano, ma ogni passaggio porta la sua ragione («perché stia più raccolto») e non diventa un elenco di ordini.
 
 Da tenere per qualunque testo pratico: l'istruzione insieme al suo perché, il parere dichiarato come parere, il tono di chi ha provato la cosa di persona.
 
 ## 6. Gramsci: scrivere a una persona
 
-Le *Lettere dal carcere* (1926-1937) sono scritte da un uomo in prigione, che poteva spedirne poche e sapeva che sarebbero state lette dalla censura, e sono il modello migliore che conosca di come si scrive a una persona. Anche queste non sono riportate, e vanno lette nell'originale: in particolare quelle al figlio Delio, che era piccolo e non sapeva ancora scrivere, e quelle alla cognata Tania.
+Le *Lettere dal carcere* (1926-1937), scritte da un uomo che poteva spedirne poche e sapeva che le avrebbe lette la censura, sono il modello migliore di come si scrive a una persona: soprattutto quelle al figlio Delio, piccolo, e alla cognata Tania.
 
-Chi scrive parte da quello che ha ricevuto o saputo dall'altro, e solo dopo parla di sé. Al bambino comincia dicendo che ha saputo quanto è alto e quanto pesa, e gli fa domande precise sui suoi giochi, a cui si può rispondere. Scherza, e lo scherzo sta nell'accostare parole grandi a cose piccole, come quando chiama «industrializzazione del paese» i treni e gli aeroplani costruiti da un bambino. Di sé dà notizie concrete e minime: una rosa che ha piantato, una lucertola che vuole addomesticare. Alla cognata ricorda, prima di tutto, che deve ringraziarla per un fazzoletto ricamato.
+Chi scrive parte da quello che ha saputo dell'altro, e solo dopo parla di sé. Al bambino dice che ha saputo quanto è alto e quanto pesa, e gli fa domande precise sui giochi, a cui si può rispondere. Scherza accostando parole grandi a cose piccole: chiama «industrializzazione del paese» i treni e gli aeroplani costruiti da un bambino. Di sé dà notizie minime: una rosa piantata, una lucertola da addomesticare. Alla cognata, per prima cosa, deve un grazie per un fazzoletto ricamato.
 
-Le parole che misurano sono dappertutto: «ben», «già», «davvero», «almeno», «un po'», «insomma», «per adesso». Nelle lettere «perché» compare quasi cinquanta volte ogni diecimila parole, il triplo che nei giornali, perché a una persona cara le cose si spiegano.
+Le parole che misurano sono dappertutto: «ben», «già», «davvero», «almeno», «un po'», «insomma». «Perché» compare quasi cinquanta volte ogni diecimila parole, il triplo che nei giornali: a una persona cara le cose si spiegano.
 
 Da tenere per ogni email o messaggio che non sia di pura amministrazione: cominciare dall'altro, fare domande vere, dare una notizia concreta di sé, e non avere paura di una frase lunga piena di virgole quando è il modo in cui la si direbbe a voce.
 
@@ -100,7 +100,7 @@ Da tenere per ogni email o messaggio che non sia di pura amministrazione: cominc
 
 > Un giorno, un industriale napoletano ebbe un'idea. Sapendo che la pizza è una delle adorazioni cucinarie napoletane, sapendo che la colonia napoletana in Roma è larghissima, pensò di aprire una pizzeria in Roma. […] Sulle prime la folla vi accorse; poi andò scemando.
 
-È giornalismo d'inchiesta di centoquarant'anni fa e si legge come se fosse di ieri. Serao accusa il governo di non sapere, e subito dopo elenca per pagine che cosa mangia la gente dei quartieri poveri, quanto guadagna, quanto paga d'affitto, quanto gioca al lotto. L'indignazione sta tutta nei conti. Il secondo passo è un attacco perfetto per un pezzo che spiega: un aneddoto di cinque righe, con un inizio e una fine, da cui si arriva al tema (la pizza come cibo da un soldo) senza una parola di introduzione.
+È giornalismo d'inchiesta di centoquarant'anni fa e si legge come di ieri. Serao accusa il governo di non sapere, poi elenca per pagine che cosa mangia la gente dei quartieri poveri, quanto guadagna, quanto paga d'affitto, quanto gioca al lotto: l'indignazione sta nei conti. Il secondo passo è un attacco perfetto per un pezzo che spiega: un aneddoto di cinque righe, con inizio e fine, che porta al tema senza una parola di introduzione.
 
 Da tenere: il destinatario chiamato per nome, la tesi detta in una frase («Avevate torto»), e poi solo fatti. E l'aneddoto breve usato come porta d'ingresso.
 
@@ -116,7 +116,7 @@ Da tenere: il destinatario chiamato per nome, la tesi detta in una frase («Avev
 >
 > 3.° Una stupenda canna da pescare con la lenza e tutto l'occorrente e che si smonta e diventa un bastone, che mi ha dato mia sorella Virginia, e questo è il regalo che mi ci voleva, perché io vado matto per la pesca.
 
-La comicità viene dalla sintassi. Il bambino aggiunge una cosa dopo l'altra con «e» e «che» come fanno i bambini («e che si smonta e diventa un bastone, che mi ha dato…»), commenta ogni regalo con il suo giudizio senza filtri, e usa le costruzioni del parlato toscano («di questo non me ne importa nulla», «mi ci voleva», «vado matto per»). Un testo generato che volesse imitare una voce infantile metterebbe parole infantili in frasi da adulto, mentre qui succede il contrario, e le parole sono quelle di tutti.
+La comicità viene dalla sintassi. Il bambino aggiunge una cosa dopo l'altra con «e» e «che» («e che si smonta e diventa un bastone, che mi ha dato…»), giudica ogni regalo senza filtri, e usa il parlato toscano («di questo non me ne importa nulla», «mi ci voleva»). Un testo generato metterebbe parole infantili in frasi da adulto. Qui è il contrario, e le parole sono quelle di tutti.
 
 Da tenere quando serve una voce, in un dialogo, in un post o in un testo pubblicitario: una voce si riconosce da come attacca le frasi tra loro prima che dalle parole che sceglie.
 
@@ -128,9 +128,9 @@ Da tenere quando serve una voce, in un dialogo, in un post o in un testo pubblic
 
 > Esemplificava nei particolari, proponeva modelli di statuti, di regolamento, parlando coi contadini come uno dei loro. Trattandosi di fondare una cooperativa pensava a tutto, consigliava, disponeva, dava l'esempio, dai modi di servire al banco alla contabilità dei registri. […] Nella Lotta di Rovigo, diretta da Parini e da Zanella si possono scorgere le sue preferenze di scrittore: articoli brevi, facili, semplici. Un'idea sola, con dati precisi, con numeri evidenti, preferibilmente senza polemiche, senza scandali.
 
-Il ritratto comincia con una data e con un comizio contro la guerra, a Rovigo, il 2 maggio 1915, e per tutta la sua lunghezza ogni giudizio sul carattere arriva insieme a un fatto che lo regge: il processo per disfattismo in cui Matteotti si difese da solo, il padre venuto dal Trentino che investiva i guadagni in terreni, la matita che teneva appesa con una catenella all'occhiello della giacca, le porte di una sala fatte sprangare perché la discussione finisse prima che i presenti andassero a banchetto. Gobetti scrive per ammirazione e dice lo stesso le cose scomode, cioè che Matteotti non era popolare, che i compagni diffidavano della sua ricchezza, che aveva una voce «urtante, irritante». L'ammirazione risulta credibile proprio per questo.
+Il ritratto comincia con una data e un comizio contro la guerra (Rovigo, 2 maggio 1915), e ogni giudizio sul carattere arriva con un fatto che lo regge: il processo per disfattismo in cui si difese da solo, la matita appesa con una catenella all'occhiello, le porte di una sala fatte sprangare perché la discussione finisse prima del banchetto. Gobetti scrive per ammirazione e dice lo stesso le cose scomode (non era popolare, i compagni diffidavano della sua ricchezza, la voce era «urtante, irritante»), e per questo l'ammirazione è credibile.
 
-Le frasi hanno in media ventitré parole e quelle sotto le sei parole sono una su venti. Quando una frase breve c'è, sta in testa al capoverso e ne annuncia il tema («Matteotti non fu mai popolare»), e il resto del capoverso la spiega.
+Le frasi hanno in media ventitré parole, una su venti sotto le sei. La frase breve sta in testa al capoverso e ne annuncia il tema («Matteotti non fu mai popolare»), e il resto la spiega.
 
 Da tenere per un profilo, una biografia, una pagina «chi siamo», un discorso di saluto: cominciare da un episodio che ha una data, mostrare il carattere in quello che la persona faceva, e non togliere i difetti.
 
@@ -140,9 +140,9 @@ Da tenere per un profilo, una biografia, una pagina «chi siamo», un discorso d
 
 > Alla domanda: — Che cosa è l'arte? — si potrebbe rispondere celiando (ma non sarebbe una celia sciocca): che l'arte è ciò che tutti sanno che cosa sia. E, veramente, se in qualche modo non si sapesse che cosa essa è, non si potrebbe neppure muovere quella domanda, perché ogni domanda importa una certa notizia della cosa di cui si domanda, designata nella domanda, e perciò qualificata e conosciuta.
 
-Croce deve spiegare un concetto astratto a un pubblico che non è di filosofi, e comincia dalla risposta che darebbe chiunque. La tratta con rispetto («non sarebbe una celia sciocca»), mostra che cosa ha di vero, e solo dopo dice perché non basta. È una mossa che serve ogni volta che si spiega una cosa difficile: partire da quello che il lettore sa già e dargli ragione fin dove ce l'ha.
+Croce spiega un concetto astratto a un pubblico di non filosofi partendo dalla risposta che darebbe chiunque. La tratta con rispetto («non sarebbe una celia sciocca»), mostra che cosa ha di vero, e solo dopo dice perché non basta. È la mossa per ogni cosa difficile: partire da quello che il lettore sa e dargli ragione fin dove ce l'ha.
 
-Il libro è anche il limite superiore di tutta la tabella di `periodo.md`. Le frasi hanno in media sessanta parole, quasi nove su dieci superano le trenta e più di quattro su dieci le sessanta. Si riesce a seguirle perché ogni periodo comincia con una parola che dice il rapporto con quello prima («E, veramente», «Il che», «Ma», «Ecco, dunque»), e più di un quarto delle frasi comincia con «E» o con «Ma». Oggi però nessuno scrive così, nemmeno nelle riviste di saggi, che si fermano a trentuno parole.
+È anche il limite superiore della tabella di `periodo.md`: sessanta parole per frase in media, quasi nove frasi su dieci sopra le trenta. Si seguono perché ogni periodo comincia con una parola che dice il rapporto con il precedente («E, veramente», «Il che», «Ma», «Ecco, dunque»). Oggi nessuno scrive così, nemmeno le riviste di saggi, che si fermano a trentuno.
 
 Da tenere: la mossa di partenza e i connettivi in testa al periodo. Da lasciare: la misura. Un testo di oggi che supera le quaranta parole di media chiede al lettore una fatica che non è più abituato a fare.
 
@@ -156,13 +156,13 @@ Da tenere: la mossa di partenza e i connettivi in testa al periodo. Da lasciare:
 >
 > — Trentanove, signore! — corressi (oh, vanità!)
 
-Il libro comincia con un giorno, un'ora e un posto («L'undici di luglio, alle ore due del pomeriggio», al dazio di Porta Romana), e da lì in poi divaga quanto vuole, perché il lettore sa sempre dove si trova il ciclista. Chi scrive prende in giro prima di tutto sé stesso: concede a Milano un cielo azzurro «per far piacere» alla città, si toglie un anno davanti a un ragazzo e subito lo confessa tra parentesi. La parentesi è lo strumento di questa voce, ed è il posto dove l'autore commenta quello che ha appena scritto, come si fa a voce abbassando il tono.
+Il libro comincia con un giorno, un'ora e un posto («L'undici di luglio, alle ore due del pomeriggio», al dazio di Porta Romana), e poi divaga quanto vuole, perché il lettore sa sempre dove si trova il ciclista. Chi scrive prende in giro sé stesso: concede a Milano un cielo azzurro «per far piacere», si toglie un anno e lo confessa tra parentesi. La parentesi è lo strumento di questa voce, il posto dove commenta quello che ha appena scritto, come a voce abbassando il tono.
 
 Da tenere per una newsletter personale, un post, un resoconto di viaggio: i dati concreti all'inizio, che tengono fermo il lettore mentre il testo si muove, e un «io» che si osserva con ironia anziché presentarsi bene.
 
 ## 12. I giornali di oggi
 
-I testi d'autore insegnano il passo, ma la lingua di riferimento per chi scrive oggi è quella dei giornali e delle riviste fatti con cura. Qui sotto ci sono quattro attacchi scritti apposta sul modello di quelli letti, con fatti inventati.
+I testi d'autore insegnano il passo, ma la lingua di riferimento oggi è quella dei giornali e delle riviste fatti con cura. Quattro attacchi sul modello di quelli letti, con fatti inventati.
 
 L'attacco di una notizia curiosa:
 
@@ -188,12 +188,12 @@ L'attacco di un saggio:
 
 Una data, una persona, un oggetto preciso, e subito la ragione per cui importa.
 
-Dagli articoli letti vengono anche alcune abitudini che valgono in generale. Le parole straniere o tecniche sono spiegate alla prima occorrenza con una parentesi o un inciso di poche parole. Le citazioni sono attribuite con nome, cognome e qualifica. I numeri arrivano insieme a quello che serve per pesarli («più di due miliardi», «in poco meno di cinque ore»). E le riserve sono dette apertamente, nella stessa frase dell'affermazione, con formule come «non sono vere previsioni, ma servono a mostrare che…».
+Dagli articoli vengono anche abitudini generali. Le parole straniere o tecniche si spiegano alla prima occorrenza con una parentesi o un inciso breve. Le citazioni hanno nome, cognome e qualifica. I numeri arrivano con quello che serve per pesarli («più di due miliardi», «in poco meno di cinque ore»). Le riserve stanno nella stessa frase dell'affermazione: «non sono vere previsioni, ma servono a mostrare che…».
 
 ## 13. Che cosa hanno in comune
 
-Messi in fila, un romanziere piemontese, uno triestino, un siciliano, un toscano dell'Ottocento, un romagnolo che scrive di cucina, un sardo in carcere, una giornalista napoletana, un saggista torinese di ventitré anni, un filosofo, un professore in bicicletta e una redazione milanese di oggi non si somigliano quasi in niente. Hanno però alcune cose che nei testi generati mancano, sia in quelli gonfi sia in quelli asciutti.
+Questi autori, dal romanziere siciliano dell'Ottocento alla redazione milanese di oggi, non si somigliano quasi in niente. Hanno però cose che nei testi generati mancano, gonfi o asciutti che siano.
 
-In ognuno si sente chi parla, perché chi scrive dice «io» o «noi», dà del voi o del tu, esprime un parere e lo chiama parere. Le frasi hanno lunghezze molto diverse, e quelle lunghe sono la norma mentre quelle brevi sono l'eccezione che segnala qualcosa. I legami tra le frasi sono affidati a parole comuni («ma», «perché», «così», «però», «anzi», «magari») e non a formule. Chi scrive sa quanto è sicuro di quello che dice e lo fa capire. E nessuno ha paura di ripetere una parola quando è la parola giusta.
+In ognuno si sente chi parla: dice «io» o «noi», dà del voi o del tu, esprime un parere e lo chiama parere. Le frasi hanno lunghezze molto diverse, quelle lunghe sono la norma e quelle brevi l'eccezione che segnala qualcosa. I legami sono affidati a parole comuni («ma», «perché», «così», «però», «anzi», «magari»), non a formule. Chi scrive fa capire quanto è sicuro di quello che dice, e non ha paura di ripetere la parola giusta.
 
-Nessuno di loro, infine, sembra voler fare bella figura. Scrivono per farsi capire da qualcuno che hanno in mente, e la lingua viene di conseguenza.
+Nessuno sembra voler fare bella figura. Scrivono per farsi capire da qualcuno che hanno in mente, e la lingua viene di conseguenza.

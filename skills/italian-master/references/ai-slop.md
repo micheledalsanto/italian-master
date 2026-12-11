@@ -1,14 +1,12 @@
 # L'AI slop: catalogo dei segnali
 
-*AI slop* è il nome che in inglese si dà ai testi generati in serie e senza cura, e in italiano si usa così com'è. Questo file elenca i segnali che fanno riconoscere un testo come generato, nella forma che prendono in italiano, e dice come uscirne.
+*AI slop* è il nome inglese, usato anche in italiano, dei testi generati in serie e senza cura. Questo file elenca i segnali che fanno riconoscere un testo come generato, nella forma che prendono in italiano, e come uscirne.
 
-Tre avvertenze prima dell'elenco.
+Tre avvertenze. Nessuna di queste espressioni è vietata: sono italiano legittimo, e diventano un segnale quando si accumulano e non fanno niente. La prova è sempre se, togliendo la parola, la frase perde qualcosa.
 
-La prima: nessuna di queste espressioni è vietata. Sono tutte italiano legittimo, e le persone le usano. Diventano un segnale quando si accumulano e quando stanno lì senza fare niente. Il test è sempre lo stesso: se tolgo questa parola, la frase perde qualcosa?
+Un testo ripulito da tutte queste formule non è ancora scritto bene, e cade spesso nel difetto opposto, la prosa a frasette con i due punti a effetto e la sentenza in fondo al capoverso, descritta in `slop-asciutto.md`, da leggere insieme a questo file.
 
-La seconda riguarda quello che succede dopo. Un testo a cui sono state tolte tutte queste formule non è ancora un testo scritto bene, e spesso cade nel difetto opposto, cioè in una prosa a frasette secche, con i due punti a effetto e una sentenza in fondo a ogni capoverso, che si riconosce altrettanto facilmente. È descritta in `slop-asciutto.md`, che va letto insieme a questo file.
-
-La terza: sostituire un tic con un sinonimo non risolve. «Nel panorama attuale» al posto di «nel panorama odierno» è lo stesso vuoto. Quasi sempre la correzione giusta è tagliare, oppure mettere al posto della formula il fatto che la formula stava nascondendo.
+Sostituire un tic con un sinonimo non risolve: «nel panorama attuale» al posto di «nel panorama odierno» è lo stesso vuoto. Si taglia, o al posto della formula si mette il fatto che nascondeva.
 
 ## Indice
 
@@ -199,24 +197,8 @@ Prima:
 >
 > In conclusione, ti auguriamo un'estate indimenticabile!
 
-Dopo:
-
-> **Oggetto: Chiusura estiva dello Studio dall'11 al 24 agosto**
->
-> Gentili Clienti,
->
-> desideriamo informarvi che lo Studio resterà **chiuso per la pausa estiva dall'11 al 24 agosto compresi**. Le attività riprenderanno regolarmente a partire dal **25 agosto**.
->
-> Al fine di garantire una corretta gestione delle pratiche e il rispetto delle relative scadenze, invitiamo coloro che hanno adempimenti previsti durante il periodo di chiusura a **contattarci entro il 31 luglio**, così da consentirci di provvedere con il necessario anticipo.
->
-> Per eventuali urgenze durante il periodo di chiusura, sarà possibile contattare Paola al numero di cellulare riportato in firma.
->
-> Ringraziandovi per la collaborazione, cogliamo l'occasione per augurarvi una serena estate.
->
-> **Cordiali saluti,**
->
-> Lo Staff dello Studio
+Dopo: è l'«Avviso di chiusura» della sezione 7 di `corrispondenza-formale.md`, con l'oggetto «Chiusura estiva dello Studio dall'11 al 24 agosto», il voi, le date in grassetto, la scadenza del 31 luglio con la sua ragione e Paola per le urgenze.
 
 Nella riscrittura sono spariti l'apertura sul periodo dell'anno, il tu mescolato al lei, il falso contrasto, la triade di verbi e la coda di gerundi, e al loro posto ci sono le tre cose che un cliente cerca: le date, la scadenza per le pratiche, il contatto per le urgenze. La prima versione non diceva nemmeno in quali giorni lo studio fosse chiuso.
 
-Il registro è rimasto formale, perché è uno studio che scrive ai suoi clienti, e le formule di cortesia ci sono. La differenza è che nella prima versione la cortesia occupava il posto dei fatti. Tutti i dati vengono dallo studio, perché un dettaglio inventato per dare concretezza è peggio della formula che sostituisce. In `slop-asciutto.md` c'è la versione sbagliata nell'altro senso, quella a frasette, e in `corrispondenza-formale.md` ci sono altri modelli dello stesso genere.
+Il registro è rimasto formale, perché è uno studio che scrive ai suoi clienti, e le formule di cortesia ci sono. La differenza è che nella prima versione la cortesia occupava il posto dei fatti. Tutti i dati vengono dallo studio, perché un dettaglio inventato per dare concretezza è peggio della formula che sostituisce. In `slop-asciutto.md` c'è la versione sbagliata nell'altro senso, quella a frasette.

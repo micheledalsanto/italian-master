@@ -1,8 +1,8 @@
 # Scrivere per chi cerca
 
-Un articolo o una guida che devono farsi trovare su un motore di ricerca hanno due lettori. Il primo vede soltanto un titolo e due righe in mezzo ad altri dieci risultati, e decide in un secondo se aprire. Il secondo ha aperto, e vuole la risposta alla domanda che aveva scritto. Il testo ottimizzato male serve il motore e dimentica tutti e due: ripete la parola cercata, allunga l'introduzione e mette la risposta in fondo.
+Un articolo o una guida che devono farsi trovare hanno due lettori: chi vede solo un titolo e due righe tra dieci risultati e decide in un secondo se aprire, e chi ha aperto e vuole la risposta alla sua domanda. Il testo ottimizzato male serve il motore e dimentica tutti e due: ripete la parola cercata, allunga l'introduzione, mette la risposta in fondo.
 
-Questo file dice come sono fatti titoli, descrizioni e titoletti delle pagine italiane che si pubblicano oggi, e che cosa cambia nel testo quando chi legge arriva da una ricerca.
+Questo file dice come sono fatti titoli, descrizioni e titoletti delle pagine italiane di oggi, e che cosa cambia quando chi legge arriva da una ricerca.
 
 ## Indice
 
@@ -20,9 +20,7 @@ Questo file dice come sono fatti titoli, descrizioni e titoletti delle pagine it
 
 ## 1. Le pagine lette
 
-Sessantuno articoli e guide usciti a ottobre 2026 su tredici siti italiani, presi dai rispettivi elenchi delle ultime uscite: due quotidiani, tre siti di tecnologia, tre di guide pratiche (informatica, diritto, ambiente), uno di cucina e quattro blog di agenzie e di professionisti del marketing. Di ogni pagina sono stati misurati il titolo della pagina (quello che compare nei risultati e nella scheda del browser), il titolo dell'articolo, la descrizione e i titoletti. I siti non sono nominati.
-
-I titoletti sono contati sull'intera pagina, e comprendono quindi qualche voce del sito, come «Articoli correlati». Il campione dice come scrivono questi siti, non quali pagine un motore premia.
+Sessantuno articoli e guide recenti di tredici siti italiani (quotidiani, tecnologia, guide pratiche, cucina, blog di agenzie e di professionisti del marketing): titolo della pagina, titolo dell'articolo, descrizione e titoletti. Il campione dice come scrivono questi siti, non quali pagine un motore premia.
 
 ## 2. Le misure
 
@@ -36,13 +34,13 @@ I titoletti sono contati sull'intera pagina, e comprendono quindi qualche voce d
 | Titoletti in forma di domanda | 11% | 0% | 6% | 30% | 12% |
 | Titoli dell'articolo con i due punti | 24 su 61 | 5 su 10 | 2 su 11 | 3 su 15 | 14 su 20 |
 
-In cinquanta pagine su sessantuno il titolo della pagina comincia con il titolo dell'articolo, e in trentadue finisce con il nome del sito. Dieci pagine non hanno una descrizione. Diciannove titoli contengono un numero, quattro sono domande, nove cominciano con «Come», «Cosa», «Perché», «Quanto», e cinque di questi nove sono guide.
+In cinquanta pagine su sessantuno il titolo della pagina comincia con quello dell'articolo, in trentadue finisce con il nome del sito, dieci non hanno descrizione. Diciannove titoli hanno un numero, quattro sono domande, nove cominciano con «Come», «Cosa», «Perché», «Quanto», per lo più guide.
 
-Il titolo cambia quindi con il genere più che con la tecnica. Una guida ha un titolo di sette parole che ripete la domanda di chi cerca, un quotidiano una frase completa di dodici, e i blog aziendali usano sette volte su dieci lo schema «Argomento: spiegazione», che gli altri usano poco.
+Il titolo cambia con il genere più che con la tecnica: la guida ha sette parole che ripetono la domanda di chi cerca, il quotidiano una frase completa di dodici, i blog aziendali sette volte su dieci lo schema «Argomento: spiegazione».
 
 ## 3. Il titolo della pagina e il titolo dell'articolo
 
-Sono due testi diversi, anche quando coincidono. Il titolo della pagina sta nei risultati, dove di solito se ne vedono una sessantina di caratteri, e il resto viene tagliato. Il titolo dell'articolo sta sopra il testo e può essere più lungo.
+Sono due testi diversi, anche quando coincidono. Del titolo della pagina, nei risultati, si vede di solito una sessantina di caratteri. Quello dell'articolo sta sopra il testo e può essere più lungo.
 
 - La parola o la domanda cercata va nelle prime parole del titolo della pagina, perché è la parte che si vede di sicuro.
 - Il nome del sito, se c'è, sta in coda, dopo un trattino o una barra.
@@ -54,23 +52,23 @@ Per una guida la forma più comune è la domanda così come la si scriverebbe ne
 
 ## 4. La descrizione
 
-La descrizione è il testo di due righe sotto il titolo nei risultati. Nelle pagine lette è di 145 caratteri, e nei risultati se ne vedono di solito tra 150 e 160. Se manca, il motore prende un pezzo della pagina.
+Le due righe sotto il titolo nei risultati: 145 caratteri nelle pagine lette, di solito se ne vedono tra 150 e 160. Se manca, il motore prende un pezzo della pagina.
 
-Una buona descrizione è una frase o due che dicono che cosa trova chi apre, con un dato della pagina (un prezzo, una data, quanti passaggi), e non ripete il titolo. Le formule «Scopri tutto quello che c'è da sapere su» e «Leggi la nostra guida completa» occupano metà dello spazio senza dire niente. Si scrive in italiano corrente, con il verbo, e si chiude con il punto.
+Una o due frasi che dicono che cosa trova chi apre, con un dato della pagina (un prezzo, una data, quanti passaggi), senza ripetere il titolo. «Scopri tutto quello che c'è da sapere su» e «Leggi la nostra guida completa» occupano metà dello spazio senza dire niente. Italiano corrente, con il verbo e il punto.
 
 ## 5. Il primo capoverso
 
-Chi arriva da una ricerca ha fatto una domanda, e la risposta va nelle prime due o tre frasi. Il resto della pagina la spiega, la precisa, dà i casi particolari. È lo stesso principio dell'attacco di un articolo descritto in `attacchi-e-chiusure.md`, e qui vale ancora di più, perché chi non trova subito la risposta torna ai risultati.
+Chi arriva da una ricerca ha fatto una domanda, e la risposta va nelle prime due o tre frasi. Il resto la spiega, la precisa, dà i casi particolari. È l'attacco di `attacchi-e-chiusure.md`, che qui vale di più, perché chi non trova subito la risposta torna ai risultati.
 
-Non servono le introduzioni che ripetono la domanda («Ti sei mai chiesto quanto costa rifare il tetto?»), che annunciano l'articolo («In questa guida vedremo») o che spiegano perché il tema è importante. Per una definizione bastano una o due frasi che cominciano dal termine: «L'ISEE è l'indicatore che misura la condizione economica di una famiglia».
+Niente introduzioni che ripetono la domanda («Ti sei mai chiesto quanto costa rifare il tetto?»), annunciano l'articolo («In questa guida vedremo») o spiegano perché il tema è importante. Per una definizione bastano una o due frasi che cominciano dal termine: «L'ISEE è l'indicatore che misura la condizione economica di una famiglia».
 
-Se la risposta dipende da un dato che l'utente non ha fornito, come un prezzo, una scadenza o una norma, non lo si inventa: si chiede, oppure si lascia un segnaposto. Una pagina che risponde con un numero sbagliato è peggio di una pagina che non c'è.
+Se la risposta dipende da un dato che l'utente non ha dato (un prezzo, una scadenza, una norma), si chiede o si lascia un segnaposto. Una pagina con un numero sbagliato è peggio di una pagina che non c'è.
 
 ## 6. I titoletti
 
-I titoletti dividono il testo nelle domande successive del lettore, e chi scorre deve poter capire dalla sola serie dei titoletti che cosa contiene la pagina.
+I titoletti dividono il testo nelle domande successive del lettore, e dalla sola serie dei titoletti si deve capire che cosa contiene la pagina.
 
-- Nelle guide lette tre titoletti su dieci sono domande, e negli altri generi quasi nessuno. La domanda va bene quando è quella che il lettore farebbe davvero, non per trasformare in domanda ogni sezione.
+- Nelle guide tre titoletti su dieci sono domande, negli altri generi quasi nessuno. La domanda va bene quando il lettore la farebbe davvero.
 - Hanno sei o sette parole e contengono l'informazione: «Quanto costa», «I documenti da portare», «Che cosa cambia dal 2027».
 - La gerarchia segue il contenuto: un solo titolo principale, poi i titoletti di secondo livello, e quelli di terzo solo dentro una sezione lunga.
 - Le domande frequenti in fondo alla pagina vanno bene se sono domande che arrivano davvero. Non si inventano per riempire.
@@ -79,15 +77,15 @@ Per il tono dei titoletti in una guida per non esperti vedi `tono-accogliente.md
 
 ## 7. La parola cercata
 
-La parola o la frase che l'utente vuole intercettare sta nel titolo, nel primo capoverso e in qualche titoletto, e poi nel testo quanto serve per parlare dell'argomento. Ripeterla in ogni frase, o in ogni titoletto, rende il testo illeggibile e non aiuta.
+La parola che si vuole intercettare sta nel titolo, nel primo capoverso e in qualche titoletto, e poi nel testo quanto serve. Ripeterla in ogni frase o titoletto rende il testo illeggibile e non aiuta.
 
-In italiano la frase cercata è spesso sgrammaticata («idraulico Padova prezzi», «migliore assicurazione auto giovani»). Non va copiata così nel testo: si scrive la frase corretta che la contiene, «quanto costa un idraulico a Padova». Vale anche per gli accenti e gli apostrofi, che chi cerca omette e chi scrive mette.
+La frase cercata è spesso sgrammaticata («idraulico Padova prezzi»), e nel testo si scrive la frase corretta che la contiene: «quanto costa un idraulico a Padova». Così accenti e apostrofi, che chi cerca omette e chi scrive mette.
 
-I sinonimi e le parole vicine vengono da soli quando si tratta l'argomento per intero. Qui, a differenza che in un testo accademico, variare è normale: «tetto», «copertura», «rifacimento» stanno nello stesso articolo senza problemi.
+Sinonimi e parole vicine vengono da soli trattando l'argomento per intero, e qui, a differenza che in un testo accademico, variare è normale: «tetto», «copertura», «rifacimento».
 
 ## 8. Chi scrive, e su quali fonti
 
-Le indicazioni pubbliche dei motori di ricerca chiedono contenuti utili, affidabili e scritti per le persone, e guardano a chi firma e su che cosa si basa. Per il testo vuol dire quattro cose.
+Le indicazioni pubbliche dei motori chiedono contenuti utili, affidabili e scritti per le persone, e guardano a chi firma e su che cosa si basa. Per il testo:
 
 - **Dire chi parla.** Un articolo firmato, con due righe su chi è l'autore e perché ne sa, vale più di uno anonimo. L'esperienza diretta si dice con i fatti: «in vent'anni di cantieri abbiamo visto» lo scrive solo chi li ha fatti.
 - **Dare le fonti.** Una norma con il suo numero, un dato con chi l'ha pubblicato e quando, un link alla fonte.

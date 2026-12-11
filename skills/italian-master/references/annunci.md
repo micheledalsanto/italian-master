@@ -20,9 +20,7 @@ Le misure vengono da 904 inserzioni di 732 inserzionisti, attive in Italia a ott
 
 ## 1. I testi letti, e quelli che mancano
 
-Le inserzioni sono state cercate con tredici parole di settori diversi (olio, scarpe, commercialista, palestra, corso online, arredamento, dentista, vino, agriturismo, fotovoltaico, libreria, gestionale, ristorante), tenendo solo i testi in italiano e al massimo tre inserzioni per inserzionista: circa 91.000 parole. Ci sono negozi, studi professionali, ristoranti, scuole, aziende di servizi e qualche grande marchio.
-
-Due limiti. L'archivio mostra le inserzioni ma non dice quali hanno funzionato, quindi le misure descrivono come si scrive un'inserzione in Italia e non quale forma rende di più. Gli annunci dei motori di ricerca non si possono leggere in serie: per quelli la sezione 7 riporta i limiti dichiarati dalla piattaforma più diffusa e applica le forme viste qui, e va presa come un'indicazione di metodo.
+Circa 91.000 parole di inserzioni in italiano di tredici settori, da negozi, studi, ristoranti, scuole e qualche grande marchio. Le misure dicono come si scrive un'inserzione in Italia, non quale forma rende di più. Gli annunci dei motori di ricerca non si leggono in serie, e la sezione 7 è un'indicazione di metodo.
 
 ## 2. Le misure
 
@@ -54,24 +52,24 @@ Due limiti. L'archivio mostra le inserzioni ma non dice quali hanno funzionato, 
 | Inserzioni con telefono o indirizzo nel testo | 18% |
 | Ultima riga che invita a fare qualcosa | 36% |
 
-Tra i settori le differenze sono piccole. Le emoji ci sono nel 46% delle inserzioni delle librerie e nell'86% di quelle dei dentisti, il tu va dal 58% dei ristoranti al 91% dei programmi gestionali, e la domanda in apertura è più frequente dove si vende un servizio a chi ha un problema (commercialisti e dentisti, quattro su dieci) che dove si vende un oggetto (scarpe, tre su cento).
+Tra i settori le differenze sono piccole: le emoji vanno dal 46% delle librerie all'86% dei dentisti, il tu dal 58% dei ristoranti al 91% dei gestionali, e la domanda in apertura è più frequente dove si vende un servizio a chi ha un problema (quattro su dieci) che un oggetto (tre su cento).
 
 ## 3. Un genere che rovescia le regole
 
-L'inserzione si legge scorrendo, tra il post di un amico e un video, e chi la incontra non la stava cercando. Per questo qui le regole sul periodo non valgono, come non valgono per un racconto o per un testo per bambini.
+L'inserzione si legge scorrendo, e chi la incontra non la stava cercando. Le regole sul periodo qui non valgono.
 
-- **Le frasi sono brevi.** Otto parole in mediana, e una frase su due sta sotto le otto. Il periodo di venticinque parole, che in un articolo è la norma, qui è l'eccezione.
-- **Si va a capo spesso.** Sei righe in mediana, separate da una riga vuota quando cambia l'argomento. Un blocco unico di ottanta parole in un'inserzione non lo legge nessuno.
-- **Le forme che altrove sono segnali qui sono il genere**: la domanda in apertura, i due punti, l'elenco di tre o quattro vantaggi, l'invito finale, qualche esclamativo. Il difetto è l'accumulo, e resta fermo che i fatti non si inventano.
-- **Le emoji fanno parte del genere.** Le usano sette inserzioni su dieci, in tutti i settori, compresi gli studi professionali. La mediana è quattro, e l'uso più frequente è in testa alle righe di un elenco, al posto del trattino.
+- **Le frasi sono brevi.** Otto parole in mediana, una su due sotto le otto. Il periodo di venticinque parole qui è l'eccezione.
+- **Si va a capo spesso.** Sei righe in mediana, con una riga vuota quando cambia l'argomento. Un blocco di ottanta parole non lo legge nessuno.
+- **Le forme che altrove sono segnali qui sono il genere**: la domanda in apertura, i due punti, l'elenco di tre o quattro vantaggi, l'invito finale, qualche esclamativo. Il difetto è l'accumulo, e i fatti non si inventano.
+- **Le emoji fanno parte del genere.** Sette inserzioni su dieci, in tutti i settori, studi professionali compresi. Mediana quattro, quasi sempre in testa alle righe di un elenco al posto del trattino.
 
-**Quello che si misura e quello che si preferisce.** Le misure dicono come si scrive un'inserzione in Italia, non quale piace di più. Nei confronti alla cieca l'autore di questa skill ha preferito tre volte su tre l'inserzione scritta a frasi intere, in due o tre capoversi brevi, a quella ridotta a una riga e a un elenco: la prima gli è parsa meglio strutturata e di tono migliore. Per questo la forma consigliata qui sotto è la prosa breve e calda, con l'elenco solo quando i dati sono molti. Tre coppie sono poche, e vanno prese come una direzione.
+**Quello che si misura e quello che si preferisce.** Nei confronti alla cieca l'autore di questa skill ha preferito tre volte su tre l'inserzione a frasi intere, in due o tre capoversi brevi, a quella ridotta a una riga e a un elenco, perché meglio strutturata e di tono migliore. La forma consigliata è quindi la prosa breve e calda, con l'elenco solo quando i dati sono molti. Tre coppie sono una direzione, non una prova.
 
-Questo non vuol dire che ogni inserzione debba avere emoji ed esclamativi. Tre su dieci non hanno emoji e sei su dieci non hanno esclamativi, e sono inserzioni normali. Decide la configurazione dell'utente, poi il modo in cui quell'attività scrive già sui propri canali. Se non c'è niente da cui capirlo, per un negozio, un locale o un corso vanno bene poche emoji in testa alle righe dell'elenco e al massimo un esclamativo, e per uno studio professionale un testo senza esclamativi, con le emoji solo come segnaposto dell'elenco oppure senza.
+Emoji ed esclamativi non sono obbligatori: tre inserzioni su dieci non hanno emoji, sei su dieci non hanno esclamativi. Decide la configurazione, poi il modo in cui l'attività scrive già. Senza indicazioni, per un negozio, un locale o un corso poche emoji in testa all'elenco e al massimo un esclamativo, per uno studio professionale niente esclamativi e le emoji solo come segnaposto dell'elenco, o nessuna.
 
 ## 4. La prima riga
 
-Mentre si scorre si vedono solo le prime righe, e il resto sta dietro un «Altro» da toccare. Nelle inserzioni lette la prima riga ha ottanta caratteri in mediana, e tre volte su quattro non supera i centoventicinque. Deve bastare da sola a far capire di che cosa si parla e a chi.
+Mentre si scorre si vedono solo le prime righe, e il resto sta dietro un «Altro». La prima riga ha ottanta caratteri in mediana, e tre volte su quattro non supera i centoventicinque. Deve far capire da sola di che cosa si parla e a chi.
 
 Le forme più frequenti:
 
@@ -80,25 +78,25 @@ Le forme più frequenti:
 - **La novità**: un'apertura, un arrivo, un ritorno. Una su dodici.
 - **L'imperativo**: «Scopri», «Prenota», «Approfitta». Una su dodici, meno di quanto si crede.
 
-L'apertura sul fastidio del lettore («Stanco di…?», «Stufa delle solite…?») nelle inserzioni lette è una su cento. È una forma dei manuali americani di vendita per corrispondenza, e in italiano suona tradotta.
+L'apertura sul fastidio del lettore («Stanco di…?») è una su cento: viene dai manuali americani di vendita per corrispondenza, e in italiano suona tradotta.
 
 ## 5. Il corpo
 
-**Una cosa sola.** Un'inserzione parla di un prodotto, di un'offerta o di un appuntamento, e chiede di fare una cosa. Se le notizie sono tre, sono tre inserzioni.
+**Una cosa sola.** Un prodotto, un'offerta o un appuntamento, e una cosa da fare. Tre notizie sono tre inserzioni.
 
-**Prima il fatto, poi i dettagli, poi l'invito**, in due o tre capoversi brevi di frasi intere. Il primo dice che cosa si offre, a chi e da quando. Il secondo dà quello che serve per decidere, e dice in una frase a che cosa serve la cosa offerta, con ciò che vale per qualunque servizio di quel tipo: di una valutazione posturale si può dire che serve a capire da dove viene un mal di schiena, senza attribuire allo studio un metodo che non ha descritto. L'ultimo invita, con il modo per farlo. Le frasi restano brevi, dieci o quindici parole, ma sono frasi, con il soggetto e il verbo.
+**Prima il fatto, poi i dettagli, poi l'invito**, in due o tre capoversi brevi di frasi intere. Il primo dice che cosa si offre, a chi e da quando. Il secondo dà quello che serve per decidere e dice in una frase a che cosa serve la cosa offerta, con ciò che vale per qualunque servizio di quel tipo: una valutazione posturale serve a capire da dove viene un mal di schiena, senza attribuire allo studio un metodo che non ha descritto. L'ultimo invita, con il modo per farlo. Frasi di dieci o quindici parole, con soggetto e verbo.
 
-**L'elenco è un'eccezione.** Lo schema a elenco è il più diffuso tra le inserzioni lette, e serve quando i dati sono quattro o più e non starebbero in una frase: il programma di un corso, che cosa comprende un'offerta. Con due o tre dati la prosa è più chiara e più calda.
+**L'elenco è un'eccezione.** Serve quando i dati sono quattro o più e non starebbero in una frase, come il programma di un corso. Con due o tre dati la prosa è più chiara e più calda.
 
-**L'elenco contiene dati.** Quasi un'inserzione su due ha un elenco di righe brevi. Quelle che funzionano da elenco mettono una cosa verificabile per riga, cioè il prezzo, la data, il luogo, che cosa è compreso. «Qualità eccellente» e «Massima professionalità» in un elenco occupano una riga e non dicono niente. L'elenco non ripete la frase che lo precede: se il testo ha già detto che cosa si offre e a quanto, nelle righe vanno gli altri dati, cioè quando, dove e a quali condizioni.
+**L'elenco contiene dati.** Una cosa verificabile per riga: prezzo, data, luogo, che cosa è compreso. «Qualità eccellente» e «Massima professionalità» occupano una riga e non dicono niente. L'elenco non ripete la frase che lo precede: se il testo ha già detto che cosa si offre e a quanto, nelle righe vanno quando, dove e a quali condizioni.
 
-**I numeri sono quelli forniti**, scritti in cifre: sei inserzioni su dieci ne hanno almeno uno. Un prezzo, una scadenza o uno sconto che la richiesta non dà non si scrivono, e vale lo stesso per le formule di urgenza. Sono fatti anche le parole della novità e del ritorno: «torna», «finalmente», «il nuovo» si scrivono se la richiesta dice che una cosa c'era già o che prima non c'era. «Ultimi posti disponibili» è un fatto, e se non è vero è una scorrettezza prima che un difetto di stile: nelle inserzioni lette lo usa una su otto.
+**I numeri sono quelli forniti**, in cifre. Prezzi, scadenze, sconti e formule di urgenza che la richiesta non dà non si scrivono. Sono fatti anche «torna», «finalmente», «il nuovo», che si scrivono solo se la richiesta dice che una cosa c'era già o prima non c'era. «Ultimi posti disponibili», se non è vero, è una scorrettezza prima che un difetto di stile.
 
-**Tu al singolare**, in tre inserzioni su quattro, e «noi» per chi scrive. Il voi resta alle inserzioni che parlano a un gruppo, come gli sposi o i soci, e non si mescola con il tu.
+**Tu al singolare**, in tre inserzioni su quattro, e «noi» per chi scrive. Il voi resta per chi parla a un gruppo (gli sposi, i soci), e non si mescola con il tu.
 
-**L'ultima riga dice che cosa fare** e come: «Per prenotare, scrivici su WhatsApp», «Il programma completo è sul sito». Può chiudere con una formula di accoglienza, che in un'inserzione è al suo posto: «ti aspettiamo», «ti aspettiamo in negozio». Quello che succede dopo va al futuro («ti risponderemo in giornata»). L'invito è uno, e se sotto c'è già il pulsante non serve ripeterlo con le stesse parole.
+**L'ultima riga dice che cosa fare** e come: «Per prenotare, scrivici su WhatsApp». Può chiudere con «ti aspettiamo», che qui è al suo posto. Quello che succede dopo va al futuro («ti risponderemo in giornata»). L'invito è uno, e non ripete il pulsante con le stesse parole.
 
-**Che cosa non serve**: gli hashtag, che ha un'inserzione su sei e che in un annuncio a pagamento non portano nessuno; le parole tutte in maiuscolo; i caratteri speciali usati per imitare il grassetto, che i lettori di schermo leggono male o saltano.
+**Che cosa non serve**: gli hashtag, che in un annuncio a pagamento non portano nessuno; le parole tutte in maiuscolo; i caratteri speciali che imitano il grassetto, che i lettori di schermo leggono male o saltano.
 
 ## 6. Il titolo, la descrizione e il pulsante
 
@@ -113,15 +111,15 @@ Sotto l'immagine ci sono un titolo, a volte una riga di descrizione, e il pulsan
 | Titoli con un punto esclamativo | 7% |
 | Titoli in forma di domanda | 3% |
 
-- **Il titolo dice l'offerta in cinque o sei parole, e dice di chi è o dove**: il servizio e la città, il prodotto e il nome di chi lo fa. «Valutazione posturale gratuita a Padova», «Il panettone artigianale del Forno Bertin». Un titolo senza il luogo o il nome potrebbe essere di chiunque. Orari e condizioni stanno nella descrizione.
-- **Non ripete la prima riga del testo.** Chi guarda l'inserzione legge l'una e l'altro, e la stessa frase due volte spreca metà dello spazio.
+- **Il titolo dice l'offerta in cinque o sei parole, e di chi è o dove**: «Valutazione posturale gratuita a Padova», «Il panettone artigianale del Forno Bertin». Senza luogo o nome potrebbe essere di chiunque. Orari e condizioni stanno nella descrizione.
+- **Non ripete la prima riga del testo**, che chi guarda legge insieme al titolo.
 - **La sola iniziale maiuscola**, come in ogni titolo italiano.
-- **La descrizione**, quando c'è, aggiunge un dato: la scadenza, la zona di consegna, la condizione dell'offerta. Su molti schermi non compare, quindi niente di indispensabile sta solo lì.
-- **Il pulsante** si sceglie tra quelli che la piattaforma propone. I più usati sono «Scopri di più», che è quello generico, poi «Acquista ora», «Prenota subito», «Iscriviti», «Contattaci» e l'invio di un messaggio. Conviene il più preciso tra quelli veri: se nella pagina di arrivo non si compra, il pulsante non è «Acquista ora».
+- **La descrizione**, quando c'è, aggiunge un dato (la scadenza, la zona di consegna, la condizione). Su molti schermi non compare, quindi niente di indispensabile sta solo lì.
+- **Il pulsante** si sceglie tra quelli della piattaforma («Scopri di più», «Acquista ora», «Prenota subito», «Iscriviti», «Contattaci», l'invio di un messaggio), il più preciso tra quelli veri: se nella pagina di arrivo non si compra, non è «Acquista ora».
 
 ## 7. L'annuncio sui motori di ricerca
 
-Qui chi legge ha appena scritto che cosa cerca, e l'annuncio è fatto di pezzi brevissimi che la piattaforma combina da sé. Sulla piattaforma più diffusa i limiti dichiarati a ottobre 2026 sono questi: titoli fino a 30 caratteri, da tre a quindici, e descrizioni fino a 90 caratteri, da due a quattro. Di solito compaiono il primo titolo e la prima descrizione, mentre gli altri si aggiungono se c'è spazio, in un ordine che non si controlla.
+Chi legge ha appena scritto che cosa cerca, e l'annuncio è fatto di pezzi brevissimi che la piattaforma combina da sé. Sulla più diffusa, a ottobre 2026: da tre a quindici titoli fino a 30 caratteri, da due a quattro descrizioni fino a 90. Di solito compaiono il primo titolo e la prima descrizione, e gli altri si aggiungono se c'è spazio, in un ordine che non si controlla.
 
 - **Ogni titolo sta in piedi da solo** e accanto a qualunque altro. Niente titoli che continuano la frase del precedente.
 - **Un titolo può essere una frase**, con il suo verbo, quando ci sta: «Tinteggiamo interni ed esterni» dice di più di «Interni ed esterni», e ha un tono.
@@ -133,16 +131,16 @@ Qui chi legge ha appena scritto che cosa cerca, e l'annuncio è fatto di pezzi b
 
 ## 8. Che cosa viene dai manuali, e che cosa no
 
-I manuali di pubblicità, da quelli americani del Novecento a quelli italiani, concordano su pochi principi, e sono quelli che questa skill applica già altrove.
+I manuali di pubblicità, americani e italiani, concordano su pochi principi.
 
-- **Il titolo e la prima riga fanno quasi tutto il lavoro**, perché la maggior parte delle persone legge solo quelli. Vale per la prima riga di un'inserzione come per il titolo di un articolo (vedi `titoli.md`).
-- **Un fatto preciso persuade più di un superlativo.** «Lievita 36 ore» si ricorda e si può verificare, «lievitazione lunghissima» no. È la stessa regola delle parole che significano qualcosa.
-- **La caratteristica va legata a quello che cambia per chi compra**, come nelle schede prodotto e nel «Chi siamo».
+- **Il titolo e la prima riga fanno quasi tutto il lavoro**, perché i più leggono solo quelli (`titoli.md`).
+- **Un fatto preciso persuade più di un superlativo.** «Lievita 36 ore» si ricorda e si verifica, «lievitazione lunghissima» no.
+- **La caratteristica va legata a quello che cambia per chi compra.**
 - **Si scrive a una persona**, al singolare, come se la si avesse davanti.
-- **Una frase che va bene per qualunque prodotto non dice niente di questo.** Annamaria Testa ha fatto la prova con una formula da brief, cercandola in rete: la stessa promessa di un piacere «vellutato» era attribuita a un dolce, a un liquore, a una carta igienica e a un centro massaggi. La prova si può rifare su ogni frase di un annuncio o di una scheda: se cambiando il nome del prodotto la frase regge ancora, va sostituita con un fatto.
-- **Le parole e l'immagine si dividono il lavoro.** La tradizione italiana insiste su questo: il testo non descrive quello che la fotografia fa già vedere, e dice quello che dalla fotografia non si capisce.
+- **Una frase che va bene per qualunque prodotto non dice niente di questo.** Annamaria Testa ha cercato in rete una formula da brief: la stessa promessa di un piacere «vellutato» era attribuita a un dolce, a un liquore, a una carta igienica e a un centro massaggi. Se cambiando il nome del prodotto la frase regge ancora, va sostituita con un fatto.
+- **Le parole e l'immagine si dividono il lavoro.** Il testo non descrive quello che la fotografia fa già vedere, e dice quello che non si capisce.
 
-Dagli stessi manuali vengono anche le formule a schema fisso: il problema, il problema aggravato, la soluzione; l'attenzione, l'interesse, il desiderio, l'azione; l'elenco dei benefici introdotti da «Immagina di». Servono per ragionare su che cosa dire e in che ordine. Usate come stampo, e tradotte, producono le inserzioni che in italiano si riconoscono a prima vista come copiate da un corso: nelle 904 lette, «Immagina» compare in una su cento.
+Le formule a schema fisso (problema, problema aggravato, soluzione; attenzione, interesse, desiderio, azione; i benefici introdotti da «Immagina di») servono per ragionare sull'ordine. Usate come stampo, e tradotte, danno inserzioni che si riconoscono come copiate da un corso: nelle 904 lette, «Immagina» compare in una su cento.
 
 ## 9. I difetti delle inserzioni generate
 
@@ -178,7 +176,7 @@ L'inserzione per i social:
 > **Pulsante**
 > Invia messaggio WhatsApp
 
-La prima riga dice che cosa c'è e da quando, e il resto sono frasi intere, in tre capoversi. Non si parla del profumo, della ricetta del nonno o delle uvette, perché il forno non ne ha parlato.
+La prima riga dice che cosa c'è e da quando, il resto sono frasi intere in tre capoversi. Niente profumo, ricetta del nonno o uvette, perché il forno non ne ha parlato.
 
 Lo stesso annuncio per un motore di ricerca, con i caratteri contati:
 

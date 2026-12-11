@@ -2,6 +2,39 @@
 
 Le modifiche rilevanti di questa skill, versione per versione. Il formato segue [Keep a Changelog](https://keepachangelog.com/it/1.1.0/) e i numeri di versione seguono il [versionamento semantico](https://semver.org/lang/it/).
 
+## [1.21.0] - 2026-12-11
+
+### Modificato
+
+- **Il plugin sta nella cartella `plugin/` del ramo `main`.** La directory dei plugin di Anthropic accetta da chi non è un'organizzazione verificata al massimo 500 KiB di testo, e la 1.20.4 ne aveva circa 690. Alla radice di `main` restano README, CHANGELOG, licenza e banner, che non contano, e `marketplace.json` punta a `./plugin`. Chi installa con `/plugin marketplace add` non deve cambiare niente.
+- **I riferimenti sono più corti di circa un quinto.** Sono state tolte le frasi che ripetevano un concetto già detto, buona parte delle descrizioni di come sono stati raccolti i testi, che `fonti.md` riassume, e la seconda e la terza copia dell'avviso di chiusura estiva, che ora sta solo in `corrispondenza-formale.md`. Le misure, le tabelle, gli esempi e i modelli scritti dall'autore sono rimasti com'erano.
+- `fonti.md` resta nel ramo `completo` e non va nella versione della directory, perché dice da dove vengono le regole e non serve a scrivere.
+- Lo script `pubblicazione/costruisci.py`, nel ramo `completo`, costruisce `main` a ogni versione, e una prova controlla che il plugin resti sotto il limite.
+
+### Corretto
+
+- In `mente-del-lettore.md` l'esempio della frase che si legge meglio era sgrammaticato («che la ditta lo aveva mandato a controllare»).
+- In `titoli.md` la regola del presente nei titoli non contraddice più la sezione sulle forme dei titoli veri, dove la forma più comune è il passato prossimo.
+
+## [1.20.4] - 2026-11-18
+
+### Corretto
+
+- Tolto dal README il badge dei test: GitHub non trova il workflow, che sta solo nel ramo `completo`, e il badge mostrava un errore.
+
+## [1.20.3] - 2026-11-18
+
+### Corretto
+
+- I badge del README mostravano «missing»: la versione ora si legge da `.claude-plugin/plugin.json` e lo stato dei test dal ramo `completo`, dove stanno `package.json` e il workflow.
+
+## [1.20.2] - 2026-11-10
+
+### Modificato
+
+- **Il ramo `main` contiene solo la skill.** La directory dei plugin di Anthropic accetta da chi non è un'organizzazione verificata solo file Markdown, di testo, JSON, YAML e immagini. Il correttore `controlla.py`, l'installatore per npx, il benchmark e i test sono passati nel ramo `completo`, e in questa versione i controlli che faceva lo script si fanno rileggendo il testo.
+- L'installazione con npx ora si fa con `npx github:micheledalsanto/italian-master#completo`.
+
 ## [1.20.1] - 2026-11-10
 
 ### Corretto
