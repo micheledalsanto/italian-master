@@ -8,7 +8,7 @@
 
 An agent skill for Claude, Codex and other Agent Skills-compatible agents, built on more than five million Italian words that were read and measured.
 
-[![Version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmicheledalsanto%2Fitalian-master%2Fmain%2F.claude-plugin%2Fplugin.json&query=%24.version&prefix=v&label=version&color=008C45)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmicheledalsanto%2Fitalian-master%2Fmain%2Fplugin%2F.claude-plugin%2Fplugin.json&query=%24.version&prefix=v&label=version&color=008C45)](CHANGELOG.md)
 [![MIT license](https://img.shields.io/github/license/micheledalsanto/italian-master?label=license&color=CD212A)](LICENSE)
 <br>
 [![Claude Code](https://img.shields.io/badge/Claude_Code-skill_%26_plugin-D97757?logo=claude&logoColor=white)](#claude-code-as-a-plugin)
@@ -160,24 +160,24 @@ For the longer jobs the plugin adds three commands:
 
 ### Fourteen genres, each with its own rules
 
-Each genre has its own reference file, with measurements taken on texts of that genre. The agent always reads [`SKILL.md`](skills/italian-master/SKILL.md) and opens the other files only when it needs them, so the context stays light.
+Each genre has its own reference file, with measurements taken on texts of that genre. The agent always reads [`SKILL.md`](plugin/skills/italian-master/SKILL.md) and opens the other files only when it needs them, so the context stays light.
 
 | What you write | What it was measured on | Where it lives |
 | --- | --- | --- |
-| Emails, notices, letters to clients and suppliers | about fifty formal communications | [`corrispondenza-formale`](skills/italian-master/references/corrispondenza-formale.md), [`registri`](skills/italian-master/references/registri.md) |
-| Home pages, taglines, wordplay, About pages, service pages | ten company and institution websites, twelve agency websites | [`giochi-di-parole`](skills/italian-master/references/giochi-di-parole.md), [`siti`](skills/italian-master/references/siti.md), [`agenzie-digitali`](skills/italian-master/references/agenzie-digitali.md) |
-| Product pages | 1,138 pages from ten online shops | [`schede-prodotto`](skills/italian-master/references/schede-prodotto.md) |
-| Paid ads | 904 ads by 732 advertisers | [`annunci`](skills/italian-master/references/annunci.md) |
-| Newsletters | 136 issues of thirteen newsletters | [`newsletter`](skills/italian-master/references/newsletter.md) |
-| Articles, posts, guides, headlines | eighty-six articles from eight publications, sixty-one pages from thirteen sites | [`periodo`](skills/italian-master/references/periodo.md), [`connettivi`](skills/italian-master/references/connettivi.md), [`attacchi-e-chiusure`](skills/italian-master/references/attacchi-e-chiusure.md), [`titoli`](skills/italian-master/references/titoli.md), [`testi-per-la-ricerca`](skills/italian-master/references/testi-per-la-ricerca.md), [`descrivere-e-raccontare`](skills/italian-master/references/descrivere-e-raccontare.md) |
-| Explanations for non-experts and for children | twelve sites that explain or guide, lessons written for an eight-year-old, a science magazine for young readers | [`tono-accogliente`](skills/italian-master/references/tono-accogliente.md), [`scrivere-per-bambini`](skills/italian-master/references/scrivere-per-bambini.md) |
-| Interface copy | fifteen thousand strings from eight applications | [`microcopy`](skills/italian-master/references/microcopy.md) |
-| Fiction | twenty novels for dialogue and scene, twenty-two books for verb tenses, twenty-six short stories and four fairy-tale collections | [`narrativa`](skills/italian-master/references/narrativa.md), [`narrativa-fantastica`](skills/italian-master/references/narrativa-fantastica.md), [`tempi-verbali`](skills/italian-master/references/tempi-verbali.md), [`modelli`](skills/italian-master/references/modelli.md) |
-| Theses, essays, journal articles | forty-five articles from nine journals | [`scrittura-accademica`](skills/italian-master/references/scrittura-accademica.md) |
-| Translations into Italian | lists of calques, false friends and idioms | [`calchi`](skills/italian-master/references/calchi.md), [`modi-di-dire`](skills/italian-master/references/modi-di-dire.md) |
-| Revisions and proofreading | the Crusca and Treccani answers, and generated texts for comparison | [`ai-slop`](skills/italian-master/references/ai-slop.md), [`slop-asciutto`](skills/italian-master/references/slop-asciutto.md), [`impronte`](skills/italian-master/references/impronte.md), [`grammatica`](skills/italian-master/references/grammatica.md), [`punteggiatura-tipografia`](skills/italian-master/references/punteggiatura-tipografia.md), [`sintassi-stile`](skills/italian-master/references/sintassi-stile.md) |
-| Texts in your own voice and tone | the texts you give it to read | [`imparare-una-voce`](skills/italian-master/references/imparare-una-voce.md), [`tono-e-pubblico`](skills/italian-master/references/tono-e-pubblico.md) |
-| Texts that must persuade, and ideas to find | studies on the psychology of reading, persuasion and creativity, with the outcome of their replications | [`mente-del-lettore`](skills/italian-master/references/mente-del-lettore.md), [`persuasione`](skills/italian-master/references/persuasione.md), [`tecniche-creative`](skills/italian-master/references/tecniche-creative.md) |
+| Emails, notices, letters to clients and suppliers | about fifty formal communications | [`corrispondenza-formale`](plugin/skills/italian-master/references/corrispondenza-formale.md), [`registri`](plugin/skills/italian-master/references/registri.md) |
+| Home pages, taglines, wordplay, About pages, service pages | ten company and institution websites, twelve agency websites | [`giochi-di-parole`](plugin/skills/italian-master/references/giochi-di-parole.md), [`siti`](plugin/skills/italian-master/references/siti.md), [`agenzie-digitali`](plugin/skills/italian-master/references/agenzie-digitali.md) |
+| Product pages | 1,138 pages from ten online shops | [`schede-prodotto`](plugin/skills/italian-master/references/schede-prodotto.md) |
+| Paid ads | 904 ads by 732 advertisers | [`annunci`](plugin/skills/italian-master/references/annunci.md) |
+| Newsletters | 136 issues of thirteen newsletters | [`newsletter`](plugin/skills/italian-master/references/newsletter.md) |
+| Articles, posts, guides, headlines | eighty-six articles from eight publications, sixty-one pages from thirteen sites | [`periodo`](plugin/skills/italian-master/references/periodo.md), [`connettivi`](plugin/skills/italian-master/references/connettivi.md), [`attacchi-e-chiusure`](plugin/skills/italian-master/references/attacchi-e-chiusure.md), [`titoli`](plugin/skills/italian-master/references/titoli.md), [`testi-per-la-ricerca`](plugin/skills/italian-master/references/testi-per-la-ricerca.md), [`descrivere-e-raccontare`](plugin/skills/italian-master/references/descrivere-e-raccontare.md) |
+| Explanations for non-experts and for children | twelve sites that explain or guide, lessons written for an eight-year-old, a science magazine for young readers | [`tono-accogliente`](plugin/skills/italian-master/references/tono-accogliente.md), [`scrivere-per-bambini`](plugin/skills/italian-master/references/scrivere-per-bambini.md) |
+| Interface copy | fifteen thousand strings from eight applications | [`microcopy`](plugin/skills/italian-master/references/microcopy.md) |
+| Fiction | twenty novels for dialogue and scene, twenty-two books for verb tenses, twenty-six short stories and four fairy-tale collections | [`narrativa`](plugin/skills/italian-master/references/narrativa.md), [`narrativa-fantastica`](plugin/skills/italian-master/references/narrativa-fantastica.md), [`tempi-verbali`](plugin/skills/italian-master/references/tempi-verbali.md), [`modelli`](plugin/skills/italian-master/references/modelli.md) |
+| Theses, essays, journal articles | forty-five articles from nine journals | [`scrittura-accademica`](plugin/skills/italian-master/references/scrittura-accademica.md) |
+| Translations into Italian | lists of calques, false friends and idioms | [`calchi`](plugin/skills/italian-master/references/calchi.md), [`modi-di-dire`](plugin/skills/italian-master/references/modi-di-dire.md) |
+| Revisions and proofreading | the Crusca and Treccani answers, and generated texts for comparison | [`ai-slop`](plugin/skills/italian-master/references/ai-slop.md), [`slop-asciutto`](plugin/skills/italian-master/references/slop-asciutto.md), [`impronte`](plugin/skills/italian-master/references/impronte.md), [`grammatica`](plugin/skills/italian-master/references/grammatica.md), [`punteggiatura-tipografia`](plugin/skills/italian-master/references/punteggiatura-tipografia.md), [`sintassi-stile`](plugin/skills/italian-master/references/sintassi-stile.md) |
+| Texts in your own voice and tone | the texts you give it to read | [`imparare-una-voce`](plugin/skills/italian-master/references/imparare-una-voce.md), [`tono-e-pubblico`](plugin/skills/italian-master/references/tono-e-pubblico.md) |
+| Texts that must persuade, and ideas to find | studies on the psychology of reading, persuasion and creativity, with the outcome of their replications | [`mente-del-lettore`](plugin/skills/italian-master/references/mente-del-lettore.md), [`persuasione`](plugin/skills/italian-master/references/persuasione.md), [`tecniche-creative`](plugin/skills/italian-master/references/tecniche-creative.md) |
 
 ## Every way to install it
 
@@ -229,7 +229,7 @@ To install from a local copy of the repository, pass the folder path instead of 
 
 ```bash
 git clone https://github.com/micheledalsanto/italian-master.git
-cp -r italian-master/skills/italian-master ~/.claude/skills/
+cp -r italian-master/plugin/skills/italian-master ~/.claude/skills/
 ```
 
 For a single project, copy it to `.claude/skills/` inside that project.
@@ -247,14 +247,14 @@ Or by hand:
 
 ```bash
 git clone https://github.com/micheledalsanto/italian-master.git
-mkdir -p ~/.agents/skills && cp -r italian-master/skills/italian-master ~/.agents/skills/
+mkdir -p ~/.agents/skills && cp -r italian-master/plugin/skills/italian-master ~/.agents/skills/
 ```
 
 Then restart Codex. The skill triggers on its own when you ask for Italian text, and you can call it explicitly with `$italian-master` or from `/skills`. Other agents that follow the same format read `.agents/skills` too, and `--dir` installs to any other folder.
 
 ### Claude.ai and the desktop app
 
-1. Download the repository and zip the `skills/italian-master` folder (the zip must contain the `italian-master` folder with `SKILL.md` inside).
+1. Download the repository and zip the `plugin/skills/italian-master` folder (the zip must contain the `italian-master` folder with `SKILL.md` inside).
 2. In Claude, open the settings, go to the skills section and upload the zip.
 
 ## Tone and audience, your call
@@ -278,7 +278,7 @@ The command creates a template to fill in, in Italian, with the entries below. W
 | Testi di riferimento (reference texts) | The texts the skill should learn your voice from |
 | Tipi di testo (text types) | Exceptions, for example «newsletter: accogliente, tu» or «comunicazioni ai clienti: formale, voi» |
 
-What you ask for in a single request overrides the configuration, and a project file overrides the personal one. The file lives outside the skill folder, so updates do not touch it. If you installed the skill by hand or on Claude.ai, copy the template from [`assets/italian-master.md`](skills/italian-master/assets/italian-master.md), or paste your choices into the project instructions.
+What you ask for in a single request overrides the configuration, and a project file overrides the personal one. The file lives outside the skill folder, so updates do not touch it. If you installed the skill by hand or on Claude.ai, copy the template from [`assets/italian-master.md`](plugin/skills/italian-master/assets/italian-master.md), or paste your choices into the project instructions.
 
 ## The command-line checker
 
@@ -306,7 +306,7 @@ The script does not detect generated text and does not notice invented facts. It
 
 ## Sources and limits
 
-For the norm the skill follows the Accademia della Crusca and Treccani, and for style the Italian tradition of clear writing (Calvino, Eco, Serianni, Sabatini, Castellani Pollidori, Carrada). The measurements come from more than five million words that were read and counted: articles from eight Italian online publications, ten company and institution websites, twelve digital agency websites, thirteen newsletters, the product pages of ten online shops, nine hundred ads, the strings of eight applications, academic journal articles, fantastic fiction, texts for children, letters, essays, fairy tales, novels, memoirs, plays and other public-domain works. Much of the guidance on register and on presentation texts comes instead from a native speaker's corrections, gathered partly through blind comparisons between texts written with the skill and texts from the model without it. The guidance on how readers read, how to persuade and how to find ideas comes from studies in psychology and linguistics, chosen among those that held up when replicated. The full list is in [`fonti.md`](skills/italian-master/references/fonti.md).
+For the norm the skill follows the Accademia della Crusca and Treccani, and for style the Italian tradition of clear writing (Calvino, Eco, Serianni, Sabatini, Castellani Pollidori, Carrada). The measurements come from more than five million words that were read and counted: articles from eight Italian online publications, ten company and institution websites, twelve digital agency websites, thirteen newsletters, the product pages of ten online shops, nine hundred ads, the strings of eight applications, academic journal articles, fantastic fiction, texts for children, letters, essays, fairy tales, novels, memoirs, plays and other public-domain works. Much of the guidance on register and on presentation texts comes instead from a native speaker's corrections, gathered partly through blind comparisons between texts written with the skill and texts from the model without it. The guidance on how readers read, how to persuade and how to find ideas comes from studies in psychology and linguistics, chosen among those that held up when replicated. The full list is in [`fonti.md`](plugin/skills/italian-master/references/fonti.md).
 
 The skill contains no third-party text. Newspapers and websites are not named and none of their sentences is reproduced, because the examples were written for the skill, with invented facts. The only verbatim quotations are short passages from works published before 1930.
 
@@ -321,6 +321,6 @@ The skill also has a few limits, which are worth knowing before using it.
 
 Reports, corrections and new examples are welcome, and the guidelines are in [`CONTRIBUTING.md`](https://github.com/micheledalsanto/italian-master/blob/completo/CONTRIBUTING.md) (in Italian). If the skill is useful to you, a star on the repository helps other people find it.
 
-The current version is 1.20.0. Changes are listed in the [CHANGELOG](CHANGELOG.md) (in Italian).
+The current version is 1.21.0. Changes are listed in the [CHANGELOG](CHANGELOG.md) (in Italian).
 
 The license is [MIT](LICENSE). Italian master is created and maintained by [Michele Dal Santo](https://www.micheledalsanto.it).
