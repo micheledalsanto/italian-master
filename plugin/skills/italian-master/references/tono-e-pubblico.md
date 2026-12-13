@@ -21,7 +21,7 @@ Prima di scrivere cerca, in quest'ordine, un file `italian-master.md`:
 
 Le due cartelle valgono allo stesso modo: la prima è quella di Claude Code, la seconda quella di Codex e degli altri agenti. Se il file c'è in tutte e due, vale quello dell'agente con cui stai lavorando.
 
-Se ci sono tutti e due, per ogni voce vale quella del progetto, e quella personale copre le voci che il progetto lascia vuote. Il modello da compilare è in `assets/italian-master.md`, e si crea con `npx italian-master configura`.
+Se ci sono tutti e due, per ogni voce vale quella del progetto, e quella personale copre le voci che il progetto lascia vuote. Il modello da compilare è in `assets/italian-master.md`: si copia in una delle due cartelle e si compila, oppure, se la skill è installata come plugin, lo compila il comando `/italian-master:configura`.
 
 Il file ha sette parti: pubblico, tono, persona, lingua, testi di riferimento, tipi di testo, altre indicazioni. Una voce lasciata vuota, o con l'elenco delle alternative ancora tra parentesi, vale come non compilata.
 

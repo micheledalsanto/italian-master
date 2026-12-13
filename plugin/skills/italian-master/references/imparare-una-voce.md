@@ -57,14 +57,7 @@ Leggi cercando le scelte, cioè i punti in cui l'autore avrebbe potuto fare dive
 
 ## Misurare, quando si può
 
-Se i testi sono in file e si possono eseguire comandi, lo script della skill conta quello che a occhio si stima male: la persona di chi scrive e quella del lettore, la lunghezza media delle frasi e dei capoversi, la quota di frasi brevi e di periodi lunghi, la punteggiatura, i legami che l'autore usa di più e quelli che non usa mai, le parole che tornano.
-
-```bash
-python scripts/controlla.py --voce post1.md post2.md post3.md
-python scripts/controlla.py --voce post1.md post2.md post3.md --confronta bozza.md
-```
-
-Il secondo comando dice in quali misure la bozza si allontana dalla voce, e va lanciato prima di consegnare un testo scritto «con la voce di». Sotto le 1.500 parole di campione le misure sono indicative. Le cifre vanno nella scheda accanto a quello che si ricava leggendo, e non lo sostituiscono: dicono che l'autore scrive frasi di ventidue parole e non usa mai «inoltre», non perché una sua pagina si legge volentieri.
+Alcune cose a occhio si stimano male, e vanno contate sui testi: la persona di chi scrive e quella del lettore, la lunghezza media delle frasi e dei capoversi, la quota di frasi brevi e di periodi lunghi, la punteggiatura, i legami che l'autore usa di più e quelli che non usa mai, le parole che tornano. Le stesse misure, prese sulla bozza, dicono in che cosa si allontana dalla voce, e vanno prese prima di consegnare un testo scritto «con la voce di». Sotto le 1.500 parole di campione le misure sono indicative. Le cifre vanno nella scheda accanto a quello che si ricava leggendo, e non lo sostituiscono: dicono che l'autore scrive frasi di ventidue parole e non usa mai «inoltre», non perché una sua pagina si legge volentieri.
 
 ## La scheda di stile
 

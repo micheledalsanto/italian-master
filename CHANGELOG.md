@@ -2,6 +2,14 @@
 
 Le modifiche rilevanti di questa skill, versione per versione. Il formato segue [Keep a Changelog](https://keepachangelog.com/it/1.1.0/) e i numeri di versione seguono il [versionamento semantico](https://semver.org/lang/it/).
 
+## [1.21.2] - 2026-12-13
+
+### Corretto
+
+- **Nessuna istruzione scarica o lancia programmi.** `tono-e-pubblico.md` diceva di creare la configurazione con `npx italian-master configura`, un pacchetto che su npm non esiste e che quindi chiunque avrebbe potuto pubblicare. Ora il modello si copia e si compila a mano, oppure con il comando `/italian-master:configura`. La scansione di sicurezza della directory aveva bloccato la 1.21.1 per questo.
+- Nella versione per la directory i comandi `/rivedi` e `/voce` e il riferimento `imparare-una-voce.md` non chiedono più di lanciare `controlla.py`, che lì non c'è: le misure si prendono leggendo i testi. Una prova controlla che nella cartella `plugin/` non restino comandi da scaricare o da eseguire.
+- L'icona quadrata torna nella versione per la directory, in `plugin/.claude-plugin/icon.png`, come la directory chiede per la scheda del plugin.
+
 ## [1.21.1] - 2026-12-11
 
 ### Corretto
