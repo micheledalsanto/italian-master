@@ -2,6 +2,13 @@
 
 Le modifiche rilevanti di questa skill, versione per versione. Il formato segue [Keep a Changelog](https://keepachangelog.com/it/1.1.0/) e i numeri di versione seguono il [versionamento semantico](https://semver.org/lang/it/).
 
+## [1.22.0] - 2026-12-13
+
+### Modificato
+
+- **Le note danno del lei a chi ha dato del lei.** La regola diceva solo di dare del tu a chi aveva dato del tu, e nelle prove le note sotto il testo passavano al tu («ti conviene», «se me li mandi») anche con chi aveva scritto «mi scriva» o «potrebbe rivedere». Ora `SKILL.md` lo dice con un esempio, e il controllo prima di inviare lo verifica.
+- **Nelle revisioni non entrano dettagli nuovi, nemmeno segnalati.** Un dettaglio verosimile che né l'originale né la richiesta contengono, come «prima dell'alba» per un forno che consegna entro le sette, resta fuori dal testo rivisto: dirlo nelle note non lo rende un fatto.
+
 ## [1.21.2] - 2026-12-13
 
 ### Corretto
