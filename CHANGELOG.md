@@ -2,6 +2,13 @@
 
 Le modifiche rilevanti di questa skill, versione per versione. Il formato segue [Keep a Changelog](https://keepachangelog.com/it/1.1.0/) e i numeri di versione seguono il [versionamento semantico](https://semver.org/lang/it/).
 
+## [1.23.0] - 2026-12-13
+
+### Modificato
+
+- **Le note sono più corte.** `SKILL.md` diceva «poche righe», e nelle prove le note sotto una riscrittura arrivavano a due o tre capoversi, con la stessa richiesta di dati ripetuta. Ora indica tre o quattro frasi, e i dati mancanti si chiedono una volta sola, tutti insieme.
+- **Il lei verso l'utente tiene in ogni verbo.** Dopo la 1.22.0 le note davano del lei all'utente e poi scivolavano sul voi («se consegnate»), o alternavano «Lei» e «le». La regola ora lo dice con un esempio, e chiede la stessa forma del pronome in tutte le note.
+
 ## [1.22.1] - 2026-12-13
 
 ### Corretto
