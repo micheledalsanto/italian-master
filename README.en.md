@@ -74,20 +74,14 @@ The first text switches from the informal *tu* to the formal *Lei* in the same s
 
 ## Try it now
 
-If you have Node 18 or later, one command is enough, with no need to clone the repository:
-
-```bash
-npx github:micheledalsanto/italian-master#completo
-```
-
-The skill is copied to `~/.claude/skills/italian-master`, where Claude Code picks it up automatically. Add `--codex` for Codex, and run the same command again whenever a new version comes out. If you prefer the Claude Code plugin, type this inside a session:
+If you use Claude Code, type this inside a session:
 
 ```
 /plugin marketplace add micheledalsanto/italian-master
 /plugin install italian-master@italian-master
 ```
 
-The other routes, from skills.sh to Claude.ai, are described below in [Every way to install it](#every-way-to-install-it).
+The other routes, from Codex to Claude.ai, are described below in [Every way to install it](#every-way-to-install-it).
 
 ## Measured on real texts
 
@@ -181,32 +175,6 @@ Each genre has its own reference file, with measurements taken on texts of that 
 
 ## Every way to install it
 
-### With npx
-
-The quickest way, since there is no need to clone the repository. Requires Node 18 or later.
-
-```bash
-npx github:micheledalsanto/italian-master#completo
-```
-
-The command copies the skill to `~/.claude/skills/italian-master`, where Claude Code picks it up automatically, and running it again updates it. These are the options:
-
-```bash
-npx github:micheledalsanto/italian-master#completo --codex     # for Codex (~/.agents/skills)
-npx github:micheledalsanto/italian-master#completo --tutti     # for both Claude Code and Codex
-npx github:micheledalsanto/italian-master#completo --project   # current project only (.claude/skills, or .agents/skills with --codex)
-npx github:micheledalsanto/italian-master#completo rimuovi     # uninstall
-npx github:micheledalsanto/italian-master#completo --help      # all options (in Italian)
-```
-
-### With skills.sh
-
-If you use the `skills` CLI from [skills.sh](https://skills.sh), which installs skills from GitHub for Claude Code, Codex, Cursor and other agents:
-
-```bash
-npx skills add micheledalsanto/italian-master
-```
-
 ### Claude Code, as a plugin
 
 Inside a Claude Code session:
@@ -236,38 +204,25 @@ For a single project, copy it to `.claude/skills/` inside that project.
 
 ### Codex and other agents
 
-Codex looks for skills in the `.agents/skills` folder, both in the project and in the home directory. With npx:
-
-```bash
-npx github:micheledalsanto/italian-master#completo --codex             # ~/.agents/skills/italian-master
-npx github:micheledalsanto/italian-master#completo --codex --project   # ./.agents/skills/italian-master
-```
-
-Or by hand:
+Codex looks for skills in the `.agents/skills` folder, both in the project and in the home directory. Copy the skill folder there:
 
 ```bash
 git clone https://github.com/micheledalsanto/italian-master.git
 mkdir -p ~/.agents/skills && cp -r italian-master/plugin/skills/italian-master ~/.agents/skills/
 ```
 
-Then restart Codex. The skill triggers on its own when you ask for Italian text, and you can call it explicitly with `$italian-master` or from `/skills`. Other agents that follow the same format read `.agents/skills` too, and `--dir` installs to any other folder.
+Then restart Codex. The skill triggers on its own when you ask for Italian text, and you can call it explicitly with `$italian-master` or from `/skills`. Other agents that follow the same format read `.agents/skills` too.
 
 ### Claude.ai and the desktop app
 
 1. Download the repository and zip the `plugin/skills/italian-master` folder (the zip must contain the `italian-master` folder with `SKILL.md` inside).
 2. In Claude, open the settings, go to the skills section and upload the zip.
 
+The [`completo`](https://github.com/micheledalsanto/italian-master/tree/completo) branch of the repository also has the npx installer and the instructions for skills.sh.
+
 ## Tone and audience, your call
 
-You decide once who you write for and in what tone, in a configuration file that the skill reads before writing.
-
-```bash
-npx github:micheledalsanto/italian-master#completo configura            # for all your projects (~/.claude/italian-master.md)
-npx github:micheledalsanto/italian-master#completo configura --project  # current project only (.claude/italian-master.md)
-npx github:micheledalsanto/italian-master#completo configura --codex    # for Codex (~/.agents/italian-master.md)
-```
-
-The command creates a template to fill in, in Italian, with the entries below. Whatever you leave empty, the skill works out from the request.
+You decide once who you write for and in what tone, in a configuration file that the skill reads before writing. If you installed it as a plugin, type `/italian-master:configura` in Claude Code: the command asks a few questions and writes the file, to `.claude/italian-master.md` in the project or to your home folder. Otherwise copy the template from [`assets/italian-master.md`](plugin/skills/italian-master/assets/italian-master.md) to one of those two places and fill it in. The template is in Italian, with the entries below, and whatever you leave empty the skill works out from the request.
 
 | Entry | What goes in it |
 | --- | --- |
@@ -278,31 +233,11 @@ The command creates a template to fill in, in Italian, with the entries below. W
 | Testi di riferimento (reference texts) | The texts the skill should learn your voice from |
 | Tipi di testo (text types) | Exceptions, for example «newsletter: accogliente, tu» or «comunicazioni ai clienti: formale, voi» |
 
-What you ask for in a single request overrides the configuration, and a project file overrides the personal one. The file lives outside the skill folder, so updates do not touch it. If you installed the skill by hand or on Claude.ai, copy the template from [`assets/italian-master.md`](plugin/skills/italian-master/assets/italian-master.md), or paste your choices into the project instructions.
+What you ask for in a single request overrides the configuration, and a project file overrides the personal one. The file lives outside the skill folder, so updates do not touch it. On Claude.ai you can paste your choices into the project instructions.
 
 ## The command-line checker
 
-The checker, the npx installer, the benchmark and the tests live in the [`completo`](https://github.com/micheledalsanto/italian-master/tree/completo) branch. The `main` branch holds only the skill, because Anthropic's plugin directory does not accept scripts. To use the checker, clone that branch:
-
-```bash
-git clone -b completo https://github.com/micheledalsanto/italian-master.git
-```
-
-`controlla.py` looks for the most common stock phrases, errors and typographic tells in a text, and measures its pace (words per sentence, short sentences, long periods, commas, colons) against Italian newspapers and magazines. It also computes the Gulpease readability index. It uses only the standard library and needs Python 3.8 or later. Its output is in Italian.
-
-```bash
-python skills/italian-master/scripts/controlla.py bozza.md
-```
-
-The options include `--json` for structured output, `--strict` to exit with code 1 when there are findings (useful in a pipeline) and `--bambini` for texts written for children, where short sentences are right and readability is what counts.
-
-The same script can also measure an author's voice. Given three or more texts by the same person, it prints a sheet with the writer's and the reader's grammatical person, the pace of sentences and paragraphs, punctuation, the connectives the author prefers and the ones they never use, and recurring words. With `--confronta` it shows where a draft departs from that voice.
-
-```bash
-python skills/italian-master/scripts/controlla.py --voce post1.md post2.md post3.md --confronta bozza.md
-```
-
-The script does not detect generated text and does not notice invented facts. It flags weak writing habits, whoever has them, and even a text with no findings can be mediocre.
+`controlla.py` looks for the most common stock phrases, errors and typographic tells in a text, measures its pace against Italian newspapers and magazines, and can draw up a sheet of an author's voice from their texts. The checker, the benchmark and the tests live in the [`completo`](https://github.com/micheledalsanto/italian-master/tree/completo) branch of the repository, together with the instructions to use them: the `main` branch holds only the skill, because Anthropic's plugin directory does not accept scripts.
 
 ## Sources and limits
 

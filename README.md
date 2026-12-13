@@ -74,20 +74,14 @@ Il primo testo passa dal tu al lei nella stessa frase e non contiene nemmeno uno
 
 ## Provala subito
 
-Se hai Node 18 o successivo, basta un comando, e non serve clonare la repo:
-
-```bash
-npx github:micheledalsanto/italian-master#completo
-```
-
-La skill viene copiata in `~/.claude/skills/italian-master`, dove Claude Code la trova da solo. Per Codex aggiungi `--codex`, e quando esce una versione nuova ti basta rilanciare lo stesso comando. Se preferisci il plugin di Claude Code, dentro una sessione scrivi:
+Se usi Claude Code, dentro una sessione scrivi:
 
 ```
 /plugin marketplace add micheledalsanto/italian-master
 /plugin install italian-master@italian-master
 ```
 
-Le altre strade, da skills.sh a Claude.ai, sono descritte più sotto, in [Tutti i modi per installarla](#tutti-i-modi-per-installarla).
+Le altre strade, da Codex a Claude.ai, sono descritte più sotto, in [Tutti i modi per installarla](#tutti-i-modi-per-installarla).
 
 ## Misurata su testi veri
 
@@ -182,32 +176,6 @@ Ogni genere ha un file di riferimento, con le misure prese sui testi di quel gen
 
 ## Tutti i modi per installarla
 
-### Con npx
-
-È il modo più rapido, perché non richiede di clonare la repo. Serve Node 18 o successivo.
-
-```bash
-npx github:micheledalsanto/italian-master#completo
-```
-
-Il comando copia la skill in `~/.claude/skills/italian-master`, dove Claude Code la trova da solo, e se lo rilanci la aggiorna. Le opzioni sono queste:
-
-```bash
-npx github:micheledalsanto/italian-master#completo --codex     # per Codex (~/.agents/skills)
-npx github:micheledalsanto/italian-master#completo --tutti     # per Claude Code e per Codex
-npx github:micheledalsanto/italian-master#completo --project   # solo nel progetto corrente (.claude/skills, o .agents/skills con --codex)
-npx github:micheledalsanto/italian-master#completo rimuovi     # la disinstalla
-npx github:micheledalsanto/italian-master#completo --help      # tutte le opzioni
-```
-
-### Con skills.sh
-
-Se usi il comando `skills` di [skills.sh](https://skills.sh), che installa le skill da GitHub per Claude Code, Codex, Cursor e altri agenti, ti basta scrivere:
-
-```bash
-npx skills add micheledalsanto/italian-master
-```
-
 ### Claude Code, come plugin
 
 Dentro una sessione di Claude Code:
@@ -246,38 +214,25 @@ Se ti serve solo in un progetto, copiala in `.claude/skills/` dentro quel proget
 
 ### Codex e altri agenti
 
-Codex cerca le skill nella cartella `.agents/skills`, sia nel progetto sia nella home. Con npx:
-
-```bash
-npx github:micheledalsanto/italian-master#completo --codex             # ~/.agents/skills/italian-master
-npx github:micheledalsanto/italian-master#completo --codex --project   # ./.agents/skills/italian-master
-```
-
-Oppure a mano:
+Codex cerca le skill nella cartella `.agents/skills`, sia nel progetto sia nella home. Copia lì la cartella della skill:
 
 ```bash
 git clone https://github.com/micheledalsanto/italian-master.git
 mkdir -p ~/.agents/skills && cp -r italian-master/plugin/skills/italian-master ~/.agents/skills/
 ```
 
-Poi riavvia Codex. La skill si attiva da sola quando chiedi un testo in italiano, e puoi richiamarla in modo esplicito con `$italian-master` oppure da `/skills`. La cartella `.agents/skills` è letta anche dagli altri agenti che seguono lo stesso formato, e se te ne serve una diversa c'è l'opzione `--dir`.
+Poi riavvia Codex. La skill si attiva da sola quando chiedi un testo in italiano, e puoi richiamarla in modo esplicito con `$italian-master` oppure da `/skills`. La cartella `.agents/skills` è letta anche dagli altri agenti che seguono lo stesso formato.
 
 ### Claude.ai e app desktop
 
 1. Scarica la repo e crea uno zip della cartella `plugin/skills/italian-master` (lo zip deve contenere la cartella `italian-master` con dentro `SKILL.md`).
 2. In Claude apri le impostazioni, vai alla sezione delle skill e carica lo zip.
 
+Nel ramo [`completo`](https://github.com/micheledalsanto/italian-master/tree/completo) della repo trovi anche l'installatore per npx e le istruzioni per skills.sh.
+
 ## Tono e pubblico, decisi da te
 
-Per chi scrivi e con quale tono lo decidi tu, una volta sola, in un file di configurazione che la skill legge prima di scrivere.
-
-```bash
-npx github:micheledalsanto/italian-master#completo configura            # per tutti i tuoi progetti (~/.claude/italian-master.md)
-npx github:micheledalsanto/italian-master#completo configura --project  # solo per il progetto corrente (.claude/italian-master.md)
-npx github:micheledalsanto/italian-master#completo configura --codex    # per Codex (~/.agents/italian-master.md)
-```
-
-Il comando crea un modello da compilare con le voci che seguono. Quelle che lasci vuote, la skill le ricava dal contesto della richiesta.
+Per chi scrivi e con quale tono lo decidi tu, una volta sola, in un file di configurazione che la skill legge prima di scrivere. Se l'hai installata come plugin, in Claude Code scrivi `/italian-master:configura`: il comando ti fa qualche domanda e scrive il file, in `.claude/italian-master.md` nel progetto oppure nella tua cartella personale. Altrimenti copia il modello da [`assets/italian-master.md`](plugin/skills/italian-master/assets/italian-master.md) in una delle due cartelle e compilalo. Le voci sono queste, e quelle che lasci vuote la skill le ricava dal contesto della richiesta.
 
 | Voce | Che cosa ci scrivi |
 | --- | --- |
@@ -288,52 +243,11 @@ Il comando crea un modello da compilare con le voci che seguono. Quelle che lasc
 | Testi di riferimento | I testi da cui la skill deve imparare la tua voce |
 | Tipi di testo | Le eccezioni, per esempio «newsletter: accogliente, tu» oppure «comunicazioni ai clienti: formale, voi» |
 
-Quello che chiedi in una singola richiesta prevale sulla configurazione, e se esistono sia il file del progetto sia quello personale vale il primo. Il file sta fuori dalla cartella della skill, per cui gli aggiornamenti non lo toccano. Se hai installato la skill a mano o su Claude.ai, copia il modello da [`assets/italian-master.md`](plugin/skills/italian-master/assets/italian-master.md), oppure incolla le tue scelte nelle istruzioni del progetto.
+Quello che chiedi in una singola richiesta prevale sulla configurazione, e se esistono sia il file del progetto sia quello personale vale il primo. Il file sta fuori dalla cartella della skill, per cui gli aggiornamenti non lo toccano. Su Claude.ai puoi incollare le tue scelte nelle istruzioni del progetto.
 
 ## Il correttore da riga di comando
 
-Il correttore, l'installatore per npx, il benchmark e i test stanno nel ramo [`completo`](https://github.com/micheledalsanto/italian-master/tree/completo) della repo. Il ramo `main` contiene solo la skill, perché la directory dei plugin di Anthropic non accetta script. Per usare il correttore si clona quel ramo:
-
-```bash
-git clone -b completo https://github.com/micheledalsanto/italian-master.git
-```
-
-`controlla.py` cerca in un testo le formule fatte, gli errori e i segnali tipografici più comuni, e ne misura il ritmo (parole per frase, frasi brevi, periodi lunghi, virgole, due punti) confrontandolo con quello di giornali e riviste. Calcola anche l'indice di leggibilità Gulpease. Usa solo la libreria standard e richiede Python 3.8 o successivo.
-
-```bash
-python skills/italian-master/scripts/controlla.py bozza.md
-```
-
-```
-== bozza.md ==
-63 parole, 5 frasi
-
-Falso contrasto (1)
-  riga   5  …r tornare più carico che mai. Non si tratta solo di una chiusura: è un'occasio…
-            → scrivi la parte affermativa
-
-Calchi dall'inglese (1)
-  riga   5  speriamo che questa email ti trovi bene! In un periodo dell'anno in c…
-            → togli
-
-Tipografia (2)
-  riga   5  …i prenderà una meritata pausa — per tornare più carico che ma…
-            → lineetta lunga all'inglese: prova virgole, due punti o parentesi; se resta, « – » con gli spazi
-  riga   1  Aggiornamento Importante Sulla Nostra Chiusura Estiva
-            → maiuscole a ogni parola: in italiano solo la prima e i nomi propri
-
-4 segnalazioni (63 ogni mille parole). Sono indizi: decide chi scrive.
-```
-
-Tra le opzioni ci sono `--json` per avere un'uscita strutturata, `--strict` per uscire con codice 1 quando ci sono segnalazioni (utile in una pipeline) e `--bambini` per i testi destinati ai bambini, nei quali le frasi corte sono giuste e conta la leggibilità.
-
-Lo stesso script sa anche misurare la voce di un autore. Se gli dai tre o più testi della stessa persona, stampa una scheda con la persona di chi scrive e quella del lettore, la lunghezza delle frasi e dei capoversi, la punteggiatura, i connettivi preferiti e quelli che non usa mai, le parole che tornano. Con `--confronta` indica in quali misure una bozza si allontana da quella voce.
-
-```bash
-python skills/italian-master/scripts/controlla.py --voce post1.md post2.md post3.md --confronta bozza.md
-```
-
-Lo script non riconosce i testi generati e non si accorge dei fatti inventati. Segnala le abitudini di scrittura deboli, chiunque le abbia, e anche un testo senza segnalazioni può essere mediocre.
+`controlla.py` cerca in un testo le formule fatte, gli errori e i segnali tipografici più comuni, ne misura il ritmo confrontandolo con quello di giornali e riviste e sa ricavare la scheda della voce di un autore dai suoi testi. Il correttore, il benchmark e i test stanno nel ramo [`completo`](https://github.com/micheledalsanto/italian-master/tree/completo) della repo, con le istruzioni per usarli: il ramo `main` contiene solo la skill, perché la directory dei plugin di Anthropic non accetta script.
 
 ## Fonti e limiti
 
