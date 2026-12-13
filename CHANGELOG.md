@@ -2,6 +2,12 @@
 
 Le modifiche rilevanti di questa skill, versione per versione. Il formato segue [Keep a Changelog](https://keepachangelog.com/it/1.1.0/) e i numeri di versione seguono il [versionamento semantico](https://semver.org/lang/it/).
 
+## [1.23.3] - 2026-12-13
+
+### Corretto
+
+- **La versione per la directory ha meno testo.** La directory ha rifiutato la 1.23.2 perché il testo da controllare era troppo: 506.068 byte, sopra un limite che a quanto pare è di 500.000 byte e non di 500 KiB. La versione per la directory non contiene più `giochi-di-parole.md`, `narrativa-fantastica.md` e `scrittura-accademica.md`, e `SKILL.md` lì lo dice; il ramo `completo` resta intero. Ora sono 477.121 byte, e la prova sulla build si ferma oltre i 480.000.
+
 ## [1.23.2] - 2026-12-13
 
 ### Corretto

@@ -3,8 +3,8 @@
 Uso: python pubblicazione/costruisci.py <cartella di uscita>
 
 La directory accetta da chi non è un'organizzazione verificata solo testo, JSON e YAML,
-niente immagini o font, nemmeno l'icona, e al massimo 500 KiB di testo nella cartella
-del plugin. Non accetta istruzioni che eseguono programmi assenti dal plugin o scaricati al
+niente immagini o font, nemmeno l'icona, e al massimo 500.000 byte di testo nella cartella
+del plugin (la build si ferma a 480.000, per avere margine). Non accetta istruzioni che eseguono programmi assenti dal plugin o scaricati al
 momento. Per questo main ha alla radice README, CHANGELOG, licenza e banner, e il plugin in
 plugin/, senza script, senza fonti.md e senza le parti di SKILL.md, dei comandi e dei
 riferimenti che chiedono di eseguire controlla.py.
@@ -20,7 +20,8 @@ import sys
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
-LIMITE = 500 * 1024
+# La directory rifiuta «troppo testo» già a 506.068 byte: il limite è 500.000 byte, e si tiene margine.
+LIMITE = 480_000
 IMMAGINI = {".png", ".jpg", ".jpeg", ".gif", ".webp"}
 
 SKILL_SOSTITUZIONI = [
@@ -33,7 +34,20 @@ SKILL_SOSTITUZIONI = [
         "In questa versione della skill lo script `controlla.py` non c'è. Dove i riferimenti lo nominano, le misure che descrivono si stimano rileggendo il testo, e i fatti inventati si cercano rileggendolo con la richiesta dell'utente accanto.",
     ),
     ("| `references/fonti.md` | Per sapere da dove vengono queste indicazioni |\n", ""),
+    (
+        "In questa versione della skill lo script `controlla.py` non c'è.",
+        "In questa versione della skill mancano `giochi-di-parole.md`, `narrativa-fantastica.md` e `scrittura-accademica.md`: dove gli altri riferimenti li nominano, valgono le indicazioni di questa pagina. Lo script `controlla.py` non c'è.",
+    ),
+    (" `references/narrativa-fantastica.md` per fantasy, fiaba e fantastico quotidiano,", ""),
+    (" Vedi `references/scrittura-accademica.md`.", ""),
+    (" Vedi `references/giochi-di-parole.md`.", ""),
+    ("| `references/giochi-di-parole.md` | Per un claim, un titolo di campagna o un nome con un gioco di parole: storpiatura e doppio senso, come si cercano, come si scelgono, come si consegnano |\n", ""),
+    ("| `references/narrativa-fantastica.md` | Per un racconto, una scena o un attacco di genere fantastico: fantasy, fiaba, fantastico di paese o urbano |\n", ""),
+    ("| `references/scrittura-accademica.md` | Per una tesi, un saggio, un articolo di rivista, un riassunto per un convegno: persona, introduzione, citazioni, norme editoriali |\n", ""),
 ]
+
+# Riferimenti che non vanno nella versione per la directory, per stare sotto il limite di testo.
+ESCLUSI = {"fonti.md", "giochi-di-parole.md", "narrativa-fantastica.md", "scrittura-accademica.md"}
 
 REFERENCE_SOSTITUZIONI = {
     "imparare-una-voce.md": [
@@ -109,7 +123,7 @@ def costruisci_plugin(src, plugin):
         for f in sorted((skill_src / cartella).iterdir()):
             copia(f, skill_out / cartella / f.name)
     for f in sorted((skill_src / "references").glob("*.md")):
-        if f.name == "fonti.md":
+        if f.name in ESCLUSI:
             continue
         testo = f.read_text(encoding="utf-8")
         if f.name in REFERENCE_SOSTITUZIONI:

@@ -38,7 +38,7 @@ class Pubblicazione(unittest.TestCase):
     def test_skill_senza_controlla_da_eseguire(self):
         skill = (self.plugin / "skills" / "italian-master" / "SKILL.md").read_text(encoding="utf-8")
         self.assertNotIn("python scripts/controlla.py", skill)
-        self.assertIn("lo script `controlla.py` non c'è", skill)
+        self.assertIn("script `controlla.py` non c'è", skill)
 
     def test_solo_file_ammessi(self):
         ammesse = {".md", ".json", ".yaml", ".yml"}  # niente immagini né font: la revisione automatica della directory li rifiuta
