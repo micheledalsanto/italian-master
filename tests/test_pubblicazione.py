@@ -41,10 +41,29 @@ class Pubblicazione(unittest.TestCase):
         self.assertIn("lo script `controlla.py` non c'è", skill)
 
     def test_solo_file_ammessi(self):
-        ammesse = {".md", ".json", ".yaml", ".yml"}  # niente immagini: la directory rifiuta quelle che il plugin non usa
+        ammesse = {".md", ".json", ".yaml", ".yml"}  # l'unica immagine è l'icona chiesta dalla directory
         estranei = [f.relative_to(self.plugin).as_posix() for f in self.plugin.rglob("*")
                     if f.is_file() and f.suffix.lower() not in ammesse]
-        self.assertEqual(estranei, [])
+        self.assertEqual(estranei, [".claude-plugin/icon.png"])
+
+    def test_icona_quadrata(self):
+        import struct
+        icona = (self.plugin / ".claude-plugin" / "icon.png").read_bytes()
+        self.assertEqual(icona[:8], b"\x89PNG\r\n\x1a\n")
+        larghezza, altezza = struct.unpack(">II", icona[16:24])
+        self.assertEqual(larghezza, altezza)
+        self.assertTrue(512 <= larghezza <= 2048)
+        self.assertLess(len(icona), 2 * 1024 * 1024)
+
+    def test_niente_da_scaricare_o_eseguire(self):
+        """La directory blocca le istruzioni che scaricano o lanciano programmi."""
+        vietati = ["npx ", "npm ", "pip ", "curl ", "wget ", "git clone", "controlla.py\"", "python scripts/", "python \""]
+        trovati = []
+        for f in self.plugin.rglob("*"):
+            if f.is_file() and f.suffix.lower() != ".png":
+                testo = f.read_text(encoding="utf-8")
+                trovati += [f"{f.relative_to(self.plugin).as_posix()}: {v}" for v in vietati if v in testo]
+        self.assertEqual(trovati, [])
 
 
 if __name__ == "__main__":

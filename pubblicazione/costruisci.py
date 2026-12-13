@@ -3,9 +3,11 @@
 Uso: python pubblicazione/costruisci.py <cartella di uscita>
 
 La directory accetta da chi non è un'organizzazione verificata solo testo, JSON e YAML,
-niente immagini o font che il plugin non usa, e al massimo 500 KiB di testo nella cartella del plugin. Per questo main ha alla
-radice README, CHANGELOG, licenza e banner, e il plugin in plugin/, senza script, senza
-fonti.md e senza le parti di SKILL.md che chiedono di eseguire controlla.py.
+più l'icona quadrata in .claude-plugin/icon.png, e al massimo 500 KiB di testo nella cartella
+del plugin. Non accetta istruzioni che eseguono programmi assenti dal plugin o scaricati al
+momento. Per questo main ha alla radice README, CHANGELOG, licenza e banner, e il plugin in
+plugin/, senza script, senza fonti.md e senza le parti di SKILL.md, dei comandi e dei
+riferimenti che chiedono di eseguire controlla.py.
 
 I README vengono dal ramo main (git show main:README.md), con i percorsi spostati in plugin/.
 Alla fine lo script stampa i byte di testo del plugin e si ferma se superano il limite.
@@ -36,6 +38,27 @@ SKILL_SOSTITUZIONI = [
 REFERENCE_SOSTITUZIONI = {
     "imparare-una-voce.md": [
         (" Per orientarsi tra i modelli, l'elenco ragionato è in `fonti.md`.", ""),
+        (
+            "Se i testi sono in file e si possono eseguire comandi, lo script della skill conta quello che a occhio si stima male: la persona di chi scrive e quella del lettore, la lunghezza media delle frasi e dei capoversi, la quota di frasi brevi e di periodi lunghi, la punteggiatura, i legami che l'autore usa di più e quelli che non usa mai, le parole che tornano.\n\n```bash\npython scripts/controlla.py --voce post1.md post2.md post3.md\npython scripts/controlla.py --voce post1.md post2.md post3.md --confronta bozza.md\n```\n\nIl secondo comando dice in quali misure la bozza si allontana dalla voce, e va lanciato prima di consegnare un testo scritto «con la voce di». Sotto",
+            "Alcune cose a occhio si stimano male, e vanno contate sui testi: la persona di chi scrive e quella del lettore, la lunghezza media delle frasi e dei capoversi, la quota di frasi brevi e di periodi lunghi, la punteggiatura, i legami che l'autore usa di più e quelli che non usa mai, le parole che tornano. Le stesse misure, prese sulla bozza, dicono in che cosa si allontana dalla voce, e vanno prese prima di consegnare un testo scritto «con la voce di». Sotto",
+        ),
+    ],
+}
+
+# I comandi del plugin non chiedono di lanciare controlla.py, che nella directory non c'è.
+COMANDI_SOSTITUZIONI = {
+    "rivedi.md": [
+        (
+            "2. Se puoi eseguire comandi, lancia `python \"${CLAUDE_PLUGIN_ROOT}/skills/italian-master/scripts/controlla.py\"` sul testo e tieni conto delle segnalazioni, che sono indizi e non verdetti.\n3. ",
+            "2. ",
+        ),
+        ("\n4. Consegna", "\n3. Consegna"),
+    ],
+    "voce.md": [
+        (
+            "2. Se puoi eseguire comandi, misura la voce con `python \"${CLAUDE_PLUGIN_ROOT}/skills/italian-master/scripts/controlla.py\" --voce` seguito dai file. Se l'utente ha indicato anche una bozza, aggiungi `--confronta` e il file della bozza.",
+            "2. Conta sui testi le misure che il riferimento elenca: persona, lunghezza delle frasi e dei capoversi, punteggiatura, legami e parole che tornano. Se l'utente ha indicato anche una bozza, prendi le stesse misure anche su quella.",
+        ),
     ],
 }
 
@@ -73,8 +96,12 @@ def copia(da, a):
 def costruisci_plugin(src, plugin):
     """Scrive in plugin/ la cartella che la directory analizza."""
     copia(src / ".claude-plugin" / "plugin.json", plugin / ".claude-plugin" / "plugin.json")
+    copia(src / ".claude-plugin" / "icon.png", plugin / ".claude-plugin" / "icon.png")
     for comando in sorted((src / "commands").glob("*.md")):
-        copia(comando, plugin / "commands" / comando.name)
+        testo = comando.read_text(encoding="utf-8")
+        if comando.name in COMANDI_SOSTITUZIONI:
+            testo = sostituisci(testo, COMANDI_SOSTITUZIONI[comando.name], comando.name)
+        scrivi(plugin / "commands" / comando.name, testo)
     skill_src = src / "skills" / "italian-master"
     skill_out = plugin / "skills" / "italian-master"
     skill = sostituisci((skill_src / "SKILL.md").read_text(encoding="utf-8"), SKILL_SOSTITUZIONI, "SKILL.md")
