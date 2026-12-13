@@ -141,12 +141,29 @@ def readme_da_main(nome):
     return testo
 
 
+CHANGELOG_DA = "## [1.20.4]"
+CHANGELOG_RINVIO = (
+    "## Versioni precedenti\n\n"
+    "Le versioni fino alla 1.20.4 sono nel CHANGELOG del ramo "
+    "[`completo`](https://github.com/micheledalsanto/italian-master/blob/completo/CHANGELOG.md).\n"
+)
+
+
+def changelog_breve():
+    """Il CHANGELOG di main: le versioni recenti, senza i comandi di installazione di quelle vecchie."""
+    testo = (REPO / "CHANGELOG.md").read_text(encoding="utf-8")
+    if testo.count(CHANGELOG_DA) != 1:
+        sys.exit(f"CHANGELOG.md: manca {CHANGELOG_DA}")
+    return testo[: testo.index(CHANGELOG_DA)] + CHANGELOG_RINVIO
+
+
 def costruisci(out):
     if out.exists():
         shutil.rmtree(out)
     for nome in ["README.md", "README.en.md"]:
         scrivi(out / nome, readme_da_main(nome))
-    for nome in ["CHANGELOG.md", "LICENSE", ".gitignore"]:
+    scrivi(out / "CHANGELOG.md", changelog_breve())
+    for nome in ["LICENSE", ".gitignore"]:
         copia(REPO / nome, out / nome)
     copia(REPO / ".github" / "banner.png", out / ".github" / "banner.png")
     mercato = json.loads((REPO / ".claude-plugin" / "marketplace.json").read_text(encoding="utf-8"))

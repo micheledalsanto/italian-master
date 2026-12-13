@@ -2,6 +2,13 @@
 
 Le modifiche rilevanti di questa skill, versione per versione. Il formato segue [Keep a Changelog](https://keepachangelog.com/it/1.1.0/) e i numeri di versione seguono il [versionamento semantico](https://semver.org/lang/it/).
 
+## [1.23.2] - 2026-12-13
+
+### Corretto
+
+- **Nel README di `main` nessun passo di installazione scarica ed esegue codice.** La directory dei plugin ha bloccato la 1.23.1 perché il README proponeva l'installatore che scarica il ramo `completo` senza fissarne versione e checksum. Ora il README di `main` installa la skill come plugin, o copiandone la cartella, e crea la configurazione con `/italian-master:configura`; l'installatore, skills.sh e il correttore sono descritti solo nel ramo `completo`. Una prova controlla che i README costruiti per `main` non contengano comandi che scaricano o eseguono codice.
+- Il CHANGELOG di `main` riporta solo le versioni dalla 1.21.0 in poi, che non citano comandi di installazione, e rimanda per le precedenti a quello del ramo `completo`.
+
 ## [1.23.1] - 2026-12-13
 
 ### Corretto
@@ -32,7 +39,7 @@ Le modifiche rilevanti di questa skill, versione per versione. Il formato segue 
 
 ### Corretto
 
-- **Nessuna istruzione scarica o lancia programmi.** `tono-e-pubblico.md` diceva di creare la configurazione con `npx italian-master configura`, un pacchetto che su npm non esiste e che quindi chiunque avrebbe potuto pubblicare. Ora il modello si copia e si compila a mano, oppure con il comando `/italian-master:configura`. La scansione di sicurezza della directory aveva bloccato la 1.21.1 per questo.
+- **Nessuna istruzione scarica o lancia programmi.** `tono-e-pubblico.md` diceva di creare la configurazione con un pacchetto npm che non esiste e che quindi chiunque avrebbe potuto pubblicare. Ora il modello si copia e si compila a mano, oppure con il comando `/italian-master:configura`. La scansione di sicurezza della directory aveva bloccato la 1.21.1 per questo.
 - Nella versione per la directory i comandi `/rivedi` e `/voce` e il riferimento `imparare-una-voce.md` non chiedono più di lanciare `controlla.py`, che lì non c'è: le misure si prendono leggendo i testi. Una prova controlla che nella cartella `plugin/` non restino comandi da scaricare o da eseguire.
 - L'icona quadrata torna nella versione per la directory, in `plugin/.claude-plugin/icon.png`, come la directory chiede per la scheda del plugin.
 

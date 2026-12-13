@@ -57,5 +57,23 @@ class Pubblicazione(unittest.TestCase):
         self.assertEqual(trovati, [])
 
 
+    def test_readme_di_main_senza_comandi_da_scaricare(self):
+        """La directory blocca i passi di installazione che scaricano codice non fissato."""
+        import re
+        for nome in ["README.md", "README.en.md"]:
+            testo = costruisci.readme_da_main(nome)
+            blocchi = "\n".join(re.findall(r"```[a-z]*\n(.*?)```", testo, re.S))
+            for vietato in ["npx ", "npm ", "pip ", "curl ", "wget ", "python "]:
+                self.assertNotIn(vietato, blocchi, f"{nome}: {vietato.strip()} in un blocco di comandi")
+
+
+    def test_changelog_di_main_senza_comandi(self):
+        testo = costruisci.changelog_breve()
+        self.assertIn("## [1.21.0]", testo)
+        self.assertNotIn("## [1.20.4]", testo)
+        for vietato in ["npx", "`npm ", "`pip ", "`curl ", "`python "]:
+            self.assertNotIn(vietato, testo)
+
+
 if __name__ == "__main__":
     unittest.main()
