@@ -3,7 +3,7 @@
 Uso: python pubblicazione/costruisci.py <cartella di uscita>
 
 La directory accetta da chi non è un'organizzazione verificata solo testo, JSON e YAML,
-più l'icona quadrata in .claude-plugin/icon.png, e al massimo 500 KiB di testo nella cartella
+niente immagini o font, nemmeno l'icona, e al massimo 500 KiB di testo nella cartella
 del plugin. Non accetta istruzioni che eseguono programmi assenti dal plugin o scaricati al
 momento. Per questo main ha alla radice README, CHANGELOG, licenza e banner, e il plugin in
 plugin/, senza script, senza fonti.md e senza le parti di SKILL.md, dei comandi e dei
@@ -96,7 +96,6 @@ def copia(da, a):
 def costruisci_plugin(src, plugin):
     """Scrive in plugin/ la cartella che la directory analizza."""
     copia(src / ".claude-plugin" / "plugin.json", plugin / ".claude-plugin" / "plugin.json")
-    copia(src / ".claude-plugin" / "icon.png", plugin / ".claude-plugin" / "icon.png")
     for comando in sorted((src / "commands").glob("*.md")):
         testo = comando.read_text(encoding="utf-8")
         if comando.name in COMANDI_SOSTITUZIONI:
