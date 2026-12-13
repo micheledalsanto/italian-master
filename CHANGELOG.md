@@ -2,6 +2,12 @@
 
 Le modifiche rilevanti di questa skill, versione per versione. Il formato segue [Keep a Changelog](https://keepachangelog.com/it/1.1.0/) e i numeri di versione seguono il [versionamento semantico](https://semver.org/lang/it/).
 
+## [1.23.1] - 2026-12-13
+
+### Corretto
+
+- **Le note delle revisioni stanno in un capoverso.** La sezione sulle revisioni chiedeva note «raggruppate per tipo di intervento», e la 1.23.0 ammetteva «un capoverso breve per tipo di intervento»: nelle prove le note sotto una riscrittura restavano di tre capoversi, circa 180 parole. Ora sono tre o quattro frasi in un solo capoverso, una per tipo di intervento.
+
 ## [1.23.0] - 2026-12-13
 
 ### Modificato
