@@ -2,6 +2,12 @@
 
 Le modifiche rilevanti di questa skill, versione per versione. Il formato segue [Keep a Changelog](https://keepachangelog.com/it/1.1.0/) e i numeri di versione seguono il [versionamento semantico](https://semver.org/lang/it/).
 
+## [1.22.1] - 2026-12-13
+
+### Corretto
+
+- La versione per la directory non contiene più l'icona. La revisione automatica rifiuta le immagini e i font che non riesce a controllare, anche l'icona che la documentazione chiedeva di aggiungere, e la 1.22.0 era stata bloccata per questo. La prova sulla build torna a controllare che nella cartella `plugin/` ci siano solo testo, JSON e YAML.
+
 ## [1.22.0] - 2026-12-13
 
 ### Modificato
