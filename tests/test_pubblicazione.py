@@ -75,5 +75,11 @@ class Pubblicazione(unittest.TestCase):
             self.assertNotIn(vietato, testo)
 
 
+    def test_contributing_di_main_senza_comandi(self):
+        testo = costruisci.contributing_breve()
+        self.assertNotIn("```", testo)
+        self.assertIn("ramo `completo`", testo)
+
+
 if __name__ == "__main__":
     unittest.main()

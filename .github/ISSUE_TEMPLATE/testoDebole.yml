@@ -1,0 +1,45 @@
+name: Un testo scritto male
+description: La skill ha prodotto un testo debole, sbagliato o innaturale
+labels: ["testo"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Grazie della segnalazione. Servono la richiesta esatta e la risposta, perché senza la richiesta non si può riprodurre il caso. Se il testo contiene dati veri (nomi, indirizzi, numeri di clienti), sostituiscili con dati inventati prima di incollarlo.
+  - type: textarea
+    id: richiesta
+    attributes:
+      label: La richiesta
+      description: Che cosa hai chiesto, parola per parola.
+    validations:
+      required: true
+  - type: textarea
+    id: risposta
+    attributes:
+      label: La risposta
+      description: Il testo che la skill ha consegnato, note comprese.
+    validations:
+      required: true
+  - type: textarea
+    id: problema
+    attributes:
+      label: Che cosa non va
+      description: Una formula, un errore, un registro sbagliato, un dato inventato. Se puoi, scrivi come l'avresti voluto.
+    validations:
+      required: true
+  - type: input
+    id: versione
+    attributes:
+      label: Versione della skill
+      description: La trovi nel CHANGELOG o in plugin.json.
+      placeholder: "1.23.3"
+  - type: dropdown
+    id: ambiente
+    attributes:
+      label: Dove l'hai usata
+      options:
+        - Claude Code (plugin)
+        - Claude Code (copiata a mano o con npx)
+        - Claude.ai o app desktop
+        - Codex
+        - Altro

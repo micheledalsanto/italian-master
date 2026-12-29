@@ -1,0 +1,27 @@
+name: Una regola nuova o da correggere
+description: Un segnale di AI slop, un calco, un genere poco coperto, una regola sbagliata o troppo rigida
+labels: ["regola"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ogni regola ha bisogno di una fonte o di più esempi reali, e di un'alternativa: non basta dire «evita». I criteri completi sono in CONTRIBUTING.md. Gli esempi vanno scritti apposta, con fatti inventati, senza copiare frasi di giornali, siti o libri.
+  - type: textarea
+    id: proposta
+    attributes:
+      label: La proposta
+      description: Che cosa andrebbe aggiunto o cambiato, e in quale file se lo sai.
+    validations:
+      required: true
+  - type: textarea
+    id: esempi
+    attributes:
+      label: Esempi
+      description: Una frase da evitare e come la si scriverebbe meglio.
+    validations:
+      required: true
+  - type: textarea
+    id: fonte
+    attributes:
+      label: Fonte o evidenza
+      description: Crusca, Treccani, una grammatica, un dizionario dell'uso, oppure dove hai visto la formula ripetersi (senza nominare testate o aziende).

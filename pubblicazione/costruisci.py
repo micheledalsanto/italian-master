@@ -171,15 +171,50 @@ def changelog_breve():
     return testo[: testo.index(CHANGELOG_DA)] + CHANGELOG_RINVIO
 
 
+COMPLETO = "https://github.com/micheledalsanto/italian-master/blob/completo/"
+
+# Il CONTRIBUTING di main: i criteri sì, i comandi e la struttura del ramo completo no.
+CONTRIBUTING_SOSTITUZIONI = [
+    (
+        "1. Apri una issue per discutere le modifiche grandi. Per le piccole basta una pull request.\n2. Modifica i file in `skills/italian-master/`.\n3. Se aggiungi una formula allo script, provala su un testo vero e controlla che non scatti su frasi innocenti.\n4.",
+        "1. Apri una issue per discutere le modifiche grandi. Per le piccole basta una pull request, aperta verso il ramo `completo`: il ramo `main` è costruito da lì a ogni versione, e le modifiche fatte direttamente su `main` andrebbero perse.\n2. Modifica i file in `skills/italian-master/` del ramo `completo`.\n3.",
+    ),
+    ("\n5. Aggiungi una riga", "\n4. Aggiungi una riga"),
+    ("\n6. Se cambi il `README.md`", "\n5. Se cambi il `README.md`"),
+    (" Aggiungi la fonte in `references/fonti.md` se è nuova.", " Aggiungi la fonte in `references/fonti.md`, nel ramo `completo`, se è nuova."),
+    (
+        " Prima di aprire la pull request passa il tuo testo allo script:\n\n```bash\npython skills/italian-master/scripts/controlla.py skills/italian-master/SKILL.md\n```\n\nNei file di riferimento molte segnalazioni sono inevitabili, perché contengono gli esempi da evitare. In `SKILL.md` e nel `README.md` dovrebbero essere vicine a zero.",
+        " Prima di aprire la pull request conviene passare il testo al correttore del ramo `completo`.",
+    ),
+]
+
+
+def contributing_breve():
+    testo = (REPO / "CONTRIBUTING.md").read_text(encoding="utf-8")
+    testo = sostituisci(testo, CONTRIBUTING_SOSTITUZIONI, "CONTRIBUTING.md")
+    taglio = "## Struttura\n"
+    if testo.count(taglio) != 1:
+        sys.exit("CONTRIBUTING.md: manca la sezione Struttura")
+    return testo[: testo.index(taglio)] + (
+        "## Struttura, prove e correttore\n\n"
+        "La struttura della repo, le prove automatiche, il correttore e i casi di prova sono descritti nel "
+        f"[CONTRIBUTING completo]({COMPLETO}CONTRIBUTING.md) del ramo `completo`, dove si lavora.\n"
+    )
+
+
 def costruisci(out):
     if out.exists():
         shutil.rmtree(out)
     for nome in ["README.md", "README.en.md"]:
         scrivi(out / nome, readme_da_main(nome))
     scrivi(out / "CHANGELOG.md", changelog_breve())
-    for nome in ["LICENSE", ".gitignore", "CODE_OF_CONDUCT.md", "CODE_OF_CONDUCT.it.md"]:
+    scrivi(out / "CONTRIBUTING.md", contributing_breve())
+    for nome in ["LICENSE", ".gitignore", "CODE_OF_CONDUCT.md", "CODE_OF_CONDUCT.it.md", "SECURITY.md"]:
         copia(REPO / nome, out / nome)
     copia(REPO / ".github" / "banner.png", out / ".github" / "banner.png")
+    copia(REPO / ".github" / "pull_request_template.md", out / ".github" / "pull_request_template.md")
+    for f in sorted((REPO / ".github" / "ISSUE_TEMPLATE").glob("*.yml")):
+        copia(f, out / ".github" / "ISSUE_TEMPLATE" / f.name)
     mercato = json.loads((REPO / ".claude-plugin" / "marketplace.json").read_text(encoding="utf-8"))
     for voce in mercato["plugins"]:
         voce["source"] = "./plugin"
