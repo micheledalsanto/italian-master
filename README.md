@@ -264,7 +264,7 @@ La skill ha anche alcuni limiti, che conviene conoscere prima di usarla.
 
 ## Contribuire, versioni, licenza
 
-Segnalazioni, correzioni e nuovi esempi sono i benvenuti, e le indicazioni per proporli sono in [`CONTRIBUTING.md`](https://github.com/micheledalsanto/italian-master/blob/completo/CONTRIBUTING.md). Se la skill ti è utile, una stella alla repo aiuta altre persone a trovarla.
+Segnalazioni, correzioni e nuovi esempi sono i benvenuti, e le indicazioni per proporli sono in [`CONTRIBUTING.md`](https://github.com/micheledalsanto/italian-master/blob/completo/CONTRIBUTING.md). Chi partecipa al progetto si impegna a rispettare il [codice di condotta](CODE_OF_CONDUCT.it.md). Se la skill ti è utile, una stella alla repo aiuta altre persone a trovarla.
 
 La versione corrente è la 1.23.3. Le modifiche sono elencate nel [CHANGELOG](CHANGELOG.md).
 
