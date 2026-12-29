@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Problema di sicurezza
+    url: https://github.com/micheledalsanto/italian-master/blob/main/SECURITY.md
+    about: Non aprire una issue pubblica, segui le indicazioni della politica di sicurezza.
