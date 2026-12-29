@@ -177,7 +177,7 @@ def costruisci(out):
     for nome in ["README.md", "README.en.md"]:
         scrivi(out / nome, readme_da_main(nome))
     scrivi(out / "CHANGELOG.md", changelog_breve())
-    for nome in ["LICENSE", ".gitignore"]:
+    for nome in ["LICENSE", ".gitignore", "CODE_OF_CONDUCT.md", "CODE_OF_CONDUCT.it.md"]:
         copia(REPO / nome, out / nome)
     copia(REPO / ".github" / "banner.png", out / ".github" / "banner.png")
     mercato = json.loads((REPO / ".claude-plugin" / "marketplace.json").read_text(encoding="utf-8"))
